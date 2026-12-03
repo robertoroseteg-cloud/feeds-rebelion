@@ -49,6 +49,9 @@ abierto. El observatorio los lee directo de
   como fallida (para no llenar el correo de avisos). El tablero está en
   `https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/` y el detalle en
   `docs/espejo/estado.json`.
+- **Desinformémonos** está en pausa editorial desde el 17 de octubre de 2026 (su
+  portada lo dice: «Archivo histórico»). Su feed y su API dan lo último que
+  publicó; el espejo lo conserva por si retoma.
 - **Agregar un sitio:** una línea más en `espejo.json` con `id`, `nombre`,
   `sitio` y, si la sabes, la URL del feed en `feeds`. El `id` es el nombre del
   archivo que leerá el observatorio.
