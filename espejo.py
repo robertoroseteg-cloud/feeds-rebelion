@@ -328,7 +328,7 @@ def google_news_sitio(fuente: dict) -> tuple[list[dict] | None, str]:
            f"&hl={hl}&gl={gl}&ceid={quote(ceid)}")
     entradas, _, motivo, _ = bajar_feed(url)
     if not entradas:
-        return None, f"Google News site:{dominio} → {motivo or 'sin notas'}"
+        return None, f"Google News site:{dominio} → " + ("sin notas en 7 días" if motivo == "no es un feed" else motivo or "sin notas")
     for e in entradas:
         sufijo = " - " + e["fuente_nombre"] if e["fuente_nombre"] else ""
         if sufijo and e["titulo"].endswith(sufijo):
@@ -396,7 +396,15 @@ def fuente_feed(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
                 if u not in probadas:
                     probadas.append(u)
 
-    # 3. Google News con site:dominio (sitios que bloquean robots, sin feed o con feed congelado)
+    # 3. rss2json con la primera URL configurada (sirve cuando el sitio bloquea al robot pero no a rss2json)
+    primera = (fuente.get("feeds") or [None])[0]
+    if primera and not congeladas:      # si el sitio entrega un feed viejo, rss2json no trae nada más nuevo
+        entradas = via_rss2json(primera)
+        if fresca(entradas):
+            return entradas, {"url": primera, "via": "rss2json", "ua": "", "intentos": intentos}
+        intentos.append(f"rss2json({primera}) → " + ("solo entradas viejas" if entradas else "sin datos"))
+
+    # 4. Google News con site:dominio (sitios que bloquean robots, sin feed o con feed congelado)
     if fuente.get("gnews", True):
         entradas, motivo = google_news_sitio(fuente)
         if entradas:
@@ -404,14 +412,6 @@ def fuente_feed(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
                 entradas = congeladas + entradas
             return entradas, {"url": fuente.get("sitio"), "via": "google news (site:)", "ua": "", "intentos": intentos}
         intentos.append(motivo)
-
-    # 4. rss2json con la primera URL configurada
-    primera = (fuente.get("feeds") or [None])[0]
-    if primera and not congeladas:
-        entradas = via_rss2json(primera)
-        if entradas:
-            return entradas, {"url": primera, "via": "rss2json", "ua": "", "intentos": intentos}
-        intentos.append(f"rss2json({primera}) → sin datos")
 
     if congeladas:
         return congeladas, {**info_congeladas, "intentos": intentos}
@@ -510,7 +510,10 @@ def procesar(fuente: dict, previa: dict) -> dict:
             "url": info.get("url"), "via": info.get("via"), "ua": info.get("ua"),
             "ultima_ok": marca, "error": "",
         })
-        log(f"OK    {fuente['id']:<30} {len(elegidas):>3} entradas · {info.get('via')} · {info.get('url')}")
+        if info.get("intentos"):
+            resultado["notas"] = info["intentos"][-4:]
+        log(f"OK    {fuente['id']:<30} {len(elegidas):>3} entradas · {info.get('via')} · {info.get('url')}"
+            + "".join(f"\n        · {x}" for x in info.get("intentos", [])[-4:]))
     else:
         intentos = info.get("intentos", [])
         resultado.update({
