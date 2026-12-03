@@ -255,6 +255,13 @@ def candidatos(fuente: dict, previa: dict) -> list[str]:
     return unicos
 
 
+def anticache(url: str, fuente: dict) -> str:
+    """Desinformémonos sirve a los robots una copia congelada: un parámetro distinto en cada corrida la salta."""
+    if not fuente.get("anticache"):
+        return url
+    return url + ("&" if "?" in url else "?") + f"_={int(time.time())}"
+
+
 def fresca(entradas: list[dict] | None) -> bool:
     return bool(entradas) and max(e["fecha"] for e in entradas) >= ahora() - timedelta(days=FRESCO_DIAS)
 
@@ -275,7 +282,7 @@ def api_rest(fuente: dict) -> tuple[list[dict] | None, str]:
     motivo = ""
     for etiqueta, ua in (("bot", UA_BOT), ("navegador", UA_NAVEGADOR)):
         if cfg.get("categoria"):
-            estado, texto, _, _ = pedir(f"{base}/wp-json/wp/v2/categories?slug={quote(cfg['categoria'])}&_fields=id",
+            estado, texto, _, _ = pedir(anticache(f"{base}/wp-json/wp/v2/categories?slug={quote(cfg['categoria'])}&_fields=id", fuente),
                                         ua, "application/json", TIEMPO_REST)
             try:
                 cat = json.loads(texto)[0]["id"] if estado == 200 else None
@@ -287,7 +294,7 @@ def api_rest(fuente: dict) -> tuple[list[dict] | None, str]:
             url = f"{base}/wp-json/wp/v2/posts?categories={cat}&{params}"
         else:
             url = f"{base}/wp-json/wp/v2/posts?{params}"
-        estado, texto, _, _ = pedir(url, ua, "application/json", TIEMPO_REST)
+        estado, texto, _, _ = pedir(anticache(url, fuente), ua, "application/json", TIEMPO_REST)
         if estado != 200:
             motivo = f"API REST: HTTP {estado}" if estado else f"API REST: sin respuesta ({texto})"
             if estado == 0:
@@ -363,7 +370,7 @@ def fuente_feed(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
         host = urlparse(url).netloc
         if caidas.get(host, 0) >= 2:
             continue     # el host no responde: no tiene caso probar más rutas suyas
-        entradas, ua, motivo, generador = bajar_feed(url)
+        entradas, ua, motivo, generador = bajar_feed(anticache(url, fuente))
         caidas[host] = caidas.get(host, 0) + 1 if motivo.startswith("sin respuesta") else 0
         if entradas:
             via = "feed"
@@ -372,7 +379,7 @@ def fuente_feed(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
                 limite = ahora() - timedelta(days=VENTANA_DIAS)
                 n = 2
                 while n <= maximo and min(e["fecha"] for e in entradas) > limite:
-                    mas = bajar_feed(pagina(url, n))[0]
+                    mas = bajar_feed(anticache(pagina(url, n), fuente))[0]
                     if not mas:
                         break
                     conocidos = {e["enlace"] for e in entradas}
