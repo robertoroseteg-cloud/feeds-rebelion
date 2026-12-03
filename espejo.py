@@ -43,6 +43,20 @@ CONFIG = RAIZ / "espejo.json"
 SALIDA = RAIZ / "docs" / "espejo"
 ESTADO = SALIDA / "estado.json"
 BASE_PUBLICA = "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/"
+# Textos del RSS y del tablero. Otro conjunto de fuentes (monitor_puebla.py) los
+# cambia con configurar(); por omisión son los del observatorio, sin cambios.
+PROPOSITO = "Observatorio de protesta social"
+TITULO_PAGINA = "Espejo de feeds · Observatorio"
+TITULO_TABLERO = "Espejo de feeds para el Observatorio"
+
+
+def configurar(config: Path, salida: Path, base_publica: str, proposito: str,
+               titulo_pagina: str, titulo_tablero: str) -> None:
+    """Usa la misma maquinaria con otro archivo de fuentes y otra carpeta de salida."""
+    global CONFIG, SALIDA, ESTADO, BASE_PUBLICA, PROPOSITO, TITULO_PAGINA, TITULO_TABLERO
+    CONFIG, SALIDA, ESTADO = config, salida, salida / "estado.json"
+    BASE_PUBLICA, PROPOSITO = base_publica, proposito
+    TITULO_PAGINA, TITULO_TABLERO = titulo_pagina, titulo_tablero
 
 # Sin "Mozilla": pasa el reto Anubis (Desinformémonos). Si un sitio lo rechaza,
 # se repite con el de navegador, que es lo que esperan los cortafuegos comunes.
@@ -459,7 +473,8 @@ def fuente_wp_rest(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]
 
 
 def fuente_gnews(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
-    url = ("https://news.google.com/rss/search?q=" + quote(fuente["q"] + " when:7d", safe="")
+    cuando = fuente.get("cuando", "7d")   # ventana de la búsqueda (when:2d, when:7d...)
+    url = ("https://news.google.com/rss/search?q=" + quote(fuente["q"] + f" when:{cuando}", safe="")
            + "&hl=" + quote(fuente["hl"]) + "&gl=" + quote(fuente["gl"]) + "&ceid=" + quote(fuente["ceid"]))
     entradas, ua, motivo, _ = bajar_feed(url)
     if entradas:
@@ -498,7 +513,7 @@ def construir_rss(fuente: dict, entradas: list[dict]) -> str:
         "  <channel>",
         f"    <title>{escape(fuente['nombre'])}</title>",
         f"    <link>{escape(enlace)}</link>",
-        f"    <description>{escape(fuente['nombre'])} (espejo para el Observatorio de protesta social)</description>",
+        f"    <description>{escape(fuente['nombre'])} (espejo para el {escape(PROPOSITO)})</description>",
         "    <generator>fabrica-de-feeds/espejo</generator>",
     ]
     for e in entradas:
@@ -581,13 +596,13 @@ def escribir_tablero(resultados: list[dict]) -> None:
     html_doc = f"""<!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Espejo de feeds · Observatorio</title>
+<title>{html_escape(TITULO_PAGINA)}</title>
 <style>
  body{{font:15px/1.5 system-ui,sans-serif;max-width:72rem;margin:2.5rem auto;padding:0 1rem}}
  table{{border-collapse:collapse;width:100%}} th,td{{border-bottom:1px solid #ddd;padding:.4rem .5rem;text-align:left;vertical-align:top}}
  td.n{{text-align:right;font-variant-numeric:tabular-nums}} .bien{{color:#1b7a43}} .mal{{color:#b5172b}} small{{color:#555}}
 </style></head><body>
-<h1>Espejo de feeds para el Observatorio</h1>
+<h1>{html_escape(TITULO_TABLERO)}</h1>
 <p>Última revisión: {ahora().strftime('%Y-%m-%d %H:%M UTC')} · {ok} de {len(resultados)} fuentes al día.
 Cada archivo es un RSS compacto en <code>{html_escape(BASE_PUBLICA)}&lt;id&gt;.xml</code>; el detalle está en
 <a href="estado.json">estado.json</a>. Se actualiza cada 2 horas con GitHub Actions.</p>
@@ -598,10 +613,10 @@ Cada archivo es un RSS compacto en <code>{html_escape(BASE_PUBLICA)}&lt;id&gt;.x
     (SALIDA / "index.html").write_text(html_doc, encoding="utf-8")
 
 
-def main() -> int:
+def main(ids: list[str] | None = None) -> int:
     SALIDA.mkdir(parents=True, exist_ok=True)
     fuentes = json.loads(CONFIG.read_text(encoding="utf-8"))["fuentes"]
-    solo = set(sys.argv[1:])
+    solo = set(sys.argv[1:] if ids is None else ids)
     if solo:
         fuentes = [f for f in fuentes if f["id"] in solo]
     previo = {}

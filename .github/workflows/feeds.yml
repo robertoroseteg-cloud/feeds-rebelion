@@ -43,7 +43,15 @@ jobs:
             echo "Sin cambios en los feeds."
           else
             git commit -m "Feeds actualizados $(date -u +%Y-%m-%d)"
-            git push
+            # El espejo y las fuentes del monitor también publican en main:
+            # si alguno se adelantó, se rebasa y se reintenta.
+            for intento in 1 2 3; do
+              if git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+                exit 0
+              fi
+              sleep $((intento * 15))
+            done
+            exit 1
           fi
 
       - name: Fallar si alguna fuente no se pudo generar

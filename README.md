@@ -58,6 +58,38 @@ abierto. El observatorio los lee directo de
 
 ---
 
+## Fuentes del Monitor de muertes violentas (Puebla)
+
+El Monitor de Muertes Violentas y Ejecuciones en Puebla (IDHIE) corre una vez al
+día como tarea programada de Claude y deja su parte en un artefacto de claude.ai.
+Esa corrida no puede leer feeds de otros sitios por sí misma, así que la fábrica
+se los junta: `monitor_puebla.py` usa la maquinaria de `espejo.py` con su propio
+archivo de fuentes y no toca el espejo del observatorio.
+
+- **Fuentes:** `monitor-puebla.json`. Quince búsquedas de Google News (por tema:
+  homicidios, ataques armados, hallazgos, agentes del Estado, custodia,
+  feminicidios, linchamientos, personas desaparecidas halladas sin vida; y por
+  región: Tehuacán y Sierra Negra, Texmelucan, Tepeaca–Tecamachalco–Serdán,
+  Sierra Norte, Sierra Nororiental, Atlixco–Izúcar–Mixteca, zona metropolitana),
+  medios locales y regionales, y la Fiscalía y la CDH de Puebla.
+- **Salida:** `docs/monitor-puebla/<id>.xml`, el tablero `docs/monitor-puebla/index.html`,
+  `estado.json` y **`items.json`**: todas las notas de los últimos 10 días en una
+  sola lista, sin duplicados. De los medios solo pasan las notas cuyo título o
+  resumen coincide con el patrón `filtro`; las búsquedas ya vienen acotadas.
+  `items.json` acumula: una nota que deja de salir en una búsqueda se conserva
+  hasta cumplir 10 días.
+- **Cada cuánto:** cada 2 horas en el minuto 47 y una pasada extra a las 12:07 UTC
+  (6:07 en Puebla), antes de la corrida diaria del monitor (6:41).
+  Workflow: `.github/workflows/monitor-puebla.yml`.
+- **Límite conocido:** buena parte de la cobertura regional de Puebla vive en
+  páginas de Facebook y en radios comunitarias, que la fábrica no puede leer. Lo
+  que no llega aquí no es un cero: el monitor lo trata como posible vacío de fuente.
+- **Agregar un medio:** una línea más en `monitor-puebla.json` con `id`, `nombre`,
+  `sitio`, `grupo` (`medio_local`, `medio_regional`, `medio_independiente`,
+  `institucional`) y `region`.
+
+---
+
 ## Puesta en marcha (una sola vez)
 
 1. Crea un repo nuevo en tu cuenta llamado **`feeds-rebelion`** y sube estos archivos.
