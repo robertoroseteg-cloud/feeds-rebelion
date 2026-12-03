@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T17:54:26+00:00",
+ "generado": "2026-12-03T17:57:07+00:00",
  "ok": 60,
  "total": 64,
  "fuentes": [
@@ -8,7 +8,7 @@
    "nombre": "Avispa Midia",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/avispa.xml",
-   "revisado": "2026-12-03T17:53:23+00:00",
+   "revisado": "2026-12-03T17:56:03+00:00",
    "segundos": 0.4,
    "ok": true,
    "entradas": 5,
@@ -17,7 +17,7 @@
    "url": "https://avispa.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:23+00:00",
+   "ultima_ok": "2026-12-03T17:56:03+00:00",
    "error": ""
   },
   {
@@ -25,8 +25,8 @@
    "nombre": "Desinformémonos",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/desinformemonos.xml",
-   "revisado": "2026-12-03T17:53:25+00:00",
-   "segundos": 2.8,
+   "revisado": "2026-12-03T17:56:06+00:00",
+   "segundos": 3.5,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 1,
@@ -34,16 +34,21 @@
    "url": "https://desinformemonos.org/",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:25+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:06+00:00",
+   "error": "",
+   "notas": [
+    "API REST: solo entradas viejas",
+    "https://desinformemonos.org/ → reto anti-bots",
+    "https://desinformemonos.org/feed/ → feed sin novedades desde 2026-10-17"
+   ]
   },
   {
    "id": "desinformemonos-mexico",
    "nombre": "Desinformémonos · México",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/desinformemonos-mexico.xml",
-   "revisado": "2026-12-03T17:53:26+00:00",
-   "segundos": 3.6,
+   "revisado": "2026-12-03T17:56:07+00:00",
+   "segundos": 4.7,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 1,
@@ -51,16 +56,21 @@
    "url": "https://desinformemonos.org/category/geografia/mexico/",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:26+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:07+00:00",
+   "error": "",
+   "notas": [
+    "API REST: solo entradas viejas",
+    "https://desinformemonos.org/category/geografia/mexico/ → reto anti-bots",
+    "https://desinformemonos.org/category/geografia/mexico/feed/ → feed sin novedades desde 2026-10-17"
+   ]
   },
   {
    "id": "desinformemonos-internacional",
    "nombre": "Desinformémonos · Internacional",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/desinformemonos-internacional.xml",
-   "revisado": "2026-12-03T17:53:25+00:00",
-   "segundos": 3.0,
+   "revisado": "2026-12-03T17:56:07+00:00",
+   "segundos": 4.4,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 1,
@@ -68,16 +78,21 @@
    "url": "https://desinformemonos.org/category/geografia/internacional/",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:25+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:07+00:00",
+   "error": "",
+   "notas": [
+    "API REST: solo entradas viejas",
+    "https://desinformemonos.org/category/geografia/internacional/ → reto anti-bots",
+    "https://desinformemonos.org/category/geografia/internacional/feed/ → feed sin novedades desde 2026-10-16"
+   ]
   },
   {
    "id": "desinformemonos-opinion",
    "nombre": "Desinformémonos · Opinión",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/desinformemonos-opinion.xml",
-   "revisado": "2026-12-03T17:53:26+00:00",
-   "segundos": 3.5,
+   "revisado": "2026-12-03T17:56:07+00:00",
+   "segundos": 4.5,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 1,
@@ -85,16 +100,21 @@
    "url": "https://desinformemonos.org/category/opinion/",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:26+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:07+00:00",
+   "error": "",
+   "notas": [
+    "API REST: solo entradas viejas",
+    "https://desinformemonos.org/category/opinion/ → reto anti-bots",
+    "https://desinformemonos.org/category/opinion/feed/ → feed sin novedades desde 2026-10-17"
+   ]
   },
   {
    "id": "desinformemonos-columnas",
    "nombre": "Desinformémonos · Columnas",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/desinformemonos-columnas.xml",
-   "revisado": "2026-12-03T17:53:26+00:00",
-   "segundos": 3.6,
+   "revisado": "2026-12-03T17:56:08+00:00",
+   "segundos": 5.6,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 1,
@@ -102,16 +122,21 @@
    "url": "https://desinformemonos.org/category/columnas/",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:26+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:08+00:00",
+   "error": "",
+   "notas": [
+    "API REST: solo entradas viejas",
+    "https://desinformemonos.org/category/columnas/ → reto anti-bots",
+    "https://desinformemonos.org/category/columnas/feed/ → feed sin novedades desde 2026-10-02"
+   ]
   },
   {
    "id": "somoselmedio",
    "nombre": "Somos el Medio",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/somoselmedio.xml",
-   "revisado": "2026-12-03T17:53:26+00:00",
-   "segundos": 3.6,
+   "revisado": "2026-12-03T17:56:07+00:00",
+   "segundos": 3.8,
    "ok": true,
    "entradas": 24,
    "ultimos_7_dias": 20,
@@ -119,7 +144,7 @@
    "url": "https://www.somoselmedio.com/feed/",
    "via": "feed (3 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:26+00:00",
+   "ultima_ok": "2026-12-03T17:56:07+00:00",
    "error": ""
   },
   {
@@ -127,8 +152,8 @@
    "nombre": "Centro de Medios Libres",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/centrodemedioslibres.xml",
-   "revisado": "2026-12-03T17:53:26+00:00",
-   "segundos": 1.4,
+   "revisado": "2026-12-03T17:56:08+00:00",
+   "segundos": 1.7,
    "ok": true,
    "entradas": 6,
    "ultimos_7_dias": 3,
@@ -136,7 +161,7 @@
    "url": "https://www.centrodemedioslibres.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:26+00:00",
+   "ultima_ok": "2026-12-03T17:56:08+00:00",
    "error": ""
   },
   {
@@ -144,8 +169,8 @@
    "nombre": "Radio Zapatista",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/radiozapatista.xml",
-   "revisado": "2026-12-03T17:53:27+00:00",
-   "segundos": 1.9,
+   "revisado": "2026-12-03T17:56:09+00:00",
+   "segundos": 2.0,
    "ok": true,
    "entradas": 20,
    "ultimos_7_dias": 14,
@@ -153,7 +178,7 @@
    "url": "https://radiozapatista.org/?feed=rss2",
    "via": "feed (2 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:27+00:00",
+   "ultima_ok": "2026-12-03T17:56:09+00:00",
    "error": ""
   },
   {
@@ -161,8 +186,8 @@
    "nombre": "Koman Ilel",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/komanilel.xml",
-   "revisado": "2026-12-03T17:53:33+00:00",
-   "segundos": 7.2,
+   "revisado": "2026-12-03T17:56:14+00:00",
+   "segundos": 7.3,
    "ok": false,
    "entradas": 0,
    "ultimos_7_dias": 0,
@@ -172,7 +197,7 @@
    "ultima_ok": null,
    "mas_reciente": null,
    "conserva_previo": false,
-   "error": "rss2json(https://komanilel.org/feed/) → sin datos",
+   "error": "Google News site:komanilel.org → sin notas en 7 días",
    "intentos": [
     "https://komanilel.org/rss.xml → HTTP 500",
     "https://komanilel.org/feed → HTTP 500",
@@ -180,8 +205,8 @@
     "https://komanilel.org/index.xml → HTTP 500",
     "https://komanilel.org/atom.xml → HTTP 500",
     "https://komanilel.org/?feed=rss2 → HTTP 500",
-    "Google News site:komanilel.org → no es un feed",
-    "rss2json(https://komanilel.org/feed/) → sin datos"
+    "rss2json(https://komanilel.org/feed/) → sin datos",
+    "Google News site:komanilel.org → sin notas en 7 días"
    ]
   },
   {
@@ -189,8 +214,8 @@
    "nombre": "Pozol Colectivo",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/pozol.xml",
-   "revisado": "2026-12-03T17:54:26+00:00",
-   "segundos": 60.4,
+   "revisado": "2026-12-03T17:57:07+00:00",
+   "segundos": 60.5,
    "ok": false,
    "entradas": 0,
    "ultimos_7_dias": 0,
@@ -200,12 +225,12 @@
    "ultima_ok": null,
    "mas_reciente": null,
    "conserva_previo": false,
-   "error": "rss2json(https://pozol.org/feed/) → sin datos",
+   "error": "Google News site:pozol.org → sin notas en 7 días",
    "intentos": [
     "https://pozol.org/feed/ → sin respuesta (ConnectTimeout)",
     "https://pozol.org/rss → sin respuesta (ConnectTimeout)",
-    "Google News site:pozol.org → no es un feed",
-    "rss2json(https://pozol.org/feed/) → sin datos"
+    "rss2json(https://pozol.org/feed/) → sin datos",
+    "Google News site:pozol.org → sin notas en 7 días"
    ]
   },
   {
@@ -213,8 +238,8 @@
    "nombre": "Promedios",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/promedios.xml",
-   "revisado": "2026-12-03T17:53:34+00:00",
-   "segundos": 8.5,
+   "revisado": "2026-12-03T17:56:16+00:00",
+   "segundos": 8.9,
    "ok": false,
    "entradas": 0,
    "ultimos_7_dias": 0,
@@ -224,7 +249,7 @@
    "ultima_ok": null,
    "mas_reciente": null,
    "conserva_previo": false,
-   "error": "rss2json(https://promediosmexico.org/feed/) → sin datos",
+   "error": "Google News site:promediosmexico.org → sin notas en 7 días",
    "intentos": [
     "https://promediosmexico.org/rss.xml → no es un feed",
     "https://promediosmexico.org/feed → no es un feed",
@@ -232,8 +257,8 @@
     "https://promediosmexico.org/index.xml → no es un feed",
     "https://promediosmexico.org/atom.xml → no es un feed",
     "https://promediosmexico.org/?feed=rss2 → no es un feed",
-    "Google News site:promediosmexico.org → no es un feed",
-    "rss2json(https://promediosmexico.org/feed/) → sin datos"
+    "rss2json(https://promediosmexico.org/feed/) → sin datos",
+    "Google News site:promediosmexico.org → sin notas en 7 días"
    ]
   },
   {
@@ -241,7 +266,7 @@
    "nombre": "Ke Huelga Radio",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/kehuelga.xml",
-   "revisado": "2026-12-03T17:53:28+00:00",
+   "revisado": "2026-12-03T17:56:09+00:00",
    "segundos": 1.5,
    "ok": true,
    "entradas": 5,
@@ -250,15 +275,19 @@
    "url": "https://kehuelga.org/feed/",
    "via": "feed (sin novedades)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:28+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:09+00:00",
+   "error": "",
+   "notas": [
+    "https://kehuelga.org/feed/ → feed sin novedades desde 2026-10-13",
+    "Google News site:kehuelga.org → sin notas en 7 días"
+   ]
   },
   {
    "id": "radiozapote",
    "nombre": "Radio Zapote",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/radiozapote.xml",
-   "revisado": "2026-12-03T17:53:29+00:00",
+   "revisado": "2026-12-03T17:56:10+00:00",
    "segundos": 2.2,
    "ok": true,
    "entradas": 5,
@@ -267,7 +296,7 @@
    "url": "https://radiozapote.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:29+00:00",
+   "ultima_ok": "2026-12-03T17:56:10+00:00",
    "error": ""
   },
   {
@@ -275,7 +304,7 @@
    "nombre": "Centro de Derechos Humanos Fray Bartolomé de Las Casas",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/frayba.xml",
-   "revisado": "2026-12-03T17:53:28+00:00",
+   "revisado": "2026-12-03T17:56:09+00:00",
    "segundos": 0.4,
    "ok": true,
    "entradas": 6,
@@ -284,7 +313,7 @@
    "url": "https://www.frayba.org.mx/rss.xml",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:28+00:00",
+   "ultima_ok": "2026-12-03T17:56:09+00:00",
    "error": ""
   },
   {
@@ -292,8 +321,8 @@
    "nombre": "Tlachinollan",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/tlachinollan.xml",
-   "revisado": "2026-12-03T17:53:28+00:00",
-   "segundos": 0.6,
+   "revisado": "2026-12-03T17:56:10+00:00",
+   "segundos": 0.8,
    "ok": true,
    "entradas": 6,
    "ultimos_7_dias": 4,
@@ -301,7 +330,7 @@
    "url": "https://www.tlachinollan.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:28+00:00",
+   "ultima_ok": "2026-12-03T17:56:10+00:00",
    "error": ""
   },
   {
@@ -309,8 +338,8 @@
    "nombre": "El Sur de Acapulco",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/suracapulco.xml",
-   "revisado": "2026-12-03T17:53:30+00:00",
-   "segundos": 2.7,
+   "revisado": "2026-12-03T17:56:12+00:00",
+   "segundos": 2.4,
    "ok": true,
    "entradas": 60,
    "ultimos_7_dias": 60,
@@ -318,16 +347,22 @@
    "url": "https://suracapulco.mx/",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:30+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:12+00:00",
+   "error": "",
+   "notas": [
+    "https://suracapulco.mx/index.xml → HTTP 403",
+    "https://suracapulco.mx/atom.xml → HTTP 403",
+    "https://suracapulco.mx/?feed=rss2 → HTTP 403",
+    "rss2json(https://suracapulco.mx/feed/) → sin datos"
+   ]
   },
   {
    "id": "ladobe",
    "nombre": "Lado B",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/ladobe.xml",
-   "revisado": "2026-12-03T17:53:32+00:00",
-   "segundos": 4.2,
+   "revisado": "2026-12-03T17:56:14+00:00",
+   "segundos": 4.1,
    "ok": true,
    "entradas": 30,
    "ultimos_7_dias": 20,
@@ -335,7 +370,7 @@
    "url": "https://ladobe.com.mx/feed/",
    "via": "feed (3 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:32+00:00",
+   "ultima_ok": "2026-12-03T17:56:14+00:00",
    "error": ""
   },
   {
@@ -343,8 +378,8 @@
    "nombre": "Subversiones",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/subversiones.xml",
-   "revisado": "2026-12-03T17:53:33+00:00",
-   "segundos": 3.9,
+   "revisado": "2026-12-03T17:56:15+00:00",
+   "segundos": 4.4,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 0,
@@ -352,16 +387,20 @@
    "url": "https://subversiones.org/feed/",
    "via": "feed (sin novedades)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:33+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:15+00:00",
+   "error": "",
+   "notas": [
+    "https://subversiones.org/feed/ → feed sin novedades desde 2020-09-10",
+    "Google News site:subversiones.org → sin notas en 7 días"
+   ]
   },
   {
    "id": "noticiasdeabajo",
    "nombre": "Noticias de Abajo",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/noticiasdeabajo.xml",
-   "revisado": "2026-12-03T17:53:32+00:00",
-   "segundos": 1.6,
+   "revisado": "2026-12-03T17:56:12+00:00",
+   "segundos": 0.6,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 0,
@@ -369,16 +408,20 @@
    "url": "https://www.noticiasdeabajo.org/feed/",
    "via": "feed (sin novedades)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:32+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:12+00:00",
+   "error": "",
+   "notas": [
+    "https://www.noticiasdeabajo.org/feed/ → feed sin novedades desde 2023-03-08",
+    "Google News site:noticiasdeabajo.org → sin notas en 7 días"
+   ]
   },
   {
    "id": "prensacomunitaria",
    "nombre": "Prensa Comunitaria",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/prensacomunitaria.xml",
-   "revisado": "2026-12-03T17:53:35+00:00",
-   "segundos": 2.7,
+   "revisado": "2026-12-03T17:56:14+00:00",
+   "segundos": 2.3,
    "ok": true,
    "entradas": 36,
    "ultimos_7_dias": 32,
@@ -386,7 +429,7 @@
    "url": "https://prensacomunitaria.org/feed/",
    "via": "feed (3 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:35+00:00",
+   "ultima_ok": "2026-12-03T17:56:14+00:00",
    "error": ""
   },
   {
@@ -394,8 +437,8 @@
    "nombre": "El Faro",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/elfaro.xml",
-   "revisado": "2026-12-03T17:53:38+00:00",
-   "segundos": 5.2,
+   "revisado": "2026-12-03T17:56:14+00:00",
+   "segundos": 0.7,
    "ok": true,
    "entradas": 18,
    "ultimos_7_dias": 13,
@@ -403,7 +446,7 @@
    "url": "https://beta.elfaro.net/es/rss.xml",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:38+00:00",
+   "ultima_ok": "2026-12-03T17:56:14+00:00",
    "error": ""
   },
   {
@@ -411,8 +454,8 @@
    "nombre": "CIPER Chile",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/ciper.xml",
-   "revisado": "2026-12-03T17:53:38+00:00",
-   "segundos": 5.6,
+   "revisado": "2026-12-03T17:56:21+00:00",
+   "segundos": 7.0,
    "ok": true,
    "entradas": 32,
    "ultimos_7_dias": 29,
@@ -420,7 +463,7 @@
    "url": "https://www.ciperchile.cl/feed/",
    "via": "feed (2 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:38+00:00",
+   "ultima_ok": "2026-12-03T17:56:21+00:00",
    "error": ""
   },
   {
@@ -428,8 +471,8 @@
    "nombre": "Agência Pública",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/apublica.xml",
-   "revisado": "2026-12-03T17:53:38+00:00",
-   "segundos": 5.0,
+   "revisado": "2026-12-03T17:56:19+00:00",
+   "segundos": 4.9,
    "ok": true,
    "entradas": 29,
    "ultimos_7_dias": 19,
@@ -437,7 +480,7 @@
    "url": "https://apublica.org/feed/",
    "via": "feed (3 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:38+00:00",
+   "ultima_ok": "2026-12-03T17:56:19+00:00",
    "error": ""
   },
   {
@@ -445,8 +488,8 @@
    "nombre": "La Silla Vacía",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/lasillavacia.xml",
-   "revisado": "2026-12-03T17:53:37+00:00",
-   "segundos": 2.9,
+   "revisado": "2026-12-03T17:56:15+00:00",
+   "segundos": 0.5,
    "ok": true,
    "entradas": 30,
    "ultimos_7_dias": 30,
@@ -454,7 +497,7 @@
    "url": "https://www.lasillavacia.com/feed/",
    "via": "feed (3 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:37+00:00",
+   "ultima_ok": "2026-12-03T17:56:15+00:00",
    "error": ""
   },
   {
@@ -462,7 +505,7 @@
    "nombre": "La tinta",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/latinta.xml",
-   "revisado": "2026-12-03T17:53:37+00:00",
+   "revisado": "2026-12-03T17:56:16+00:00",
    "segundos": 1.9,
    "ok": true,
    "entradas": 8,
@@ -471,7 +514,7 @@
    "url": "https://latinta.com.ar/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:37+00:00",
+   "ultima_ok": "2026-12-03T17:56:16+00:00",
    "error": ""
   },
   {
@@ -479,8 +522,8 @@
    "nombre": "lavaca",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/lavaca.xml",
-   "revisado": "2026-12-03T17:53:41+00:00",
-   "segundos": 4.6,
+   "revisado": "2026-12-03T17:56:19+00:00",
+   "segundos": 3.8,
    "ok": true,
    "entradas": 17,
    "ultimos_7_dias": 13,
@@ -488,7 +531,7 @@
    "url": "https://lavaca.org/feed/",
    "via": "feed (2 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:41+00:00",
+   "ultima_ok": "2026-12-03T17:56:19+00:00",
    "error": ""
   },
   {
@@ -496,8 +539,8 @@
    "nombre": "Mídia NINJA",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/midianinja.xml",
-   "revisado": "2026-12-03T17:53:39+00:00",
-   "segundos": 1.3,
+   "revisado": "2026-12-03T17:56:17+00:00",
+   "segundos": 1.4,
    "ok": true,
    "entradas": 50,
    "ultimos_7_dias": 34,
@@ -505,7 +548,7 @@
    "url": "https://midianinja.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:39+00:00",
+   "ultima_ok": "2026-12-03T17:56:17+00:00",
    "error": ""
   },
   {
@@ -513,8 +556,8 @@
    "nombre": "Mapuexpress",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/mapuexpress.xml",
-   "revisado": "2026-12-03T17:53:39+00:00",
-   "segundos": 1.7,
+   "revisado": "2026-12-03T17:56:18+00:00",
+   "segundos": 1.6,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 1,
@@ -522,7 +565,7 @@
    "url": "https://www.mapuexpress.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:39+00:00",
+   "ultima_ok": "2026-12-03T17:56:18+00:00",
    "error": ""
   },
   {
@@ -530,8 +573,8 @@
    "nombre": "IDL-Reporteros",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/idl-reporteros.xml",
-   "revisado": "2026-12-03T17:53:41+00:00",
-   "segundos": 3.4,
+   "revisado": "2026-12-03T17:56:20+00:00",
+   "segundos": 2.2,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 0,
@@ -539,7 +582,7 @@
    "url": "https://www.idl-reporteros.pe/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:41+00:00",
+   "ultima_ok": "2026-12-03T17:56:20+00:00",
    "error": ""
   },
   {
@@ -547,8 +590,8 @@
    "nombre": "Plaza Pública",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/plazapublica.xml",
-   "revisado": "2026-12-03T17:53:41+00:00",
-   "segundos": 3.0,
+   "revisado": "2026-12-03T17:56:21+00:00",
+   "segundos": 3.2,
    "ok": true,
    "entradas": 20,
    "ultimos_7_dias": 19,
@@ -556,7 +599,7 @@
    "url": "https://www.plazapublica.com.gt/feed/",
    "via": "feed (2 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:41+00:00",
+   "ultima_ok": "2026-12-03T17:56:21+00:00",
    "error": ""
   },
   {
@@ -564,7 +607,7 @@
    "nombre": "Rutas del Conflicto",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/rutasdelconflicto.xml",
-   "revisado": "2026-12-03T17:53:41+00:00",
+   "revisado": "2026-12-03T17:56:21+00:00",
    "segundos": 2.3,
    "ok": true,
    "entradas": 5,
@@ -573,7 +616,7 @@
    "url": "https://rutasdelconflicto.com/rss.xml",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:41+00:00",
+   "ultima_ok": "2026-12-03T17:56:21+00:00",
    "error": ""
   },
   {
@@ -581,7 +624,7 @@
    "nombre": "Vorágine",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/voragine.xml",
-   "revisado": "2026-12-03T17:53:41+00:00",
+   "revisado": "2026-12-03T17:56:21+00:00",
    "segundos": 2.0,
    "ok": true,
    "entradas": 5,
@@ -590,7 +633,7 @@
    "url": "https://voragine.co/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:41+00:00",
+   "ultima_ok": "2026-12-03T17:56:21+00:00",
    "error": ""
   },
   {
@@ -598,8 +641,8 @@
    "nombre": "El Surti",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/elsurti.xml",
-   "revisado": "2026-12-03T17:53:45+00:00",
-   "segundos": 4.1,
+   "revisado": "2026-12-03T17:56:25+00:00",
+   "segundos": 5.7,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 0,
@@ -607,16 +650,20 @@
    "url": "https://www.elsurti.com/feed/",
    "via": "feed (sin novedades)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:45+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:25+00:00",
+   "error": "",
+   "notas": [
+    "https://www.elsurti.com/feed/ → feed sin novedades desde 2026-11-09",
+    "Google News site:elsurti.com → sin notas en 7 días"
+   ]
   },
   {
    "id": "baudoap",
    "nombre": "Baudó Agencia Pública",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/baudoap.xml",
-   "revisado": "2026-12-03T17:53:46+00:00",
-   "segundos": 4.4,
+   "revisado": "2026-12-03T17:56:23+00:00",
+   "segundos": 2.4,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 2,
@@ -624,7 +671,7 @@
    "url": "https://www.baudoap.com/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:46+00:00",
+   "ultima_ok": "2026-12-03T17:56:23+00:00",
    "error": ""
   },
   {
@@ -632,8 +679,8 @@
    "nombre": "Mutante",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/mutante.xml",
-   "revisado": "2026-12-03T17:53:42+00:00",
-   "segundos": 0.3,
+   "revisado": "2026-12-03T17:56:22+00:00",
+   "segundos": 0.4,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 3,
@@ -641,7 +688,7 @@
    "url": "https://mutante.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:42+00:00",
+   "ultima_ok": "2026-12-03T17:56:22+00:00",
    "error": ""
   },
   {
@@ -649,8 +696,8 @@
    "nombre": "Brecha",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/brecha.xml",
-   "revisado": "2026-12-03T17:53:43+00:00",
-   "segundos": 1.9,
+   "revisado": "2026-12-03T17:56:24+00:00",
+   "segundos": 2.3,
    "ok": true,
    "entradas": 23,
    "ultimos_7_dias": 23,
@@ -658,7 +705,7 @@
    "url": "https://brecha.com.uy/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:43+00:00",
+   "ultima_ok": "2026-12-03T17:56:24+00:00",
    "error": ""
   },
   {
@@ -666,8 +713,8 @@
    "nombre": "Democracy Now!",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/democracynow.xml",
-   "revisado": "2026-12-03T17:53:42+00:00",
-   "segundos": 0.5,
+   "revisado": "2026-12-03T17:56:21+00:00",
+   "segundos": 0.2,
    "ok": true,
    "entradas": 25,
    "ultimos_7_dias": 17,
@@ -675,7 +722,7 @@
    "url": "https://www.democracynow.org/democracynow.rss",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:42+00:00",
+   "ultima_ok": "2026-12-03T17:56:21+00:00",
    "error": ""
   },
   {
@@ -683,7 +730,7 @@
    "nombre": "The Intercept",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/theintercept.xml",
-   "revisado": "2026-12-03T17:53:42+00:00",
+   "revisado": "2026-12-03T17:56:22+00:00",
    "segundos": 0.3,
    "ok": true,
    "entradas": 20,
@@ -692,7 +739,7 @@
    "url": "https://theintercept.com/feed/?lang=en",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:42+00:00",
+   "ultima_ok": "2026-12-03T17:56:22+00:00",
    "error": ""
   },
   {
@@ -700,8 +747,8 @@
    "nombre": "Drop Site News",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/dropsitenews.xml",
-   "revisado": "2026-12-03T17:53:42+00:00",
-   "segundos": 0.4,
+   "revisado": "2026-12-03T17:56:22+00:00",
+   "segundos": 0.5,
    "ok": true,
    "entradas": 9,
    "ultimos_7_dias": 7,
@@ -709,7 +756,7 @@
    "url": "https://www.dropsitenews.com/feed",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:42+00:00",
+   "ultima_ok": "2026-12-03T17:56:22+00:00",
    "error": ""
   },
   {
@@ -717,8 +764,8 @@
    "nombre": "Mondoweiss",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/mondoweiss.xml",
-   "revisado": "2026-12-03T17:53:44+00:00",
-   "segundos": 2.1,
+   "revisado": "2026-12-03T17:56:22+00:00",
+   "segundos": 0.6,
    "ok": true,
    "entradas": 14,
    "ultimos_7_dias": 10,
@@ -726,7 +773,7 @@
    "url": "https://mondoweiss.net/feed/",
    "via": "feed (2 páginas)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:44+00:00",
+   "ultima_ok": "2026-12-03T17:56:22+00:00",
    "error": ""
   },
   {
@@ -734,25 +781,31 @@
    "nombre": "The Electronic Intifada",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/electronicintifada.xml",
-   "revisado": "2026-12-03T17:53:44+00:00",
-   "segundos": 2.0,
+   "revisado": "2026-12-03T17:56:24+00:00",
+   "segundos": 2.3,
    "ok": true,
-   "entradas": 5,
-   "ultimos_7_dias": 4,
-   "mas_reciente": "2026-12-02T16:45+00:00",
-   "url": "https://electronicintifada.net/",
-   "via": "google news (site:)",
+   "entradas": 9,
+   "ultimos_7_dias": 5,
+   "mas_reciente": "2026-12-03T16:01+00:00",
+   "url": "https://electronicintifada.net/rss.xml",
+   "via": "rss2json",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:44+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:24+00:00",
+   "error": "",
+   "notas": [
+    "https://electronicintifada.net/feed.xml → HTTP 403",
+    "https://electronicintifada.net/index.xml → HTTP 403",
+    "https://electronicintifada.net/atom.xml → HTTP 403",
+    "https://electronicintifada.net/?feed=rss2 → HTTP 403"
+   ]
   },
   {
    "id": "middleeasteye",
    "nombre": "Middle East Eye",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/middleeasteye.xml",
-   "revisado": "2026-12-03T17:53:44+00:00",
-   "segundos": 0.8,
+   "revisado": "2026-12-03T17:56:23+00:00",
+   "segundos": 0.3,
    "ok": true,
    "entradas": 20,
    "ultimos_7_dias": 20,
@@ -760,7 +813,7 @@
    "url": "https://www.middleeasteye.net/rss",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:44+00:00",
+   "ultima_ok": "2026-12-03T17:56:23+00:00",
    "error": ""
   },
   {
@@ -768,7 +821,7 @@
    "nombre": "The New Arab",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/newarab.xml",
-   "revisado": "2026-12-03T17:53:44+00:00",
+   "revisado": "2026-12-03T17:56:23+00:00",
    "segundos": 0.4,
    "ok": true,
    "entradas": 60,
@@ -777,7 +830,7 @@
    "url": "https://www.newarab.com/rss",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:44+00:00",
+   "ultima_ok": "2026-12-03T17:56:23+00:00",
    "error": ""
   },
   {
@@ -785,24 +838,30 @@
    "nombre": "+972 Magazine",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/972mag.xml",
-   "revisado": "2026-12-03T17:53:46+00:00",
-   "segundos": 1.9,
+   "revisado": "2026-12-03T17:56:25+00:00",
+   "segundos": 2.2,
    "ok": true,
-   "entradas": 8,
-   "ultimos_7_dias": 8,
-   "mas_reciente": "2026-12-03T15:36+00:00",
-   "url": "https://www.972mag.com/",
-   "via": "google news (site:)",
+   "entradas": 10,
+   "ultimos_7_dias": 6,
+   "mas_reciente": "2026-12-03T15:04+00:00",
+   "url": "https://www.972mag.com/feed/",
+   "via": "rss2json",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:46+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:25+00:00",
+   "error": "",
+   "notas": [
+    "https://www.972mag.com/feed.xml → HTTP 403",
+    "https://www.972mag.com/index.xml → HTTP 403",
+    "https://www.972mag.com/atom.xml → HTTP 403",
+    "https://www.972mag.com/?feed=rss2 → HTTP 403"
+   ]
   },
   {
    "id": "peoplesdispatch",
    "nombre": "Peoples Dispatch",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/peoplesdispatch.xml",
-   "revisado": "2026-12-03T17:53:46+00:00",
+   "revisado": "2026-12-03T17:56:25+00:00",
    "segundos": 1.6,
    "ok": true,
    "entradas": 5,
@@ -811,16 +870,20 @@
    "url": "https://peoplesdispatch.org/feed/",
    "via": "feed (sin novedades)",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:46+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:25+00:00",
+   "error": "",
+   "notas": [
+    "https://peoplesdispatch.org/feed/ → feed sin novedades desde 2026-05-30",
+    "Google News site:peoplesdispatch.org → sin notas en 7 días"
+   ]
   },
   {
    "id": "globalvoices",
    "nombre": "Global Voices",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/globalvoices.xml",
-   "revisado": "2026-12-03T17:53:45+00:00",
-   "segundos": 0.9,
+   "revisado": "2026-12-03T17:56:25+00:00",
+   "segundos": 1.0,
    "ok": true,
    "entradas": 15,
    "ultimos_7_dias": 13,
@@ -828,7 +891,7 @@
    "url": "https://globalvoices.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:45+00:00",
+   "ultima_ok": "2026-12-03T17:56:25+00:00",
    "error": ""
   },
   {
@@ -836,8 +899,8 @@
    "nombre": "Mongabay Latam",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/mongabay.xml",
-   "revisado": "2026-12-03T17:53:46+00:00",
-   "segundos": 0.6,
+   "revisado": "2026-12-03T17:56:25+00:00",
+   "segundos": 0.4,
    "ok": true,
    "entradas": 15,
    "ultimos_7_dias": 15,
@@ -845,7 +908,7 @@
    "url": "https://es.mongabay.com/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:46+00:00",
+   "ultima_ok": "2026-12-03T17:56:25+00:00",
    "error": ""
   },
   {
@@ -853,8 +916,8 @@
    "nombre": "InfoAmazonia",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/infoamazonia.xml",
-   "revisado": "2026-12-03T17:53:48+00:00",
-   "segundos": 3.2,
+   "revisado": "2026-12-03T17:56:25+00:00",
+   "segundos": 0.5,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 1,
@@ -862,7 +925,7 @@
    "url": "https://infoamazonia.org/es/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:48+00:00",
+   "ultima_ok": "2026-12-03T17:56:25+00:00",
    "error": ""
   },
   {
@@ -870,7 +933,7 @@
    "nombre": "Climate Tracker América Latina",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/climatetracker.xml",
-   "revisado": "2026-12-03T17:53:46+00:00",
+   "revisado": "2026-12-03T17:56:25+00:00",
    "segundos": 0.6,
    "ok": true,
    "entradas": 5,
@@ -879,7 +942,7 @@
    "url": "https://climatetrackerlatam.org/feed/",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:46+00:00",
+   "ultima_ok": "2026-12-03T17:56:25+00:00",
    "error": ""
   },
   {
@@ -887,8 +950,8 @@
    "nombre": "Convoca",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/convoca.xml",
-   "revisado": "2026-12-03T17:53:46+00:00",
-   "segundos": 0.7,
+   "revisado": "2026-12-03T17:56:26+00:00",
+   "segundos": 0.9,
    "ok": true,
    "entradas": 5,
    "ultimos_7_dias": 3,
@@ -896,16 +959,20 @@
    "url": "https://convoca.pe/",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:46+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:26+00:00",
+   "error": "",
+   "notas": [
+    "https://convoca.pe/ → no es un feed",
+    "https://convoca.pe/rss.xml → feed sin novedades desde 2026-01-06"
+   ]
   },
   {
    "id": "ojopublico",
    "nombre": "Ojo Público",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/ojopublico.xml",
-   "revisado": "2026-12-03T17:53:55+00:00",
-   "segundos": 9.6,
+   "revisado": "2026-12-03T17:56:35+00:00",
+   "segundos": 9.5,
    "ok": true,
    "entradas": 9,
    "ultimos_7_dias": 9,
@@ -913,16 +980,22 @@
    "url": "https://ojo-publico.com/",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:55+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:35+00:00",
+   "error": "",
+   "notas": [
+    "https://ojo-publico.com/index.xml → HTTP 404",
+    "https://ojo-publico.com/atom.xml → HTTP 404",
+    "https://ojo-publico.com/?feed=rss2 → no es un feed",
+    "rss2json(https://ojo-publico.com/rss.xml) → sin datos"
+   ]
   },
   {
    "id": "climatehome",
    "nombre": "Climate Home News",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/climatehome.xml",
-   "revisado": "2026-12-03T17:53:49+00:00",
-   "segundos": 3.0,
+   "revisado": "2026-12-03T17:56:29+00:00",
+   "segundos": 3.4,
    "ok": true,
    "entradas": 15,
    "ultimos_7_dias": 11,
@@ -930,7 +1003,7 @@
    "url": "https://www.climatechangenews.com/feed/",
    "via": "feed",
    "ua": "navegador",
-   "ultima_ok": "2026-12-03T17:53:49+00:00",
+   "ultima_ok": "2026-12-03T17:56:29+00:00",
    "error": ""
   },
   {
@@ -938,8 +1011,8 @@
    "nombre": "GRAIN",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/grain.xml",
-   "revisado": "2026-12-03T17:53:52+00:00",
-   "segundos": 5.8,
+   "revisado": "2026-12-03T17:56:33+00:00",
+   "segundos": 7.9,
    "ok": true,
    "entradas": 4,
    "ultimos_7_dias": 4,
@@ -947,16 +1020,22 @@
    "url": "https://grain.org/es",
    "via": "google news (site:)",
    "ua": "",
-   "ultima_ok": "2026-12-03T17:53:52+00:00",
-   "error": ""
+   "ultima_ok": "2026-12-03T17:56:33+00:00",
+   "error": "",
+   "notas": [
+    "https://grain.org/es/index.xml → HTTP 403",
+    "https://grain.org/es/atom.xml → HTTP 403",
+    "https://grain.org/es/?feed=rss2 → HTTP 403",
+    "rss2json(https://grain.org/es/articles.rss) → sin datos"
+   ]
   },
   {
    "id": "wrm",
    "nombre": "Movimiento Mundial por los Bosques Tropicales (WRM)",
    "tipo": "feed",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/wrm.xml",
-   "revisado": "2026-12-03T17:54:05+00:00",
-   "segundos": 19.0,
+   "revisado": "2026-12-03T17:56:37+00:00",
+   "segundos": 11.6,
    "ok": false,
    "entradas": 0,
    "ultimos_7_dias": 0,
@@ -966,7 +1045,7 @@
    "ultima_ok": null,
    "mas_reciente": null,
    "conserva_previo": false,
-   "error": "rss2json(https://www.wrm.org.uy/es/feed/) → sin datos",
+   "error": "Google News site:wrm.org.uy → sin notas en 7 días",
    "intentos": [
     "https://www.wrm.org.uy/es/rss.xml → no es un feed",
     "https://www.wrm.org.uy/es/feed → no es un feed",
@@ -974,8 +1053,8 @@
     "https://www.wrm.org.uy/es/index.xml → no es un feed",
     "https://www.wrm.org.uy/es/atom.xml → no es un feed",
     "https://www.wrm.org.uy/es/?feed=rss2 → no es un feed",
-    "Google News site:wrm.org.uy → no es un feed",
-    "rss2json(https://www.wrm.org.uy/es/feed/) → sin datos"
+    "rss2json(https://www.wrm.org.uy/es/feed/) → sin datos",
+    "Google News site:wrm.org.uy → sin notas en 7 días"
    ]
   },
   {
@@ -983,8 +1062,8 @@
    "nombre": "Rebelión · Portada",
    "tipo": "wp-rest",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/rebelion.xml",
-   "revisado": "2026-12-03T17:53:52+00:00",
-   "segundos": 3.7,
+   "revisado": "2026-12-03T17:56:27+00:00",
+   "segundos": 0.6,
    "ok": true,
    "entradas": 50,
    "ultimos_7_dias": 50,
@@ -992,7 +1071,7 @@
    "url": "https://rebelion.org/",
    "via": "api rest",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:52+00:00",
+   "ultima_ok": "2026-12-03T17:56:27+00:00",
    "error": ""
   },
   {
@@ -1000,7 +1079,7 @@
    "nombre": "Google News · México · protestas y marchas",
    "tipo": "gnews",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/gnews-g1.xml",
-   "revisado": "2026-12-03T17:53:49+00:00",
+   "revisado": "2026-12-03T17:56:27+00:00",
    "segundos": 0.5,
    "ok": true,
    "entradas": 60,
@@ -1009,7 +1088,7 @@
    "url": "https://news.google.com/rss/search?q=protesta%20OR%20manifestaci%C3%B3n%20OR%20marcha%20when%3A7d&hl=es-419&gl=MX&ceid=MX%3Aes-419",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:49+00:00",
+   "ultima_ok": "2026-12-03T17:56:27+00:00",
    "error": ""
   },
   {
@@ -1017,16 +1096,16 @@
    "nombre": "Google News · México · bloqueos y plantones",
    "tipo": "gnews",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/gnews-g2.xml",
-   "revisado": "2026-12-03T17:53:50+00:00",
-   "segundos": 0.4,
+   "revisado": "2026-12-03T17:56:28+00:00",
+   "segundos": 0.8,
    "ok": true,
    "entradas": 60,
    "ultimos_7_dias": 60,
    "mas_reciente": "2026-12-03T17:33+00:00",
    "url": "https://news.google.com/rss/search?q=bloqueo%20carretero%20OR%20%22bloqueo%20de%20v%C3%ADas%22%20OR%20plant%C3%B3n%20when%3A7d&hl=es-419&gl=MX&ceid=MX%3Aes-419",
    "via": "feed",
-   "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:50+00:00",
+   "ua": "navegador",
+   "ultima_ok": "2026-12-03T17:56:28+00:00",
    "error": ""
   },
   {
@@ -1034,8 +1113,8 @@
    "nombre": "Google News · Latinoamérica · huelgas y paros",
    "tipo": "gnews",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/gnews-g3.xml",
-   "revisado": "2026-12-03T17:53:51+00:00",
-   "segundos": 0.7,
+   "revisado": "2026-12-03T17:56:28+00:00",
+   "segundos": 0.5,
    "ok": true,
    "entradas": 60,
    "ultimos_7_dias": 60,
@@ -1043,7 +1122,7 @@
    "url": "https://news.google.com/rss/search?q=huelga%20OR%20%22paro%20nacional%22%20OR%20%22paro%20general%22%20when%3A7d&hl=es-419&gl=US&ceid=US%3Aes-419",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:51+00:00",
+   "ultima_ok": "2026-12-03T17:56:28+00:00",
    "error": ""
   },
   {
@@ -1051,8 +1130,8 @@
    "nombre": "Google News · Latinoamérica · represión",
    "tipo": "gnews",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/gnews-g4.xml",
-   "revisado": "2026-12-03T17:53:51+00:00",
-   "segundos": 0.4,
+   "revisado": "2026-12-03T17:56:29+00:00",
+   "segundos": 0.3,
    "ok": true,
    "entradas": 2,
    "ultimos_7_dias": 2,
@@ -1060,7 +1139,7 @@
    "url": "https://news.google.com/rss/search?q=represi%C3%B3n%20manifestantes%20OR%20%22gas%20lacrim%C3%B3geno%22%20OR%20desalojo%20plant%C3%B3n%20when%3A7d&hl=es-419&gl=AR&ceid=AR%3Aes-419",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:51+00:00",
+   "ultima_ok": "2026-12-03T17:56:29+00:00",
    "error": ""
   },
   {
@@ -1068,16 +1147,16 @@
    "nombre": "Google News · Global (inglés)",
    "tipo": "gnews",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/gnews-g5.xml",
-   "revisado": "2026-12-03T17:53:51+00:00",
-   "segundos": 0.6,
+   "revisado": "2026-12-03T17:56:29+00:00",
+   "segundos": 0.5,
    "ok": true,
    "entradas": 60,
    "ultimos_7_dias": 60,
-   "mas_reciente": "2026-12-03T17:53+00:00",
+   "mas_reciente": "2026-12-03T17:54+00:00",
    "url": "https://news.google.com/rss/search?q=protest%20OR%20strike%20OR%20blockade%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:51+00:00",
+   "ultima_ok": "2026-12-03T17:56:29+00:00",
    "error": ""
   },
   {
@@ -1085,16 +1164,16 @@
    "nombre": "Google News · Francia y francofonía",
    "tipo": "gnews",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/gnews-g6.xml",
-   "revisado": "2026-12-03T17:53:52+00:00",
+   "revisado": "2026-12-03T17:56:29+00:00",
    "segundos": 0.5,
    "ok": true,
    "entradas": 60,
    "ultimos_7_dias": 60,
-   "mas_reciente": "2026-12-03T17:09+00:00",
+   "mas_reciente": "2026-12-03T14:02+00:00",
    "url": "https://news.google.com/rss/search?q=manifestation%20OR%20gr%C3%A8ve%20OR%20blocage%20when%3A7d&hl=fr&gl=FR&ceid=FR%3Afr",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:52+00:00",
+   "ultima_ok": "2026-12-03T17:56:29+00:00",
    "error": ""
   },
   {
@@ -1102,8 +1181,8 @@
    "nombre": "Google News · Brasil",
    "tipo": "gnews",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/gnews-g7.xml",
-   "revisado": "2026-12-03T17:53:53+00:00",
-   "segundos": 0.5,
+   "revisado": "2026-12-03T17:56:30+00:00",
+   "segundos": 0.6,
    "ok": true,
    "entradas": 60,
    "ultimos_7_dias": 60,
@@ -1111,7 +1190,7 @@
    "url": "https://news.google.com/rss/search?q=protesto%20OR%20greve%20OR%20bloqueio%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:53+00:00",
+   "ultima_ok": "2026-12-03T17:56:30+00:00",
    "error": ""
   },
   {
@@ -1119,7 +1198,7 @@
    "nombre": "Google News · Mundo árabe",
    "tipo": "gnews",
    "archivo": "https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/gnews-g8.xml",
-   "revisado": "2026-12-03T17:53:52+00:00",
+   "revisado": "2026-12-03T17:56:30+00:00",
    "segundos": 0.5,
    "ok": true,
    "entradas": 60,
@@ -1128,7 +1207,7 @@
    "url": "https://news.google.com/rss/search?q=%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA%20OR%20%D8%A5%D8%B6%D8%B1%D8%A7%D8%A8%20OR%20%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA%20when%3A7d&hl=ar&gl=EG&ceid=EG%3Aar",
    "via": "feed",
    "ua": "bot",
-   "ultima_ok": "2026-12-03T17:53:52+00:00",
+   "ultima_ok": "2026-12-03T17:56:30+00:00",
    "error": ""
   }
  ]
