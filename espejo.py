@@ -50,13 +50,15 @@ UA_NAVEGADOR = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                 "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
 ACEPTA = "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.8"
 
-TIEMPO = 25            # segundos por petición
+TIEMPO = 20            # segundos por petición
 VENTANA_DIAS = 7       # lo que mira el observatorio
 CONSERVAR_DIAS = 10    # margen para husos horarios y fechas tardías
 MIN_ITEMS = 5          # aunque sean viejas, así se ve que el feed vive
 MAX_ITEMS = 60
 MAX_PAGINAS = 3
-MAX_RSS2JSON = 8       # respaldo de último recurso, con cupo por corrida
+MAX_RSS2JSON = 15      # respaldo de último recurso, con cupo por corrida
+FRESCO_DIAS = 21       # un feed sin nada más nuevo que esto se considera congelado
+TIEMPO_REST = 45       # la API REST de algunos sitios tarda
 HILOS = 6
 
 RUTAS_COMUNES = ["feed/", "rss", "rss.xml", "feed", "feed.xml", "index.xml", "atom.xml", "?feed=rss2"]
@@ -101,10 +103,10 @@ def limpiar(texto: str, limite: int) -> str:
 # red
 # --------------------------------------------------------------------------
 
-def pedir(url: str, ua: str, acepta: str = ACEPTA) -> tuple[int, str, str, bytes]:
+def pedir(url: str, ua: str, acepta: str = ACEPTA, tiempo: int = TIEMPO) -> tuple[int, str, str, bytes]:
     """Devuelve (estado HTTP, texto, URL final, bytes). Estado 0 = error de red."""
     try:
-        r = requests.get(url, timeout=TIEMPO, headers={
+        r = requests.get(url, timeout=tiempo, headers={
             "User-Agent": ua, "Accept": acepta, "Accept-Language": "es,en;q=0.8,pt;q=0.6"})
         return r.status_code, r.text, r.url, r.content
     except requests.RequestException as e:
@@ -132,6 +134,7 @@ def bajar_feed(url: str) -> tuple[list[dict] | None, str, str, str]:
             break
         if estado == 0:
             motivo = f"sin respuesta ({texto})"
+            break        # caída de red o tiempo agotado: otro UA no cambia nada
         elif estado == 200:
             motivo = "reto anti-bots" if RETO.search(texto[:20000]) else "no es un feed"
         else:
@@ -252,15 +255,116 @@ def candidatos(fuente: dict, previa: dict) -> list[str]:
     return unicos
 
 
+def fresca(entradas: list[dict] | None) -> bool:
+    return bool(entradas) and max(e["fecha"] for e in entradas) >= ahora() - timedelta(days=FRESCO_DIAS)
+
+
+def dominio_de(url: str) -> str:
+    partes = urlparse(url).netloc.lower().split(".")
+    if partes and partes[0] in ("www", "es", "beta", "m"):
+        partes = partes[1:]
+    return ".".join(partes)
+
+
+def api_rest(fuente: dict) -> tuple[list[dict] | None, str]:
+    """Entradas recientes por la API REST de WordPress (opcionalmente de una categoría)."""
+    cfg = fuente.get("rest") or {}
+    partes = urlparse(fuente["sitio"])
+    base = f"{partes.scheme}://{partes.netloc}"
+    params = f"per_page={int(cfg.get('por_pagina', fuente.get('por_pagina', 30)))}&orderby=date&order=desc&_fields=link,date_gmt,title,excerpt"
+    motivo = ""
+    for etiqueta, ua in (("bot", UA_BOT), ("navegador", UA_NAVEGADOR)):
+        if cfg.get("categoria"):
+            estado, texto, _, _ = pedir(f"{base}/wp-json/wp/v2/categories?slug={quote(cfg['categoria'])}&_fields=id",
+                                        ua, "application/json", TIEMPO_REST)
+            try:
+                cat = json.loads(texto)[0]["id"] if estado == 200 else None
+            except (ValueError, LookupError, TypeError):
+                cat = None
+            if not cat:
+                motivo = f"categoría «{cfg['categoria']}»: " + (f"HTTP {estado}" if estado else "sin respuesta")
+                continue
+            url = f"{base}/wp-json/wp/v2/posts?categories={cat}&{params}"
+        else:
+            url = f"{base}/wp-json/wp/v2/posts?{params}"
+        estado, texto, _, _ = pedir(url, ua, "application/json", TIEMPO_REST)
+        if estado != 200:
+            motivo = f"API REST: HTTP {estado}" if estado else f"API REST: sin respuesta ({texto})"
+            if estado == 0:
+                break
+            continue
+        try:
+            posts = json.loads(texto)
+        except ValueError:
+            motivo = "API REST: no devolvió JSON" + (" (reto anti-bots)" if RETO.search(texto[:20000]) else "")
+            continue
+        entradas = []
+        for p in posts if isinstance(posts, list) else []:
+            try:
+                fecha = datetime.fromisoformat(p["date_gmt"]).replace(tzinfo=timezone.utc)
+            except (KeyError, TypeError, ValueError):
+                continue
+            titulo = limpiar((p.get("title") or {}).get("rendered", ""), 300)
+            if titulo and p.get("link"):
+                entradas.append({"titulo": titulo, "enlace": p["link"], "fecha": fecha,
+                                 "resumen": limpiar((p.get("excerpt") or {}).get("rendered", ""), 420),
+                                 "fuente_nombre": "", "fuente_url": ""})
+        if entradas:
+            return entradas, etiqueta
+        motivo = "API REST: sin entradas"
+    return None, motivo
+
+
+GN_IDIOMAS = {"es": ("es-419", "MX", "MX:es-419"), "pt": ("pt-BR", "BR", "BR:pt-419"), "en": ("en-US", "US", "US:en")}
+
+
+def google_news_sitio(fuente: dict) -> tuple[list[dict] | None, str]:
+    """Respaldo para sitios sin feed o que bloquean robots: lo que Google News tiene de ese dominio."""
+    dominio = fuente.get("gnews_sitio") or dominio_de(fuente.get("sitio", ""))
+    if not dominio:
+        return None, "sin dominio"
+    hl, gl, ceid = GN_IDIOMAS.get(fuente.get("idioma", "es"), GN_IDIOMAS["es"])
+    url = (f"https://news.google.com/rss/search?q={quote(f'site:{dominio} when:7d', safe='')}"
+           f"&hl={hl}&gl={gl}&ceid={quote(ceid)}")
+    entradas, _, motivo, _ = bajar_feed(url)
+    if not entradas:
+        return None, f"Google News site:{dominio} → {motivo or 'sin notas'}"
+    for e in entradas:
+        sufijo = " - " + e["fuente_nombre"] if e["fuente_nombre"] else ""
+        if sufijo and e["titulo"].endswith(sufijo):
+            e["titulo"] = e["titulo"][: -len(sufijo)]
+        e["resumen"] = ""
+        e["fuente_nombre"] = e["fuente_nombre"] or fuente["nombre"]
+        e["fuente_url"] = e["fuente_url"] or f"https://{dominio}"
+    return entradas, ""
+
+
 def fuente_feed(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
     intentos = []
+    congeladas, info_congeladas = None, {}
+
+    # 1. API REST de WordPress, si la fuente la pide (Desinformémonos: su feed para robots está congelado)
+    if "rest" in fuente:
+        entradas, ua = api_rest(fuente)
+        if fresca(entradas):
+            return entradas, {"url": fuente["sitio"], "via": "api rest", "ua": ua, "intentos": intentos}
+        intentos.append(ua if not entradas else "API REST: solo entradas viejas")
+        if entradas:
+            congeladas, info_congeladas = entradas, {"url": fuente["sitio"], "via": "api rest (sin novedades)", "ua": ua}
+
+    # 2. feeds: la última URL buena, las configuradas, rutas comunes y lo que anuncie la portada
     probadas = candidatos(fuente, previa)
     descubiertas_ya = False
+    caidas = {}          # host -> caídas de red seguidas
     i = 0
     while i < len(probadas):
         url = probadas[i]
         i += 1
+        host = urlparse(url).netloc
+        if caidas.get(host, 0) >= 2:
+            continue     # el host no responde: no tiene caso probar más rutas suyas
         entradas, ua, motivo, generador = bajar_feed(url)
+        caidas[host] = caidas.get(host, 0) + 1 if motivo.startswith("sin respuesta") else 0
         if entradas:
             via = "feed"
             maximo = int(fuente.get("paginas", MAX_PAGINAS))
@@ -278,48 +382,47 @@ def fuente_feed(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
                     entradas += nuevas
                     via = f"feed ({n} páginas)"
                     n += 1
-            return entradas, {"url": url, "via": via, "ua": ua, "intentos": intentos}
+            if fresca(entradas):
+                return entradas, {"url": url, "via": via, "ua": ua, "intentos": intentos}
+            intentos.append(f"{url} → feed sin novedades desde {max(e['fecha'] for e in entradas):%Y-%m-%d}")
+            if not congeladas:
+                congeladas, info_congeladas = entradas, {"url": url, "via": "feed (sin novedades)", "ua": ua}
+            break
         intentos.append(f"{url} → {motivo}")
-        if i == len(probadas) and not descubiertas_ya and fuente.get("descubrir", True) and fuente.get("sitio"):
+        if (i == len(probadas) and not descubiertas_ya and fuente.get("descubrir", True) and fuente.get("sitio")
+                and caidas.get(urlparse(fuente["sitio"]).netloc, 0) < 2):
             descubiertas_ya = True
             for u in descubrir(fuente["sitio"]):
                 if u not in probadas:
                     probadas.append(u)
-    # último recurso: rss2json con la primera URL configurada
+
+    # 3. Google News con site:dominio (sitios que bloquean robots, sin feed o con feed congelado)
+    if fuente.get("gnews", True):
+        entradas, motivo = google_news_sitio(fuente)
+        if entradas:
+            if congeladas:
+                entradas = congeladas + entradas
+            return entradas, {"url": fuente.get("sitio"), "via": "google news (site:)", "ua": "", "intentos": intentos}
+        intentos.append(motivo)
+
+    # 4. rss2json con la primera URL configurada
     primera = (fuente.get("feeds") or [None])[0]
-    if primera:
+    if primera and not congeladas:
         entradas = via_rss2json(primera)
         if entradas:
             return entradas, {"url": primera, "via": "rss2json", "ua": "", "intentos": intentos}
         intentos.append(f"rss2json({primera}) → sin datos")
+
+    if congeladas:
+        return congeladas, {**info_congeladas, "intentos": intentos}
     return None, {"intentos": intentos}
 
 
 def fuente_wp_rest(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
-    base = fuente["sitio"].rstrip("/")
-    url = f"{base}/wp-json/wp/v2/posts?per_page={int(fuente.get('por_pagina', 50))}&orderby=date&order=desc&_fields=link,date_gmt,title,excerpt"
-    for etiqueta, ua in (("bot", UA_BOT), ("navegador", UA_NAVEGADOR)):
-        estado, texto, _, _ = pedir(url, ua, "application/json")
-        if estado != 200:
-            continue
-        try:
-            posts = json.loads(texto)
-        except ValueError:
-            continue
-        entradas = []
-        for p in posts if isinstance(posts, list) else []:
-            try:
-                fecha = datetime.fromisoformat(p["date_gmt"]).replace(tzinfo=timezone.utc)
-            except (KeyError, TypeError, ValueError):
-                continue
-            titulo = limpiar((p.get("title") or {}).get("rendered", ""), 300)
-            if titulo and p.get("link"):
-                entradas.append({"titulo": titulo, "enlace": p["link"], "fecha": fecha,
-                                 "resumen": limpiar((p.get("excerpt") or {}).get("rendered", ""), 420),
-                                 "fuente_nombre": "", "fuente_url": ""})
-        if entradas:
-            return entradas, {"url": url, "via": "api rest", "ua": etiqueta, "intentos": []}
-    return None, {"intentos": [f"{url} → sin datos"]}
+    entradas, ua_o_motivo = api_rest(fuente)
+    if entradas:
+        return entradas, {"url": fuente["sitio"], "via": "api rest", "ua": ua_o_motivo, "intentos": []}
+    return None, {"intentos": [ua_o_motivo or "API REST: sin datos"]}
 
 
 def fuente_gnews(fuente: dict, previa: dict) -> tuple[list[dict] | None, dict]:
