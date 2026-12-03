@@ -25,6 +25,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -70,6 +71,13 @@ MESES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "
 
 _cupo_rss2json = {"usados": 0}
 
+# Google News corta (429/503) si le llegan muchas búsquedas juntas desde la misma IP:
+# se le pregunta de una en una, con pausa, y se reintenta una vez tras esperar.
+_turno_google = threading.Lock()
+_ultimo_google = [0.0]
+PAUSA_GOOGLE = 4
+ESPERA_GOOGLE = 25
+
 
 def log(msg: str) -> None:
     sys.stdout.write(msg + "\n")   # una sola escritura: las líneas no se mezclan entre hilos
@@ -105,6 +113,21 @@ def limpiar(texto: str, limite: int) -> str:
 
 def pedir(url: str, ua: str, acepta: str = ACEPTA, tiempo: int = TIEMPO) -> tuple[int, str, str, bytes]:
     """Devuelve (estado HTTP, texto, URL final, bytes). Estado 0 = error de red."""
+    if urlparse(url).netloc == "news.google.com":
+        with _turno_google:
+            for intento in (1, 2):
+                espera = _ultimo_google[0] + PAUSA_GOOGLE - time.time()
+                if espera > 0:
+                    time.sleep(espera)
+                respuesta = _pedir(url, ua, acepta, tiempo)
+                _ultimo_google[0] = time.time()
+                if respuesta[0] not in (429, 503) or intento == 2:
+                    return respuesta
+                time.sleep(ESPERA_GOOGLE)
+    return _pedir(url, ua, acepta, tiempo)
+
+
+def _pedir(url: str, ua: str, acepta: str, tiempo: int) -> tuple[int, str, str, bytes]:
     try:
         r = requests.get(url, timeout=tiempo, headers={
             "User-Agent": ua, "Accept": acepta, "Accept-Language": "es,en;q=0.8,pt;q=0.6"})
@@ -295,6 +318,9 @@ def api_rest(fuente: dict) -> tuple[list[dict] | None, str]:
         else:
             url = f"{base}/wp-json/wp/v2/posts?{params}"
         estado, texto, _, _ = pedir(anticache(url, fuente), ua, "application/json", TIEMPO_REST)
+        if estado == 0:
+            time.sleep(5)
+            estado, texto, _, _ = pedir(anticache(url, fuente), ua, "application/json", TIEMPO_REST)
         if estado != 200:
             motivo = f"API REST: HTTP {estado}" if estado else f"API REST: sin respuesta ({texto})"
             if estado == 0:
