@@ -6,7 +6,6 @@ on:
     - cron: "17 */2 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
     paths:
       - espejo.json
       - espejo.py
@@ -48,9 +47,11 @@ jobs:
             exit 0
           fi
           git commit -m "Espejo actualizado $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # Publica en la misma rama que disparó la corrida (main en las corridas programadas).
           # "Generar feeds" también publica en main: si se adelantó, se rebasa y se reintenta.
+          RAMA="${GITHUB_REF_NAME}"
           for intento in 1 2 3; do
-            if git pull --rebase origin main && git push origin HEAD:main; then
+            if git pull --rebase origin "$RAMA" && git push origin "HEAD:$RAMA"; then
               exit 0
             fi
             sleep $((intento * 15))
