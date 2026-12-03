@@ -1,0 +1,58 @@
+name: Espejo para el observatorio
+
+on:
+  schedule:
+    # Cada 2 horas, en el minuto 17 (GitHub retrasa los crons en punto).
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - espejo.json
+      - espejo.py
+      - .github/workflows/espejo.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: espejo
+  cancel-in-progress: false
+
+jobs:
+  espejo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      # El script no falla por una fuente caída: el detalle queda en
+      # docs/espejo/estado.json y en https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/
+      - name: Actualizar el espejo
+        run: python espejo.py
+
+      - name: Publicar cambios
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/espejo
+          if git diff --staged --quiet; then
+            echo "Sin cambios en el espejo."
+            exit 0
+          fi
+          git commit -m "Espejo actualizado $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # "Generar feeds" también publica en main: si se adelantó, se rebasa y se reintenta.
+          for intento in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep $((intento * 15))
+          done
+          exit 1

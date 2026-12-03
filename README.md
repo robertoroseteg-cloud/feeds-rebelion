@@ -27,6 +27,34 @@ El estado de cada corrida queda en `docs/index.html` y `docs/estado.json`.
 
 ---
 
+## Espejo para el Observatorio de protesta social
+
+El observatorio corre en el navegador y no puede leer feeds de otros sitios sin
+un intermediario (CORS). Los gratuitos (allorigins, corsproxy.io, codetabs,
+rss2json) fallan seguido, así que `espejo.py` descarga esos feeds desde GitHub
+Actions y los publica en `docs/espejo/<id>.xml`, que GitHub Pages sirve con CORS
+abierto. El observatorio los lee directo de
+`https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/`.
+
+- **Fuentes:** `espejo.json` (51 sitios, las secciones de Desinformémonos, la
+  portada de Rebelión por la API REST y las 8 búsquedas de Google News del panel).
+- **Cada cuánto:** cada 2 horas (`.github/workflows/espejo.yml`), y también al
+  subir cambios a `espejo.json` o `espejo.py`. Es independiente de *Generar
+  feeds*: no toca los XML de los podcasts.
+- **Cómo encuentra cada feed:** la última URL que funcionó, las de `feeds`,
+  rutas comunes (`/feed/`, `/rss`, `/rss.xml`…) y los `<link rel="alternate">` de
+  la portada. Si el sitio pone un reto anti-bots, repite con UA de navegador.
+  En WordPress junta hasta 3 páginas (`?paged=N`) para cubrir 7 días.
+- **Si una fuente falla** se conserva su XML anterior y la corrida no se marca
+  como fallida (para no llenar el correo de avisos). El tablero está en
+  `https://robertoroseteg-cloud.github.io/feeds-rebelion/espejo/` y el detalle en
+  `docs/espejo/estado.json`.
+- **Agregar un sitio:** una línea más en `espejo.json` con `id`, `nombre`,
+  `sitio` y, si la sabes, la URL del feed en `feeds`. El `id` es el nombre del
+  archivo que leerá el observatorio.
+
+---
+
 ## Puesta en marcha (una sola vez)
 
 1. Crea un repo nuevo en tu cuenta llamado **`feeds-rebelion`** y sube estos archivos.
