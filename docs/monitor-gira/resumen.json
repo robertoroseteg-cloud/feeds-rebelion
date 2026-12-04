@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-04T16:02+00:00",
+ "generado": "2026-12-04T16:04+00:00",
  "inicio": "2026-11-20",
  "fin": "2027-01-10",
  "zona_horaria": "-06:00",
  "fuentes_ok": 41,
  "fuentes_total": 41,
- "total": 703,
- "nuevas_esta_pasada": 703,
+ "total": 527,
+ "nuevas_esta_pasada": 3,
  "ejes": [
   {
    "id": "palabra",
@@ -190,40 +190,31 @@
   }
  ],
  "menciones_estados": {
-  "CDMX": 268,
-  "CHIS": 73,
-  "BC": 16,
-  "PUE": 15,
-  "QROO": 8,
+  "CDMX": 261,
+  "CHIS": 69,
+  "PUE": 10,
   "CHIH": 4,
   "VER": 4,
-  "GRO": 3,
-  "QRO": 3,
-  "TLAX": 3,
-  "JAL": 1,
-  "MOR": 1,
-  "NL": 1,
-  "SIN": 1
+  "QRO": 2
  },
  "dias": [
   {
    "fecha": "2026-11-20",
-   "total": 10,
+   "total": 5,
    "alertas": 0,
    "por_eje": {
     "buscadoras": 5,
-    "internacional": 2,
     "palabra": 2,
-    "agenda": 1
+    "agenda": 1,
+    "internacional": 1
    },
    "por_grupo": {
-    "busqueda": 7,
+    "busqueda": 2,
     "zapatista": 2,
     "ddhh": 1
    },
    "por_idioma": {
-    "es": 9,
-    "de": 1
+    "es": 5
    },
    "archivos": [
     "2026-11-20.json"
@@ -231,22 +222,21 @@
   },
   {
    "fecha": "2026-11-21",
-   "total": 15,
+   "total": 9,
    "alertas": 0,
    "por_eje": {
     "agenda": 3,
     "buscadoras": 3,
     "internacional": 3,
     "palabra": 3,
-    "debate": 1,
     "territorio": 1
    },
    "por_grupo": {
-    "busqueda": 13,
+    "busqueda": 7,
     "zapatista": 3
    },
    "por_idioma": {
-    "es": 13,
+    "es": 7,
     "de": 1,
     "it": 1
    },
@@ -256,7 +246,7 @@
   },
   {
    "fecha": "2026-11-22",
-   "total": 12,
+   "total": 10,
    "alertas": 0,
    "por_eje": {
     "buscadoras": 5,
@@ -264,11 +254,11 @@
     "internacional": 4
    },
    "por_grupo": {
-    "busqueda": 8,
+    "busqueda": 6,
     "zapatista": 4
    },
    "por_idioma": {
-    "es": 8,
+    "es": 6,
     "de": 2,
     "it": 2
    },
@@ -278,7 +268,7 @@
   },
   {
    "fecha": "2026-11-23",
-   "total": 6,
+   "total": 4,
    "alertas": 0,
    "por_eje": {
     "internacional": 2,
@@ -286,11 +276,11 @@
     "buscadoras": 1
    },
    "por_grupo": {
-    "busqueda": 4,
+    "busqueda": 2,
     "zapatista": 2
    },
    "por_idioma": {
-    "es": 4,
+    "es": 2,
     "it": 2
    },
    "archivos": [
@@ -299,23 +289,22 @@
   },
   {
    "fecha": "2026-11-24",
-   "total": 13,
+   "total": 9,
    "alertas": 0,
    "por_eje": {
     "buscadoras": 4,
     "internacional": 4,
-    "agenda": 3,
     "estado": 3,
     "palabra": 2,
-    "debate": 1
+    "agenda": 1
    },
    "por_grupo": {
-    "busqueda": 10,
+    "busqueda": 6,
     "zapatista": 4,
     "global": 1
    },
    "por_idioma": {
-    "es": 9,
+    "es": 5,
     "fr": 2,
     "it": 1,
     "pt": 1
@@ -326,19 +315,18 @@
   },
   {
    "fecha": "2026-11-25",
-   "total": 6,
+   "total": 3,
    "alertas": 0,
    "por_eje": {
     "buscadoras": 2,
-    "estado": 2,
     "palabra": 1
    },
    "por_grupo": {
-    "busqueda": 6,
+    "busqueda": 3,
     "zapatista": 1
    },
    "por_idioma": {
-    "es": 6
+    "es": 3
    },
    "archivos": [
     "2026-11-25.json"
@@ -346,26 +334,27 @@
   },
   {
    "fecha": "2026-11-26",
-   "total": 16,
-   "alertas": 1,
+   "total": 8,
+   "alertas": 0,
    "por_eje": {
-    "buscadoras": 5,
+    "buscadoras": 4,
+    "palabra": 4,
+    "territorio": 4,
     "agenda": 3,
-    "palabra": 3,
-    "territorio": 3,
-    "internacional": 2,
-    "debate": 1,
-    "estado": 1,
-    "seguridad": 1
+    "estado": 2,
+    "internacional": 2
    },
    "por_grupo": {
-    "busqueda": 12,
+    "busqueda": 2,
     "medio_libre": 2,
-    "zapatista": 2
+    "zapatista": 2,
+    "internacional": 1,
+    "medio_regional": 1
    },
    "por_idioma": {
-    "es": 14,
-    "de": 2
+    "es": 6,
+    "de": 1,
+    "en": 1
    },
    "archivos": [
     "2026-11-26.json"
@@ -373,25 +362,23 @@
   },
   {
    "fecha": "2026-11-27",
-   "total": 26,
-   "alertas": 1,
+   "total": 14,
+   "alertas": 0,
    "por_eje": {
-    "buscadoras": 9,
+    "buscadoras": 8,
     "internacional": 4,
-    "agenda": 3,
-    "debate": 2,
-    "estado": 2,
-    "seguridad": 1
+    "agenda": 3
    },
    "por_grupo": {
-    "busqueda": 24,
+    "busqueda": 11,
     "global": 3,
+    "internacional": 1,
     "medio_independiente": 1
    },
    "por_idioma": {
-    "es": 22,
-    "en": 2,
-    "it": 2
+    "es": 10,
+    "en": 3,
+    "it": 1
    },
    "archivos": [
     "2026-11-27.json"
@@ -399,30 +386,29 @@
   },
   {
    "fecha": "2026-11-28",
-   "total": 70,
+   "total": 54,
    "alertas": 1,
    "por_eje": {
-    "buscadoras": 26,
+    "buscadoras": 25,
     "agenda": 20,
-    "estado": 15,
-    "internacional": 12,
-    "debate": 3,
-    "palabra": 3,
+    "estado": 14,
+    "internacional": 10,
     "territorio": 3,
+    "palabra": 2,
+    "debate": 1,
     "seguridad": 1
    },
    "por_grupo": {
-    "busqueda": 57,
-    "global": 14,
+    "busqueda": 42,
+    "global": 13,
     "zapatista": 2,
     "medio_independiente": 1,
     "medio_regional": 1
    },
    "por_idioma": {
-    "es": 58,
+    "es": 44,
     "en": 8,
-    "de": 2,
-    "it": 1,
+    "de": 1,
     "pt": 1
    },
    "archivos": [
@@ -431,19 +417,19 @@
   },
   {
    "fecha": "2026-11-29",
-   "total": 83,
-   "alertas": 3,
+   "total": 73,
+   "alertas": 2,
    "por_eje": {
     "agenda": 45,
-    "estado": 23,
+    "estado": 22,
     "buscadoras": 15,
     "internacional": 9,
     "territorio": 9,
-    "palabra": 6,
-    "seguridad": 3
+    "palabra": 5,
+    "seguridad": 2
    },
    "por_grupo": {
-    "busqueda": 69,
+    "busqueda": 59,
     "global": 12,
     "zapatista": 5,
     "ddhh": 1,
@@ -452,7 +438,7 @@
     "medio_regional": 1
    },
    "por_idioma": {
-    "es": 75,
+    "es": 65,
     "en": 7,
     "it": 1
    },
@@ -462,27 +448,27 @@
   },
   {
    "fecha": "2026-11-30",
-   "total": 188,
-   "alertas": 13,
+   "total": 167,
+   "alertas": 12,
    "por_eje": {
     "agenda": 72,
-    "estado": 70,
+    "estado": 68,
     "buscadoras": 54,
-    "internacional": 13,
-    "seguridad": 13,
     "territorio": 13,
+    "seguridad": 12,
+    "internacional": 11,
     "palabra": 4,
-    "debate": 2
+    "debate": 1
    },
    "por_grupo": {
-    "busqueda": 184,
+    "busqueda": 163,
     "global": 2,
     "zapatista": 2,
     "medio_independiente": 1,
     "medio_libre": 1
    },
    "por_idioma": {
-    "es": 178,
+    "es": 157,
     "en": 8,
     "fr": 1,
     "pt": 1
@@ -493,27 +479,27 @@
   },
   {
    "fecha": "2026-12-01",
-   "total": 98,
-   "alertas": 5,
+   "total": 67,
+   "alertas": 1,
    "por_eje": {
     "buscadoras": 34,
-    "internacional": 18,
-    "agenda": 15,
-    "estado": 11,
+    "agenda": 14,
+    "internacional": 11,
     "palabra": 7,
-    "seguridad": 5,
-    "debate": 3,
-    "territorio": 2
+    "estado": 6,
+    "territorio": 2,
+    "debate": 1,
+    "seguridad": 1
    },
    "por_grupo": {
-    "busqueda": 92,
+    "busqueda": 61,
     "global": 4,
     "zapatista": 4,
     "medio_libre": 2
    },
    "por_idioma": {
-    "es": 82,
-    "it": 10,
+    "es": 57,
+    "it": 4,
     "en": 3,
     "de": 2,
     "fr": 1
@@ -524,25 +510,25 @@
   },
   {
    "fecha": "2026-12-02",
-   "total": 73,
+   "total": 56,
    "alertas": 1,
    "por_eje": {
-    "buscadoras": 36,
+    "buscadoras": 35,
     "agenda": 10,
     "internacional": 10,
-    "estado": 6,
+    "estado": 5,
     "palabra": 4,
     "seguridad": 1,
     "territorio": 1
    },
    "por_grupo": {
-    "busqueda": 70,
+    "busqueda": 53,
     "global": 2,
     "internacional": 1,
     "medio_independiente": 1
    },
    "por_idioma": {
-    "es": 64,
+    "es": 47,
     "fr": 3,
     "en": 2,
     "pt": 2,
@@ -555,24 +541,21 @@
   },
   {
    "fecha": "2026-12-03",
-   "total": 50,
-   "alertas": 3,
+   "total": 36,
+   "alertas": 0,
    "por_eje": {
     "buscadoras": 26,
     "internacional": 8,
     "agenda": 4,
-    "palabra": 4,
-    "seguridad": 3,
-    "estado": 1,
-    "territorio": 1
+    "palabra": 4
    },
    "por_grupo": {
-    "busqueda": 48,
+    "busqueda": 34,
     "global": 1,
     "medio_libre": 1
    },
    "por_idioma": {
-    "es": 44,
+    "es": 30,
     "en": 3,
     "de": 1,
     "it": 1,
@@ -584,19 +567,19 @@
   },
   {
    "fecha": "2026-12-04",
-   "total": 37,
+   "total": 12,
    "alertas": 0,
    "por_eje": {
-    "buscadoras": 10,
+    "buscadoras": 8,
     "internacional": 4,
     "agenda": 1,
     "estado": 1
    },
    "por_grupo": {
-    "busqueda": 37
+    "busqueda": 12
    },
    "por_idioma": {
-    "es": 33,
+    "es": 8,
     "en": 1,
     "fr": 1,
     "it": 1,

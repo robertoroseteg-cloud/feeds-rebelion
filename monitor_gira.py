@@ -26,6 +26,11 @@ Después lo reúne todo, sin duplicados, en docs/monitor-gira/:
   - items.json            las notas de las últimas 96 horas, para consultas rápidas.
   - resumen.json          conteos por día, eje, grupo, idioma y estado, y el estado de las fuentes.
 
+Solo se queda una nota si su título o su resumen nombran al movimiento zapatista ("filtro"
+en monitor-gira.json), venga de donde venga: las búsquedas de Google News y GDELT también
+encuentran páginas que solo lo mencionan en un recuadro lateral. La excepción son las
+fuentes con "filtro": false y los medios de "medios_sin_filtro" (Enlace Zapatista).
+
 Cada nota lleva sus ejes (palabra zapatista, familias buscadoras, agenda...), los estados
 de la República que menciona y "alerta": true si cae en el eje de seguridad. Una alerta es
 una candidata para revisión humana, no un hecho verificado.
@@ -291,7 +296,21 @@ def escribir_dia(fecha: str, notas: list[dict]) -> list[str]:
 def reunir(reclasificar: bool = False) -> dict:
     config = json.loads(CONFIG.read_text(encoding="utf-8"))
     filtro = re.compile(config["filtro"])
-    filtro_gdelt = re.compile(config.get("filtro_gdelt") or config["filtro"])
+    sin_filtro = {f["id"] for f in config["fuentes"] if f.get("filtro", True) is False}
+    medios_libres_de_filtro = set(config.get("medios_sin_filtro", []))
+
+    # Google News y GDELT ya exigen que la nota mencione al EZLN: de ahí pasan también los
+    # títulos sobre familias buscadoras en la Ciudad de México, la marcha o el abrazo.
+    busquedas = {f["id"] for f in config["fuentes"] if f.get("tipo") in ("gnews", "gdelt")}
+    filtro_busquedas = re.compile(config["filtro_busquedas"]) if config.get("filtro_busquedas") else None
+
+    def relevante(titulo: str, resumen: str, origen: list[str], medio: str) -> bool:
+        if set(origen) & sin_filtro or medio in medios_libres_de_filtro:
+            return True
+        texto = normalizar(titulo + " " + resumen)
+        if filtro.search(texto):
+            return True
+        return bool(filtro_busquedas and set(origen) & busquedas and filtro_busquedas.search(texto))
     ejes = [(e["id"], re.compile(e["patron"])) for e in config["ejes"]]
     estados = [(s["clave"], re.compile(s["patron"])) for s in config["estados"]]
     ejes_fijos = {f["id"]: f.get("ejes", []) for f in config["fuentes"]}
@@ -322,12 +341,10 @@ def reunir(reclasificar: bool = False) -> dict:
                 lengua = (m.group(1).strip().lower() if m else "")
                 idioma = GDELT_IDIOMAS.get(lengua, lengua[:2] or "?")
                 resumen = ""
-                if not filtro_gdelt.search(normalizar(titulo)):
-                    continue
             else:
                 medio = fuente["nombre"]
-                if fuente.get("filtro", True) is not False and not filtro.search(normalizar(titulo + " " + resumen)):
-                    continue
+            if not relevante(titulo, resumen, [fuente["id"]], medio):
+                continue
             if idioma == "auto":
                 idioma = adivinar_idioma(titulo + " " + resumen)
             iid = hashlib.sha1(e["enlace"].encode("utf-8")).hexdigest()[:12]
@@ -391,8 +408,11 @@ def reunir(reclasificar: bool = False) -> dict:
             tocados.add(fecha)
             nuevas += 1
 
-    # 3. etiquetas y archivos por día (solo los días que cambiaron, o todos con --reclasificar)
+    # 3. etiquetas y archivos por día (solo los días que cambiaron, o todos con --reclasificar).
+    #    De paso se descartan las notas guardadas que ya no pasan el filtro (si se afinó).
     for fecha in (dias if reclasificar else tocados):
+        dias[fecha] = [n for n in dias[fecha]
+                       if relevante(n["titulo"], n.get("resumen", ""), n.get("origen", []), n.get("medio", ""))]
         for n in dias[fecha]:
             n.setdefault("grupos", sorted({grupo_de.get(o, "") for o in n.get("origen", [])} - {""}))
             etiquetar(n, ejes, estados, ejes_fijos)
