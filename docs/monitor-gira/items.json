@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-04T16:04+00:00",
+ "generado": "2026-12-04T16:06+00:00",
  "ventana_horas": 96,
- "total": 300,
+ "total": 363,
  "items": [
   {
    "id": "e48e613bacd0",
@@ -13,7 +13,11 @@
     "busqueda"
    ],
    "origen": [
-    "gn-gira"
+    "gn-gira",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -25,6 +29,26 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "89d96811f1ce",
+   "titulo": "‘Marcos: Otro mundo es posible’ explora la historia del EZLN",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOekl4TUVmZXhrbFZjMFYydmJCTHl5VTRLempvWnRWczJ1c2pCQWZzOUZzbVgzYUE0NzhYcW1KS3hta3RWQ3RLb0s2Zjh6VExsRGpPX0VPX3BTRWpJeDNLTHFtdjROMkEtcVBzTkZRU2VlWTF2T3BGMXJEMUxXcGxZcEdrWlNrVjFCVTYtNGh2MW5sSGxyYXhfRjUxU3BnN1M0b2VIRw?oc=5",
+   "medio": "El Horizonte",
+   "fecha": "2026-12-04T14:34+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-territorio",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "5b65fbadc417",
@@ -48,6 +72,88 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "b8ea6c8ed710",
+   "titulo": "Manifestación de jubilados, reunión del EZLN y otras protestas en CDMX hoy viernes 4 de diciembre; calles afectadas",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeU5ESXFOalhwblZlNmp1M0JuSXlCZEJQaVZXNVNlWWROc09VTzAyVHFGWS1PVEZzOFF1Z3EwRUtyaHM4cjNlUmxVR2JaWWo0MFVObXJwa3pZM1FHR0VEV01OU2VmOTBpMnZZYlhqVDUyb2dMTEtWc0NhSDIxVEEzRTZ5czRpQ21Bb1BLLUVNWQ?oc=5",
+   "medio": "24-horas",
+   "fecha": "2026-12-04T13:02+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "b2e3707e2cef",
+   "titulo": "Lleva Diego Enrique Osorno la lucha zapatista a la pantalla",
+   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOHV5ZEJsS2w0b3NFbmU5QkE5VW5FTm0tOXFOTXRWODloZ2h1UWwyS20tUXJ2UGo1VWJobWdSQTB3UENuMVp1OFhjVmFmSEQ1MzZzakExWWEyOGlNMWY4TjhwNG1ZWkhsZEd2SzN4MVRSc3kwWk9nRGMtTFRCcnNscU8zMlduUzdhUEpyd0VXZWpuTGlFMXRqNTZB?oc=5",
+   "medio": "www.antenanoticias.com.mx",
+   "fecha": "2026-12-04T13:02+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "de8d157306c7",
+   "titulo": "Con el EZLN a la cabeza, la CDMX tendrá una jornada de movilizaciones sociales este viernes 4 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYlJkRU5PTmNGT29IazhoRTlCYlV6Ri1fUFVvMjlRR0xFeExFc3l1WUdOYXVFMFF0N0RaNVNyemRKZFh4R1RJRjVWMi1qYnNKZlRtQW1jTWZONnhUcUdocE9RaTUySmVaQkNWeXVIRUhfMEE1MFJHT0R1dUR5VDFwMmNQTUMzLTc3N1lMcUk0UGZPcGE2bmVhZjdaUkdzV1MtbmItMTd0UXFZWWw1MkVLVnYtaGJLZ0JqRGNLbjlITXZ4Y0hmbjFYTEtsbmdTQ01aeUNTYmxvd1l3b3NVMXd1RndQTlBPaC1N?oc=5",
+   "medio": "UnoTV",
+   "fecha": "2026-12-04T12:59+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "agenda"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "ef820608bb3a",
+   "titulo": "Piden a zapatistas manifestarse por vías legales",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS21rcHBTLTVvQXc3MTZ5SmJPT3NxLVE5bzV2cUd2QW9lZDN2WlZmSmtmR29xZDZEVFQwN2wzZHJMTTdacmNYVEFhVVhhLVBWSFN1d09qYXM4SGkwcEhTNE15c1hlR1cyX2MzMkdjeUVDYUNtTXJhNkhQbXJ5NjltZTl2ejB6enFXVnBsbjVmVF9ZQWox0gGaAUFVX3lxTE9GdnFqdy02SGV3ZVdIN3BaZEZ1SzBtTzZ4M2p4SmM1TjdUdjk0LUwxeTJIaWFoYlRsVlg5V2E5M05jX1pTeDNDZjQ0ajdCeXh4eGNJNU9RcktDcXdiVzRWUHpiSWdTbmRPSzMzbGVwOXRnZTJZMUhMZncyQjcyb1dmT3BibHZUQTZ3TW52VzZhZjhQODdtRWp3Znc?oc=5",
+   "medio": "Cuarto Poder Chiapas",
+   "fecha": "2026-12-04T12:11+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "85c13b6844c6",
    "titulo": "Dan seguimiento zapatistas a los casos de buscadoras",
    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbExfWUFMMl9GOGZycFBUM21QdndPakEtLWhhX2djTmsyaWM5NUNiVVNyR3ZtZWp3OUszUHp6S3N5d0dkZ1lfX0lRYXBQajRET1cwcGxqemh4RS1nYTJXVEhrSkxqY0NrWHpBTC1GRFozM0tmQm5mQWExazl6dHpvd1RGZG1obWtwYW1YcHFJWnJEc2RpQkhHaFRUbmwyTzR20gGgAUFVX3lxTFBsTF9ZQUwyX0Y4ZnJwUFQzbVB2d09qQS0taGFfZ2NOazJpYzk1Q2JVU3JHdm1lanc5SzNQenpLc3l3R2RnWV9fSVFhcFBqNERPVzBwbGp6aHhFLWdhMldUSGtKTGpjQ2tYekFMLUZEWjMzS2ZCbmZBYTFrOXp0em93VEZkbWhta3BhbVhwcUlackRzZGlCSEdoVFRubDJPNHY?oc=5",
@@ -57,7 +163,8 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-ezln"
    ],
    "idioma": "es",
    "ejes": [
@@ -78,7 +185,9 @@
    ],
    "origen": [
     "gn-ezln",
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-buscadoras",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -101,7 +210,8 @@
     "gn-gira",
     "gn-cdmx",
     "gn-animal",
-    "gn-espana"
+    "gn-espana",
+    "gn-ezln"
    ],
    "idioma": "es",
    "ejes": [
@@ -134,6 +244,29 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "6e353b3985c0",
+   "titulo": "Encuentro histórico en México: Madres buscadoras y zapatistas inician la Gira por la Vida",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdEZYOHAwa3pJQkZXelp1WUtZejB0S3B2ZktyMHFGNHFKVUJEcmdHUFpzbzJpcEk1cjRqMkFBRXYtSnhNU2xVdHJpVHhGczdjZmtmT25FTVh5eTNaaXNRSkhscGJnbjIzV3lrNEJQZ1hzSFJxM2pBU28tSDJvbEZfSGFSZlNtY0xldVFfakVtZ01XVUktTEpYY1JMVlFGTnp0cl9MSE5lOEEyZFVVal90TnBtWEpLUQ?oc=5",
+   "medio": "Enfoque Digital TV",
+   "fecha": "2026-12-04T10:24+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "add6bed77d7a",
    "titulo": "Apoyará el EZLN a colectivos en la difusión de fichas de búsqueda",
    "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uME9jVmdrcGNTQkxjOGFZZ2stZk1EdXpZcm5VOUVFckVmV1pzSXo1Rlo1bjZ1WjBEVEN3d2NfdWF2bjl2bVpyRnJiSnJjcHY3akdfZldnbnVDS3FFenRXeWpMLVBXZw?oc=5",
@@ -154,6 +287,29 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "38f4d7431a5c",
+   "titulo": "México: Familiares de desaparecidos sostienen encuentro con representantes del movimiento zapatista",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWk1nX1oxaHFhaXRpMFNoQldDVmVaRmphd1pkN08xMzBBNmJsNWZRMVpSd2hVTXgzaUQ0eU9FaFdFYXNXSzZHS0lJMHpKaW4zMjRKR1lUMG9fU2tiZUd6QlFsQkQydzhPMjVvdDZacE5hWVhfQ3ZQY1dWSXZYa3VjYmpjWXBVRlRfa21xX2lRY0IxeFNyY3hFNGdUTmZITGZi?oc=5",
+   "medio": "teleSUR",
+   "fecha": "2026-12-04T10:03+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-recorridos",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "276f8b12d4d0",
    "titulo": "De Ciudad Juárez al encuentro zapatista: familias de desaparecidos llevan su lucha a la CdMx",
    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3Q0aUt4Y1lWbjZRSEN6LUtsY1BNZkZERm16enJySDNwQkEwYjFaNTdNMGQwNXJkMjhyYWJkRm9uTlBEb2w2UjVWMUU5TkZBYlV6TXV2MVZQZ0lQa19DeDRTSjN1TkRTbTc0dHZZdUd5aE1DQmpZQzNQSnRWdThNVnhFeDB0UnBhS3NQMmlLcWx4TUh2SldSaENhblZIaDkxWHJPOUwwMFgxd04tREpDX2dNeUxIdDBqYktwQ1lUaFp3TEdGeTBGUVZn?oc=5",
@@ -165,7 +321,8 @@
    "origen": [
     "gn-gira",
     "gn-ezln",
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -233,7 +390,8 @@
    ],
    "origen": [
     "gn-buscadoras",
-    "gn-espana"
+    "gn-espana",
+    "gn-ezln"
    ],
    "idioma": "es",
    "ejes": [
@@ -264,6 +422,27 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "4169d910b648",
+   "titulo": "PIDE Mario Guillén al EZLN respetar la ley ante su rechazo a carretera",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUVKT3B4UDByaDU3YmV3c3FfVmtaYnc3dU5qenpnQ0tsNDV3MVFMa19ZZUFROXMzVmtJdDl1WVBGM25fSENWcG9pei0yWmE2TUlld21GM01lSDhra25YSkQtLWd4LWd0ZkI3U0tuQnRQR3Mwc2ZLRGNGOHkybWVwQV9zdjNVZF82M2hhcXl2aGhlMDBYZ253NElCZUhQdW8?oc=5",
+   "medio": "El Sol de Chiapas",
+   "fecha": "2026-12-04T05:37+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "debate"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "595db67afa11",
    "titulo": "Comienzan los encuentros entre los zapatistas y las familias buscadoras en Ciudad de México",
    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkh0bGhJNHd5NlRnX2ZNN3NZOHV2OHI0aHpuMTVqZEJfYThrZDJFVXBlZlBQc1NSclM1cjZySTZoSVBaME51TkdRc3JaOElXdXp0UlVZRk5VQnY1VngyNEkyZDV1cmhxRlQ3ZGdGZXdPVmNsTy1icF9wT2F4RlNNUjhjVE1NTFBzUmxialgtSnFFRGxZemJiX2Z0VGNmVm5qRU05MXVQZw?oc=5",
@@ -278,7 +457,9 @@
     "gn-buscadoras",
     "gn-cdmx",
     "gn-elsalto",
-    "gn-espana"
+    "gn-espana",
+    "gn-agenda",
+    "gn-recorridos"
    ],
    "idioma": "es",
    "ejes": [
@@ -300,7 +481,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-gira",
+    "gn-buscadoras"
    ],
    "idioma": "es",
    "ejes": [
@@ -309,6 +492,51 @@
    "estados": [],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "a5e53d4942cf",
+   "titulo": "EZLN acuerda apoyar la difusión de fichas de búsqueda de personas desaparecidas",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ011am5SYVNJSUhfZ3RaQmZ3WUNpOEVmU1dEMTAzc1RKYklTeVVxZmtCajhSZkJTbF9kTDRPNTdXNmdaMGYzdWUyaXR1aG9BV3dLc3dxODhDVmFpWFFNYkJyNWVtbWhQaW82LTdCOUE0X05FVVRIdzBTcmVxR3A3d050MnJIcFlXOGZjTHRqX1lDNkR6aTByNTVXdHpRVEI2QUw1cTlTMU5jS2ZfWXdxVlVkNDFoUjliSnhza3hPQkxoLW5DenhWUEVYOXBfUQ?oc=5",
+   "medio": "Entorno Político",
+   "fecha": "2026-12-04T03:07+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-recorridos",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "9aa026844ee9",
+   "titulo": "Zapatistas y buscadoras acuerdan difundir fichas de desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1FfeENyTVVib0lBalhyTWxVZEZZMC1VZkpHQTN1NXRkbGQ4UUhxQTcwdHRtcGQ3TUtDUUxrQTdSd29kdFk4QnRtd0ZjM1R5b2hLeXdJUnRiNUhiMDdDWF9XU3NDMFk2RUE2RE43djdMSW9PdWtyT1EtbVNZXzRFN2F3?oc=5",
+   "medio": "El Congresista",
+   "fecha": "2026-12-04T02:37+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-buscadoras",
+    "gn-recorridos"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "0bc40511bfbb",
@@ -321,7 +549,9 @@
    ],
    "origen": [
     "gn-buscadoras",
-    "gn-cdmx"
+    "gn-cdmx",
+    "gn-ezln",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -345,7 +575,11 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-territorio",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -365,7 +599,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -386,7 +623,11 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-gira",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -431,7 +672,10 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -452,7 +696,9 @@
    ],
    "origen": [
     "gn-ezln",
-    "gn-cdmx"
+    "gn-cdmx",
+    "gn-gira",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -462,7 +708,36 @@
     "CDMX"
    ],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWktMNXRzSllvRWRSRUVGOTFBQ1c2dkZXMnVqa2Zyc1drSVhQUU1Gakk2dEJnQUFKNmJLSmYzYnA5LXEyT09lcWJ6LWRCNzFzVHllcVFKVVJrUFFUcjJSQk9VdUVuSHpQSEdqUkc3ZFF4SWNkZkVmM3ZOOUFPSUZwS2VaWW95a25VbUpscktzVWI5M2PSAZMBQVVfeXFMTlpLTDV0c0pZb0VkUkVFRjkxQUNXNnZGVzJ1amtmcnNXa0lYUFFNRmpJNnRCZ0FBSjZiS0pmM2JwOS1xMk9PZXFiei1kQjcxc1R5ZXFRSlVSa1BRVHIyUkJPVXVFbkh6UEhHalJHN2RReEljZGZFZjN2TjlBT0lGcEtlWllveWtuVW1KbHJLc1ViOTNj?oc=5"
+   ]
+  },
+  {
+   "id": "b0e3ba4bec0f",
+   "titulo": "Buscadoras por la Paz Sonora acudirá a encuentro con zapatistas en Ciudad de México",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWWtUcTBHUmducHdCem92a3lXS0dfWm9WQ1BOalFDaUc5M0duTU5tVVpKZnZVanNLUktwWXFQWlk4clUtMXQxZXpvRTBEZV81MXM2aUE1U3JBa2lhUDF5MXJCNnpFU3JXRE5VaGROaWY1T0NVZUUtMGtsbk5WVHp1a292VXA1MWg2azYya0ZGSDhmQVd4cjRxLW5NV1NmcUljRE5VM0dSVEpzMjlEZWJzSTFPNEZIaWNDZnpCdWY2R1FhX3hkLW02M0RNRHFNRGxr?oc=5",
+   "medio": "El Sol de México",
+   "fecha": "2026-12-04T01:05+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX",
+    "SON"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "41d42cc1650a",
@@ -474,7 +749,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-ezln",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -508,6 +785,51 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "3794c2c7602d",
+   "titulo": "Marcos otro mundo es posible: Osorno analiza desaparecidos y zapatismo",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzI1MHNhNTJaR08yNGoyb0cxbndXc0ZScU5VaXROcWpoVDBMUTZrS0ZCWGZUNmY1MDJoMVoxODJYeXhzUTh2ajNUY0NSQ1Zyd0MySmJSUzR2T1IwR2NLeTk4NkI5OXhOVHR2SnRtaTYyYTJEek9qZWFBZ2FsQmVxM2ZiZ2VFbzJJdnNEdzk0V2dOMjRLcTRoN1Jyam9lUzctNmYxOQ?oc=5",
+   "medio": "Quadratín México",
+   "fecha": "2026-12-04T00:38+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "091ce1744b78",
+   "titulo": "EZLN y Movimiento por Nuestros Desaparecidos acuerdan colaboración",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXRheFpiYVowbG9mZDFfTU1EdEpBSGIySzBJTWJYeUh5aHlIeHIyNGZXYmZPNTE2LW5VSDlaWG14Umo3UGlkQ0pZeFVGRG0wY1lMZjR0ZmI2ZTZQYzgtU0dHVEZUWi02MmkzU1Y5N0dvdkZxdGt4NFVwajNFWmkxdEhTSW5pT01PRFJ2UDlFTmdvQ3FBWFhrQ1p4VkNTd9IBowFBVV95cUxPdXJEQlNPU0xtVm9tVFZXYzVwbkRkTHRNeFRxa0NHMWNyRlBCM0ZBVmU2UnpHUGlYTEoxM2ItS2JOVy01dmdMMzc1TlYzZFpaUXYwbmE1czNNMDBDTHNPOTlWeV9zT29VVDBPNGhpeUxCaHR3YzFzY0tuZkxsYXVxQjQ5UWFFaUNSdURWR1NhU3pGUlFLMFNQVVhtcnM0cmhlRkk4?oc=5",
+   "medio": "Pulso Diario San Luis",
+   "fecha": "2026-12-04T00:26+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-estado",
+    "gn-recorridos",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "1964fc17d262",
    "titulo": "EZLN sostiene tercera reunión privada con madres buscadoras en la CDMX; acuerdan difundir fichas y buscar apoyo forense internacional",
    "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNczhwVGRxdE1YcUdMSnhxTmEweXpzdzJ4ZDloNGkzOHZ4ZjJoRW5EMHZPZlJ0T043OVZJMlpTVjhVYUdNNkw3QnpSZUw0WUc2RGlFb094ME5yem1RSUJLUXQ1Y0tSdGdUY1BkM0ctQTVjNkFBajE5QUdEM3puRkZLMWZGaFlaZk1Fck9BalpSMFEyblhENkZhb0VpTmoycnZrTjFmUmhHWldaWXVtU2VlTzBLSTQ2c2J0SzVtUUlGT21JWWc1aFI1MWZLVVZsN3RkSXVEcTNEODd4OXJyZkNTbkpKZjZkdkFlLVFTX045ZXgwNnBTdXN5VjE5TTNQd1Y4LXlfRk0tNkd6Zw?oc=5",
@@ -531,6 +853,27 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "888520fbf308",
+   "titulo": "Documental “Marcos. Otro mundo es posible” es estrenado en el Encuentro internacional de periodistas",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZDJDQWdwaklaRzhLa0FvY1lRWG1PZ3ozeHNsRzNPY0pWT3JLeEhZZXVtM25wX1A0VC1aajZMVmY4dmlSaTdDaVQ5RGdOQmplLURhcmFHWGlwVFdzakI3RTNELU9TaVZKZzVTREoybUdCSEpVVk9kRTNHY2x5eG1CdDhDc2VMQlFTYm5pc0Z5Z3Mzc1VxZFlIMVZLX1V1bXpFR29WMFJCNFVMVUc1SmFqdEwxektwbkVJVVNWQ2NMeXdRSERO?oc=5",
+   "medio": "Universidad de Guadalajara (UDG)",
+   "fecha": "2026-12-04T00:22+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "internacional"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "14157f15d4ec",
    "titulo": "Madres Buscadoras de Ciudad Juárez buscan viajar a CDMX para reunirse con la Comisión Sexta Zapatista perteneciente al EZLN",
    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWW5GWjRDOWJ1YkhpdktwUjVOajBBaWM1UTlPY3JFdDh5VE1mS0t5Zm13MzZtNTFCeVQ1Zk84N1F1QjNmSnZuN0FJamlHNlB3WTEwMG9PYlN0MWctbk1xUDVMRFd6N1AzaldlajlsbWZ0V21iZnJqNmhITWhFQl83UHFxTzRHdkZMRzFOZmZzMkh5cjhOMWxCUkw1ZVpXMlh3THpPaEtKMzFmWmRqOFVVdVJaS3pBc21QMF9OUng4bnFTYkdQSTR3QTdQQXN2OXhqVVJ5bnRNdm1tOG9NUU54OUZDZ19yb0R1UWVxTmZB0gGCAkFVX3lxTE9ucjVSR0VOUk8yQ1Q0Y3ZlaTJVX0hNa3R3Q3ZZTmZyNWdaSWhCWlNBNmZkbGpRaUNDd0VoQV9VQ29aRjFaa1h1d21qczFSbVFWYnhFSUlYakJIMFp6R1Njallsb2JCMFZsUUdxeFM1eEhlcFRQWEJXeUtGOXNYMzM4VmlVZUZNanlCVFN1RFl4bWJjOFMzUTNoRXJjQXY0QklnY3BXWkxIeElEYU40d0MtVzJvUnhaYTlFX1RpaGxXZ0lxVTF5NmxRLWFUSUlQRnJ6N3FjOEwyMXRxejB6WkdaX3Brc0NrTlc3dFI1Ui1KUmpoRHgtZmwzanU2TEt5Z01nQQ?oc=5",
@@ -541,7 +884,10 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -553,7 +899,53 @@
     "CDMX"
    ],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbnI1UkdFTlJPMkNUNGN2ZWkyVV9ITWt0d0N2WU5mcjVnWkloQlpTQTZmZGxqUWlDQ3dFaEFfVUNvWkYxWmtYdXdtanMxUm1RVmJ4RUlJWGpCSDBaekdTY2pZbG9iQjBWbFFHcXhTNXhIZXBUUFhCV3lLRjlzWDMzOFZpVWVGTWp5QlRTdURZeG1iYzhTM1EzaEVyY0F2NEJJZ2NwV1pMSHhJRGFONHdDLVcyb1J4WmE5RV9UaWhsV2dJcVUxeTZsUS1hVElJUEZyejdxYzhMMjF0cXowelpHWl9wa3NDa05XN3RSNVItSlJqaER4LWZsM2p1NkxLeWdNZ0HSAYICQVVfeXFMT25yNVJHRU5STzJDVDRjdmVpMlVfSE1rdHdDdllOZnI1Z1pJaEJaU0E2ZmRsalFpQ0N3RWhBX1VDb1pGMVprWHV3bWpzMVJtUVZieEVJSVhqQkgwWnpHU2NqWWxvYkIwVmxRR3F4UzV4SGVwVFBYQld5S0Y5c1gzMzhWaVVlRk1qeUJUU3VEWXhtYmM4UzNRM2hFcmNBdjRCSWdjcFdaTEh4SURhTjR3Qy1XMm9SeFphOUVfVGlobFdnSXFVMXk2bFEtYVRJSVBGcno3cWM4TDIxdHF6MHpaR1pfcGtzQ2tOVzd0UjVSLUpSamhEeC1mbDNqdTZMS3lnTWdB?oc=5"
+   ]
+  },
+  {
+   "id": "2dfea01f6927",
+   "titulo": "‘Marcos: Otro mundo es posible’: Diego Enrique Osorno revela los secretos del documental sobre el zapatismo en México",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPV0UyUzNUVUVtaVphcm9OcU5tZno4RnM3WFA0b0ZPNjVCZTAyXzEyalZQS3hvUERMVDZIcTZlSml3NWxkbllZdHNvNnZic1poNDB0TGloQkVvaUM0TDJRNlpHV1VUUlUxMWxMU09yNXJKNmJUZllKYV93YkEyMDVHLTlIdll6bkNyMm1acnVOQ0NWY0ZhZl83eVUxVTNIcURnZjNwSzY4Sk04ZkVsb2xGbzlKRjhkSmhqck92TlB4VU4wWklnWXdMMGIxTlpOWEZlNEgtaVNFWGRwYXFNSnJmOVcwcmprV2JmemZqbWNMWlRmd2d4SndKaFNaX08?oc=5",
+   "medio": "Récord",
+   "fecha": "2026-12-03T23:29+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "65fc15876368",
+   "titulo": "Buscadoras por la Paz Sonora viajarán a CDMX para reunirse con zapatistas",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVhnQXpwMlFST05scDlDblM1dGVQVFFKd0tpMkpkb2EySXA0eWVzX3M5MHlfWXNiQURfN2doQTlnTnVjYnpNdXl0b29tbTlpUTdrTWdXVjRYMnJudGgtRk5YTUV1bERmb2dFSDZuYVA3WDhYaEZhM0VQQ2Y2WmFNNHlXc1FhTkN3SnY0VDdYbDFvS1hIbW5sLW9LSGJBUUwxdGJvMkJIUE5wZE1peEE?oc=5",
+   "medio": "Medios OBSON",
+   "fecha": "2026-12-03T23:28+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX",
+    "SON"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "334fc1e05afd",
@@ -566,7 +958,10 @@
    ],
    "origen": [
     "gn-ezln",
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-estado",
+    "gn-espana",
+    "gn-buscadoras"
    ],
    "idioma": "es",
    "ejes": [
@@ -576,7 +971,9 @@
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00",
    "enlaces_alternos": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmFFdURYd1lXaWg5bnlrWHBVeVphemV4V1hxM3pSRWJXR3pGRkgybWFqclNtMTRTVWZ2Y291UjUyYVhiVDRnMnR5SEZKeTk4OEpjdlpiWHY3UXJfWWNPT19lSmUyXzZ4eEU2Nk9ZcXFfQXJTR3g5emNrajlOTFItdHowN1M2R0xwSUY2Z2ptaHg?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmFFdURYd1lXaWg5bnlrWHBVeVphemV4V1hxM3pSRWJXR3pGRkgybWFqclNtMTRTVWZ2Y291UjUyYVhiVDRnMnR5SEZKeTk4OEpjdlpiWHY3UXJfWWNPT19lSmUyXzZ4eEU2Nk9ZcXFfQXJTR3g5emNrajlOTFItdHowN1M2R0xwSUY2Z2ptaHg?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVnQwZE8wZ0FMV2dyYzRWZnBJT0FpSFBxcWxfcGJySnk1YzNUdlFFcHBKNlNwLUNFbHdIWE9qS3VENGlxcnBacVdYUENSUXphX2tBT2FmNmtTejA2aC1fRTN4U000SVlHaGhTc0pSeUc0cGJLVlg0S3lNOGlBZk5zYlM3Z2F6WEFJS2JvT1BTRTBVMGlKc055cVNZdDFENjY1ZXh3eEI4MVNxVUd5T0ZMeGVtWELSAbQBQVVfeXFMT1Z0MGRPMGdBTFdncmM0VmZwSU9BaUhQcXFsX3Bickp5NWMzVHZRRXBwSjZTcC1DRWx3SFhPakt1RDRpcXJwWnFXWFBDUlF6YV9rQU9hZjZrU3owNmgtX0UzeFNNNElZR2hoU3NKUnlHNHBiS1ZYNEt5TThpQWZOc2JTN2dhelhBSUtib09QU0UwVTBpSnNOeXFTWXQxRDY2NWV4d3hCODFTcVVHeU9GTHhlbVhC?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbFQ1QUFPTWdaRG9KOS1zbUpuZzNIeEZuQm9Dc0lpeU0xYkMtWnBGNGJGc2tXY2tiWVM1d3kxXzVHaHB3TzRmQklKeS1YblVxNjk2dFV0bDhkbjNWaHN4bV9vdDBGbDVMMDJncG14clFqelI5RHZ6TE1MVEZlbTU2SDVoUjNkQ0lVUmZYUDlYbXZ3WWZXcHI2QWxZVWFvdU1saWpwVU9TMkV5cUZvNkhPcVhMYjhEbTBsdTVacTVicUtoWW1X0gHKAUFVX3lxTFA4X0NXNS1HVFowVENHRk5fekhDcm9UMC1qeDh2bnBsWVdzVHFHQmJwYV94c09iSWpvZkFMeFc1VURJREpPd1lHb0xoSWFJVTJaVXYwd3Q1c28wakdwUFJhc0FqRk9ybWNpUEhXTEY5NU1qQXdxU3ZITFZ2LVlDcjE3TEk2MkpsNFV4RW93QlRjZVppUHc5aXJYSl9BMmxJdVVrRDlsX3dSR2VNcVQ5MG00bEpmOWw2X280d0Iwb1dVUWFZUlRfalU5LWc?oc=5"
    ]
   },
   {
@@ -586,10 +983,12 @@
    "medio": "puentelibre.mx",
    "fecha": "2026-12-03T22:30+00:00",
    "grupos": [
-    "global"
+    "global",
+    "busqueda"
    ],
    "origen": [
-    "gdelt"
+    "gdelt",
+    "gn-gira"
    ],
    "idioma": "es",
    "ejes": [
@@ -600,7 +999,10 @@
     "CDMX"
    ],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzVnTWZQWm9tMzNpdHJQNi1vWG05dElHXzhRWlhXR1hBSEgtS3dYcllBNU1jdWREbG03MEFpRnJBOTZLV1N6dEkxSllLQ1kzNW93ZDhGa3dUSi1MN3BNMkVvbXJWU083S0pIRmZyVFJHV29uZFBDN3RyNm1HbVpwT1RYYWdFZ3FQM1IwbU83WFRQSUU?oc=5"
+   ]
   },
   {
    "id": "5ef30a4a7fb1",
@@ -613,7 +1015,9 @@
    ],
    "origen": [
     "gn-ezln",
-    "gn-espana"
+    "gn-espana",
+    "gn-gira",
+    "gn-recorridos"
    ],
    "idioma": "es",
    "ejes": [
@@ -638,7 +1042,9 @@
    "origen": [
     "gn-ezln",
     "gn-buscadoras",
-    "gn-jornada"
+    "gn-jornada",
+    "gn-recorridos",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -647,7 +1053,10 @@
    ],
    "estados": [],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSzBpSWppU2ZBU1MzZUpuX2VHNjMwclYwU25LQ0dDM3ZMZURoSE1hSlJFd1djOElxb2tFSWdVUG0xRlVMVG5ORGdwdTMzdzk1Z1VPT09MbWRuZ1BFMl9MNm1qWGVnbEVFWDF5WGYwa1hZTlZrVS1aTmZnb295TGZaZkFEV1dJQVJWSnBsYU1SaWVPeXZTS2pTZmZ1RHJ6aHJ0RE8waTVMV29fTTJfcUVmRFRTMW9Pcm5mZWtQdUFsNS13RTEyLXVTYktLck5aNXVf?oc=5"
+   ]
   },
   {
    "id": "9d44b3f078d9",
@@ -659,7 +1068,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-agenda"
+    "gn-agenda",
+    "gn-gira",
+    "gn-buscadoras"
    ],
    "idioma": "es",
    "ejes": [
@@ -680,13 +1091,38 @@
    ],
    "origen": [
     "gn-ezln",
-    "gn-proceso"
+    "gn-proceso",
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [],
    "estados": [],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "9d541b64025d",
+   "titulo": "Subcomandante Moisés recibe a familias buscadoras: así las abrazó el EZLN",
+   "enlace": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE50M2dROURNX1NxLVkzQngxNXhpUS1ETlVfWmdqRmQ2M19uNHotbDdZVFlSMEstd0l4X1ptWmNPRGQ1dw?oc=5",
+   "medio": "YouTube",
+   "fecha": "2026-12-03T20:52+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "palabra",
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "957bbee21691",
@@ -718,7 +1154,10 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-agenda",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -740,7 +1179,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-buscadoras",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -781,7 +1222,9 @@
    ],
    "origen": [
     "gn-buscadoras",
-    "gn-territorio"
+    "gn-territorio",
+    "gn-ezln",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -801,7 +1244,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-agenda"
+    "gn-agenda",
+    "gn-gira",
+    "gn-buscadoras"
    ],
    "idioma": "es",
    "ejes": [
@@ -811,6 +1256,28 @@
    "estados": [],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "722a97b3955d",
+   "titulo": "Capitán Marcos y el EZLN despliegan gira con buscadoras",
+   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkdEczZQX2JfdmQ5bEQ1dE5ybXJnX3Vyck9pQXY5ZTZLRlc5YldicDNxUGR2cUlVTEdUMUF4QmtsZ0RwWUpJU01jT1dMSDRKNU9rOFRzM0wtd3N5YTlOWWQ5TGhNMEtMeEhnQ29hZk5TWUU0ZnZOQlNnaUlmU0tRc0E2d0p2cF9NUWVqcQ?oc=5",
+   "medio": "Caribe Peninsular",
+   "fecha": "2026-12-03T18:04+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-buscadoras",
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "palabra",
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "66aca2d3d7fe",
@@ -853,6 +1320,27 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "1c2558bae588",
+   "titulo": "EZLN abraza a buscadoras y acuerda difundir fichas",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5sN1NxYk5CaDZJT3F6YTVtQlpCNkJYMGdzcFQwT1cwcUtacUF4TUk3NVUzemRZM2R0c3lvN1g3VC1uX2o1anBXZEgwcUt5NlNhYTZudDVITkMwT1VlT0NaSmMtNHNuOXBnVXVUZC1yTnd1OGUwb0s4ZlNxcHZ5YnJaaktqVXlvaEhlUGJ0OEVaVFZ5cFHSAZsBQVVfeXFMUGhfMjVINjY4MFBLSU1rWFFBUlMtUlJWWjlmdkljM2pubUs4bmQxWTdSc2ZvOHptdHVLUWpLeUxTMXlvWDk3V0NSWm1YWlBya0tHNENPbFhHbEFOTnZoU1hnMHMwS19qX1BzS0RMSFotNUt2bHVsbVF3N0gzWVhPUGVMSzd1NGlMc1gxSTZjWXlJVF96SEJvNFRRekE?oc=5",
+   "medio": "La Tarde de Reynosa",
+   "fecha": "2026-12-03T16:25+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "7546280f9f9c",
    "titulo": "Subcomandante Marcos il rivoluzionario senza volto arriva su Netflix",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlJ6VDV1S0FoeVNMMTJJUlNNc0ZqVndjYUFUZTRZRnpaeW1MREhsVUI2SVNLejRtZ1EyUGxMVEtINmQ5MjlJWlhBc245TU0yOTg0al91Nzk4Z2hHV29GeFZFaXczVFF0dTFleml4THdhM0V6cjZsRThIYS1nbXpQT2E2ckJKdmhjLVp1U1ZsTG03UmFFREJBb0p2dnNVcEZWQXVybmEtamFMWDdMREtjcQ?oc=5",
@@ -887,7 +1375,8 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-espana"
+    "gn-espana",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -895,7 +1384,10 @@
    ],
    "estados": [],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObjVwVW5lbjFob2FnUWx1dy0wRnVaaHBfOXdYc0tOV2ZWQTBTUTM2Q3hlX1I5TlJ3YTBRSG9NOU1yU2hxYl9Qb3dtVUdEN05MVkRwTTZSbmdHamFhc0YyQURmcnA3QWpSMF9RbmJNdklNM3JBQldRYi10YTUzNU9CN2ZVVmRYTFhhYVBR0gGLAUFVX3lxTE5uNXBVbmVuMWhvYWdRbHV3LTBGdVpocF85d1hzS05XZlZBMFNRMzZDeGVfUjlOUndhMFFIb005TXJTaHFiX1Bvd21VR0Q3TkxWRHBNNlJuZ0dqYWFzRjJBRGZycDdBalIwX1FuYk12SU0zckFCV1FiLXRhNTM1T0I3ZlVWZFhMWGFhUFE?oc=5"
+   ]
   },
   {
    "id": "ca1f39c3e2eb",
@@ -938,6 +1430,28 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "fb6824f9e35d",
+   "titulo": "Se reúne el EZLN con buscadoras",
+   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZGFVUEtiamhnbFc5M0h5UVpXb3poSEhYRVp2ZnRRLURTRkJvYTJiSzVDbEVGM1ZQaFRrTGtLeFd3RFU5RkJVYUlnTGN2ZTh2bThpb1ByVlZjQ1VRUWFMV1o4dVBaY296RDBHbDRBd05TU2JFLVJBNW0zUi1XcjFsSlhpc2jSAYQBQVVfeXFMT2RhVVBLYmpoZ2xXOTNIeVFaV296aEhIWEVadmZ0US1EU0ZCb2EyYks1Q2xFRjNWUGhUa0xrS3hXd0RVOUZCVWFJZ0xjdmU4dm04aW9QclZWY0NVUVFhTFdaOHVQWmNvekQwR2w0QXdOU1NiRS1SQTVtM1ItV3IxbEpYaXNo?oc=5",
+   "medio": "Cuarto Poder Chiapas",
+   "fecha": "2026-12-03T12:00+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-ezln",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "bc6412e858f8",
    "titulo": "Comienza el abrazo entre EZLN y familias buscadoras en CDMX: “No estamos solas”",
    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUODdjTC1HSG5xcHdhSnFzb0dTTHYxWGFUa2pDc1gzT1lwOFVFNVNkSnBGV0JLOVdGMEd3bG1uZzdJdUJFZDdHYVlKR1k1WHVQb24tN05nTVNybkFZWHVEUkw0QW9PbUNBeWlwMFFYRUo0c0dnWUFz?oc=5",
@@ -962,6 +1476,26 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "aa1cca5115ce",
+   "titulo": "Documental explora la ambivalencia del subcomandante Marcos y el legado zapatista",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdERvVFFOWkJfU0d5YU4tcUFKWWYyVkc5ZWFWdERVdlBaX3Z0QTd6N01FdnBKcmNnSmdLZEhEMTZEemJIdmNXdkM0NFVkYm1KRjY0dkYxVWVyamZ0SXdSVFJtTFoxSFZQZjZRM2UzdldQLWdQeVhfLTl3S2xHMVZHTGxPbDctZG5RUENTSU5NMHFybFRvc2xtQXRLaHFFSlRJY3VuQ2xiNlM3ckJZMTJZZGgtMnIzbUFnN01TTnliYWtMTEJaRnpyZTJn?oc=5",
+   "medio": "El Sol de México",
+   "fecha": "2026-12-03T11:06+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "palabra"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "cc69dcd25601",
@@ -995,7 +1529,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-proceso"
+    "gn-proceso",
+    "gn-ezln",
+    "gn-recorridos",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1046,6 +1583,47 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "3c9a8db8a722",
+   "titulo": "Dialoga EZLN con madres buscadoras: “Siempre es necesario un abrazo”",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOakc3SGtUT2tOcXh2YkFpeEVpX1lmMWdXQWRvU3VjTHh2RnY1ZkNXeVdZOTVCNWk3c2JJSHRUQmFEOVpIS2ZScndOd0Ztb1paS09DcFRPTGhYNlJhNXBnU2dvM1JvYW5MRGNLREtxTHJ2SE9zeUdqVlppX2t4TS1uXzNVclpCN0NwNG5xNzh3aW9SanlzR096d3BRakNaVU1RcEF4U3RLWllEMmpn0gGsAUFVX3lxTE5qRzdIa1RPa05xeHZiQWl4RWlfWWYxZ1dBZG9TdWNMeHZGdjVmQ1d5V1k5NUI1aTdzYklIdFRCYUQ5WkhLZlJyd053Rm1vWlpLT0NwVE9MaFg2UmE1cGdTZ28zUm9hbkxEY0tES3FMcnZIT3N5R2pWWmlfa3hNLW5fM1VyWkI3Q3A0bnE3OHdpb1JqeXNHT3p3cFFqQ1pVTVFwQXhTdEtaWUQyamc?oc=5",
+   "medio": "El Porvenir",
+   "fecha": "2026-12-03T06:57+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-ezln",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "f622022e1b98",
+   "titulo": "Llegaron los zapatistas (sin Marcos)",
+   "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcTg5cjdOeXQ5UFU5ZGxkcjhreVZhZk5sVXNQLWtaMFVmeEV5ampJWEFVNXBlQUFwQUYxSmRPSlVNVUg4QW5BT0VXWEExNUZxYW9nOUpkTG5fVE5mUTBLLXhiSDhXX1k3N1I5UUJWT1k4YkMzUkNtVUhvdzllblZzcUExdnV6Ukh0RHR0aHNCYkg5MjlOTGJWUHVpNUo?oc=5",
+   "medio": "El Heraldo de México",
+   "fecha": "2026-12-03T06:08+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-cdmx",
+    "gn-estado"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "ca535ece7dd5",
    "titulo": "EZLN abraza a madres buscadoras tras quitarse la capucha en CdMx",
    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNng4dnhkTDZvT3lTZWVNNHFDSGFPQ1JJbUxUM2kwUUV6djZyRk53Y1RpVmhvbUcwMXpHbG9SY2RNQ21uWThnV2N5eXRzREkxUmdKYmJkd3lCd0hIQkpqRmgzVVJ5T3AwV3pJbTh3ZUtBUmpIb0dWdF84NjR6RlFMRUc3cXgzcnBQemw3UGwtdjNUQW1pdnMwa0pZbkZtd9IBngFBVV95cUxNdTFEUTdIaEVXd2UzNXpfc0stYjhBLV9WVE1Dd01XWnVxc3dPOVRLUXo0dVVuOF9iUm9JWHBhYk5ibFNTaDJ5NlFEb3NWZzFUbXBHX21rcS1nOGs4SWRpNFAzZzA4aVJiUklsTWJNNUN3bFFpM3h2cTR1NW1IT254U3FLQmNFandnbVNUbUtxckNpd1pULVd0Vk9UZUxIZw?oc=5",
@@ -1055,7 +1633,11 @@
     "busqueda"
    ],
    "origen": [
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-estado",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1066,6 +1648,29 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "663a5a5b3296",
+   "titulo": "Zapatistas llegan a CDMX para apoyar a familias de desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmZLR0pncUxPSzJnYWJRQ09EanpUTmYyWS1HT0NjbzVqdUpTSXJOWHI2TFU5YkhXeG5kWjFvM0w4VkxBMUxZZ3B5cXFPM0lYS21xcDFORVZVMGJjcjN5ZG00aWlEMDVQQUIzQ256M3NOeUtrc01WanQ4NHhyY0VvT1Z6Mzl5NkdsQmdWZTlaUU1pZmMxbWN2S2Myd1lGLXY1WHZnN1ZCLVo0dw?oc=5",
+   "medio": "todotexcoco.com",
+   "fecha": "2026-12-03T04:52+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras",
+    "agenda"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "6c089fe2f725",
@@ -1102,7 +1707,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-estado"
+    "gn-estado",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1113,6 +1721,29 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "50bc0f49f777",
+   "titulo": "Colectivos de Tijuana viajarán a Ciudad de México para reunirse con el EZLN",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzZlek1QVkdLOXRXZzNtUHBXUmtBd0ZHbjYwdHFvN3JoWUJWQ0RFRHFKUEM2bWFNS3RGSXZER0pVNmZNbk0xU25VRnd0ZlFOcHNlTkV0OFpvY2dabDlxam5ISXdlbnlSN0VzbzFjdEhybVNrVWZsTEhlRmxWZHBRd3hoU1p2RDc4cHY0QzZzNXlRc3JzOTdscGZYSTBLU3NaNmllWjhtb280YVVZVldfaDJYb0hZaGdiNG1sbFZodmd4dw?oc=5",
+   "medio": "El Sol de México",
+   "fecha": "2026-12-03T03:39+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [
+    "BC",
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "6380c8246d4a",
@@ -1147,7 +1778,11 @@
    ],
    "origen": [
     "gn-buscadoras",
-    "gn-proceso"
+    "gn-proceso",
+    "gn-gira",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1167,7 +1802,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -1178,6 +1816,50 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "4f67466da553",
+   "titulo": "EZLN se reúne con madres buscadoras en la CDMX; reciben 1,551 abrazos",
+   "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnNvSm1uMW5BMU95S1IzM0IwZVc4OG5GZ0pjQlN3blZKMTd0Mk1Wb2E2UzI2dVhlRmFYSXE4THVxaTB3T0phc1NuaGZidGtPVHhtbzBmWG9KTll3TkVjUkp6VXlRMmJTY1NWSndHbXdiSU1MVWM1bzhKY190enRDZXZzRQ?oc=5",
+   "medio": "El Congresista",
+   "fecha": "2026-12-03T02:09+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "83dc8b8e9e32",
+   "titulo": "Madres buscadoras encuentran escucha y solidaridad en reunión con el EZLN",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMFp2SWhBaVdLYjRKcEJLRFl6UjVnTTBmY0Fld2puUk1MNmJyUlNaQlVHRmJnbVRrLUN5QVZPVDg2WkRlcE5vV0xmX0VZU2xva0RVV0pFVDdtNWZIc3h4SmxVYzVCdDRrUkcwcGFXdURzclpsWm5RTjJhdWhuRC1xNkhYZnJGY09TSTNVYTBBR1RNQlpSb2EwWWQ3WXJFNk1rcl9tNHFxby1zMVE1NVkyblFJa2pYNlhs0gHTAUFVX3lxTFBGM1dpNU0zcGUzbmxhVmV0clBDVm43WmhwVk5RTUlWTFBvMlRsTjIzdnJDLXhFbkY0cjVNM0xvbGM1TXBOSGFIZWR1RXlnb0FTUmdJLVhRY3VmVkdfQmhaT0JEMnZGYXNGU1hrWHl6Uld0aVN6QnlkR29oOVM2elduSEhDQlJwT2ViN211M2ZySjhkQU9ZU1h6dTVDbUEwU3hCOXNEX2VsSGJQZ0xUNjVFWU1FQV93R0VEX1RMOUo4bVZkVGdoOG5jc1lkWlNuUnBXcmM?oc=5",
+   "medio": "La Razón de México",
+   "fecha": "2026-12-03T02:00+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "0799eab5b909",
@@ -1191,7 +1873,11 @@
    "origen": [
     "gn-gira",
     "gn-ezln",
-    "gn-espana"
+    "gn-espana",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-territorio",
+    "gn-recorridos"
    ],
    "idioma": "es",
    "ejes": [
@@ -1226,6 +1912,48 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "03331691fa6c",
+   "titulo": "Marcos, otro mundo es posible: \"La masacre de Acteal fue lo que más me impactó\", revela el director Diego Enrique Osorno",
+   "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcDdRbXN5djAzak55bWI1MTVhMXdVal9SWVlQbUlTRmlHcmp2TUkwR2xQdXVLSXFmYWJqd3dLVTlDeDJCbThSR1JyY1lIOHNoYWdGWWhtZUxFamtVbkdGWUpjdlJXSFRPS0hPN2tQbnZxTEZfZjF1N2M4aG5jZ082RmhwOUJ4dkp3NndFSG85UkdHTmRNVFhBc3djVjljVjhHSUt2dTVYSlFocEswOTZtM0dYS2FIdlNJVGhTZGYzUW40MldRRTNrNzFCTVZiTXdVcGtpcHpDajNEWlR3UURrb1AyNlkxeXdCUi1kaHR2dnhYTHd0cE1HSTZiSQ?oc=5",
+   "medio": "Récord",
+   "fecha": "2026-12-03T01:30+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "8d30bcb33515",
+   "titulo": "EZLN llega a CDMX y prioriza encuentros privados con familias buscadoras",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDRqdkRWcWJfNVdHcjBqM0NIWVc3MW9vdHZ3Ulliai1uR01nWi1qY0pKNTN6WDdVeEUxaE83aDB4aTNqaHNaVENFem9haFVHNzVjN3ZHNXY1RHQxVU9QSnNnZlViSlk1cHZrclNTNk5DQnkzdG1XVlVwM092cFliN3VsX3J3djRfZGk5dVM5cEdHSU5aTVJsQ0d3MHc3UjBMOWtNeFZRNkNuaDdYRERIcEhscW9TX2gwSFNmM0ZkTQ?oc=5",
+   "medio": "Debate",
+   "fecha": "2026-12-03T01:16+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "2f0c28bba964",
    "titulo": "EZLN se reúne con buscadoras en la CDMX; \"siempre es necesario un abrazo\"",
    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1RnQXNxLWsxbF9QQkFoM3FUbnBTZ3JVaUFPckRmOHAtQXNQRV8xemdMakJkVjBlLUo5MlFfRDlqakhmRmlvRDZGcVQzZGVWVmxIYlJlVndhWURjdE0zanFYZU1QMHFBT0ZiSHFpR2V3TzF2T3R2Q3ZYTGVfYk4zWE5oeFRuMktObXZBdzFCc2FOMjhHZnNwM3JEdmxZcGhVLTdNbzJHMWxvU25oMlHSAcIBQVVfeXFMTm5VSTNfMjlocUZHNkktdXU1dHZtaS1PVFY4TmpSdXRlcDloWjVxOGdJajMzT01vdzFlbVAxMFVEaF84RnhJRVJTVjF1SHl4OWRqcUF1eTFlM0ZOQVpQbEhjeE4zdHF0RWNlZk9yQVh1YUt6cWs0MnlIRENQbU8xTkdMMm5VQ2hyemFHMlZmMG1ReERWWFEzeXAyM0RycGh0VmlNdHJwVXJOQzVMWk5hd0ZSQi1VaC1CR3c3RDRVbTBQYWc?oc=5",
@@ -1248,7 +1976,10 @@
     "CDMX"
    ],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblVJM18yOWhxRkc2SS11dTV0dm1pLU9UVjhOalJ1dGVwOWhaNXE4Z0lqMzNPTW93MWVtUDEwVURoXzhGeElFUlNWMXVIeXg5ZGpxQXV5MWUzRk5BWlBsSGN4TjN0cXRFY2VmT3JBWHVhS3pxazQyeUhEQ1BtTzFOR0wyblVDaHJ6YUcyVmYwbVF4RFZYUTN5cDIzRHJwaHRWaU10cnBVck5DNUxaTmF3RlJCLVVoLUJHdzdENFVtMFBhZ9IBwgFBVV95cUxOblVJM18yOWhxRkc2SS11dTV0dm1pLU9UVjhOalJ1dGVwOWhaNXE4Z0lqMzNPTW93MWVtUDEwVURoXzhGeElFUlNWMXVIeXg5ZGpxQXV5MWUzRk5BWlBsSGN4TjN0cXRFY2VmT3JBWHVhS3pxazQyeUhEQ1BtTzFOR0wyblVDaHJ6YUcyVmYwbVF4RFZYUTN5cDIzRHJwaHRWaU10cnBVck5DNUxaTmF3RlJCLVVoLUJHdzdENFVtMFBhZw?oc=5"
+   ]
   },
   {
    "id": "6af50111b337",
@@ -1260,7 +1991,12 @@
     "busqueda"
    ],
    "origen": [
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-gira",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-estado",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1269,6 +2005,31 @@
    "estados": [],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "ce3b70e0b7aa",
+   "titulo": "Familias buscadoras y el EZLN se reúnen en CDMX; comparten dolor y esperanza",
+   "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VSjRPdTJVaGdnY3NqbHYtNXNwVWxhN3JHYWVlem5pX0NBT3ZYTXZRVHNwQ0dzM2JrT3dxMV9hQndaX0RMTjlGb1NDdUlIMlhfc0dzQ3BRaUZVSDdIVjczMk1hQ0RMUXd1YWF6RVdJU1lVVk9ORlHSAXtBVV95cUxQZGV4SkwyQ3A4b1Q5OURXQkI2cFRSSlFEX1dQTVRJVFZoc1lRT0RSMWE5QjJ4QnB5R3QtSlJIMHViTjVlZnM4c0dtRU1zM0dBNG82dmhKMGZFRXI3cjhMdUlEZW1xbkpRa1dMUnkwTTBQNUtfNFNZdEJqemM?oc=5",
+   "medio": "Excélsior",
+   "fecha": "2026-12-03T00:34+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "5c6f73d9fc1b",
@@ -1307,7 +2068,8 @@
     "gn-ezln",
     "gn-buscadoras",
     "gn-cdmx",
-    "gn-espana"
+    "gn-espana",
+    "gn-agenda"
    ],
    "idioma": "es",
    "ejes": [
@@ -1329,7 +2091,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1339,7 +2104,10 @@
     "VER"
    ],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHNONjAxTzhhMmxKcFhfZFZMdGxmWUhQdXg3LWdadlB6TFl0NDdLM016bWRXSzZSdVhzUjZyVkZCT19OUFp4VnJWSmVLd21PX2QzUUdQRkpiVUZha1VzeFBJNTF4bTE1VUJwV196cXM2WHFwaHBUUjhsVlJGT2xpTFZFT2ItU04zakFxdA?oc=5"
+   ]
   },
   {
    "id": "4bf9f9972412",
@@ -1352,7 +2120,9 @@
    ],
    "origen": [
     "gn-buscadoras",
-    "gn-espana"
+    "gn-espana",
+    "gn-ezln",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -1398,7 +2168,11 @@
     "busqueda"
    ],
    "origen": [
-    "gn-estado"
+    "gn-estado",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1425,7 +2199,8 @@
     "gn-gira",
     "gn-buscadoras",
     "gn-ezln",
-    "gn-cdmx"
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1466,6 +2241,68 @@
    "resumen": "This morning, the first group of women searching for their missing loved ones were welcomed by a delegation from the Zapatista Army of National Liberation (EZLN) at the “Samir Flores” House of Indigenous Peoples and Communities. The post…"
   },
   {
+   "id": "f95a34ddd7ad",
+   "titulo": "Diego Enrique Osorno lleva a Netflix una mirada distinta del Subcomandante Marcos",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRHNKeDNIVUkyT3pSYk0yR0lnQjJDSXpMM2xQSW5zdVJiMU5lQmxweEtKU29ETVhWY3lhWUVqb3RaejVQcHlGd29PYjJTUlhLYlFQcVB4bzNta1lIVmVWcUJpOWNzTXl5aWFqUkJTOFJONjdlRUJaRDhJeGp1VHlGN2xwUkhDU2pRUlZWaWpicVAwVDlvWnROMmZjc29RTzJkZkZrRE40LXpIUnpPMUZPQ3hvdm43ZDJhMkw4VXFIUk0zaTdnU0JJLVdhbTFMa1VZUVo3djNwMENmZ9IB3wFBVV95cUxQTW9JSmFuX3ZiZ1ZZd19TYjBDbEN3REh6Z2tpUGRZQVhPdHQyUnM0bWhhWDdyUmtadlRvbFZaUzdsbWFUNXhIWS1pWTY3NXM5bGtYR2U1bTN6WFRlMmRPN1ppaVBWU3J3aW55Q0p6UUE4TlhyMEl4ZHBMamRmMWcwZFdiZGtpRmNocjc1RUxrbG9NeDdfb1ZJX1Z4S28xZHhib0ltVTlXbkJDRlJmZDN6RVJBQXBJRUIwUUNEX1pWSUw2b0VZQkpST0tlbWZwOUNEamxKTHFiaXI3NnlCNnZR?oc=5",
+   "medio": "El Informador",
+   "fecha": "2026-12-02T22:45+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln",
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "palabra"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "86c1cd635751",
+   "titulo": "Familiares de desaparecidos reciben respaldo del EZLN en reunión privada",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa21PbUdzQjU5eFFRa2VMd2RCd3NMWWVyek5XM0l3eU9yZF9uTW4yZGl4SDF5SVA2REt0d3oyNkJMR3J3YmpFbVlhT1NTYTVsSGtEQUdLdi13TkJYTFlHOVMxbW4zdUMyNXNOOTJ0OENaUV9PWE1zdzhmcHYyTHpWNzNDcEdEMmY0X2VXaUxKbm1Mc2ZwMUZrczRKRjZDaXh4Z2s4NnZtNTRFckotenRwdTNBZGwxSjQ0MWFZYkJRbldLb1JmekF1X1JxSWo?oc=5",
+   "medio": "MVS Noticias",
+   "fecha": "2026-12-02T22:33+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "297f5804ccc2",
+   "titulo": "Netflix estrena documental sobre el Subcomandante Marcos y la historia del movimiento zapatista",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaWNINWw4RVRrVkhJQmhiLWlfMTVuWTJVZXl1dTNMX29VamhQaUJhdXhDQ3VscG1Fekp1RFU4SnBxUUZOejJOMDk3Vy10R2hiMnFEZ3BtaFppV2NhUEZ6d3BQb0tLMFNMUDZadkxPLU1maGRGX0FwdC1FZUtGdU1sdnJkaDlYMVNNVWNkUW01aVhFMHFMSi15VVFBRDhMYUN4TVJfRDk4ejlfc2NOUXVrYy1kOUY2ZEk?oc=5",
+   "medio": "ElPipilaMX",
+   "fecha": "2026-12-02T22:09+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "palabra"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "e31a2f3b5d86",
    "titulo": "🔴 El subcomandante Moisés, coordinador general de la Gira por la Vida, del Ejército Zapatista de Liberación Nacional, recibió a dos madres buscadoras que agradecieron el “abrazo” de este movimiento. El dirigente del EZLN salió del edificio denominado Casa de los Pueblos y Comunidades Indígenas, al…",
    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOTNWOW1adjg0akFTMVBkSU9VV0k3bXNwNzNYZUJ0T2F5OWR4dUUyRHBYVW1HNDdqbzg1MUdoOUpzMDJCU2RnOVV2YUZnUklZMGdsRHFBbDA0RVh5eDNaSE9OVHdPQW9zZ1FxX3NMRy1VTDljR0tqQl9sUzVuM2VuMlhJeTRPbGRnTzVDa1EzcnBRZ2dqbmhVZVBoa21rcG9DaHQ3eFhHeGsyaGhjVWF5aF8tM3lsQWdUT2xob1VKSTFyZFpISTN2UGFWWnJEZGotUGMyTVlDd2FYdFNMZFZKOElnb2JCS2c?oc=5",
@@ -1475,7 +2312,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-gira"
+    "gn-gira",
+    "gn-ezln",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1516,6 +2355,26 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "f36d19ae4516",
+   "titulo": "Video.- Hallan madres buscadoras consuelo entre zapatistas",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlVic1huczMwWXBEME1NZ0xlalNhWlYzS1R3NGRHcFJ2WE1LcWZKYWtiR3hIV2hPOVQ1a0E2ajU4X213WWIzNW1KR3EwVE9DUUhsZXd1ZDFJZGNvR1VJR19EV09mOUZJWUxHZi1tRF9EMGRGSW55TkdkSmhFWW9fd0FSTjVDajBxUHhQM2ZrX2k5LTFKWjVtSHBadWptVlVPcmtkc2h4OHN3TkM3X2lMdy1fY25SdGFXSzBIdC1sM0xIanFnVVk40gHHAUFVX3lxTE8yVWJzWG5zMzBZcEQwTU1nTGVqU2FaVjNLVHc0ZEdwUnZYTUtxZkpha2JHeEhXaE85VDVrQTZqNThfbXdZYjM1bUpHcTBUT0NRSGxld3VkMUlkY29HVUlHX0RXT2Y5RklZTEdmLW1EX0QwZEZJbnlOR2RKaEVZb193QVJONUNqMHFQeFAzZmtfaTktMUpaNW1IcFp1am1WVU9ya2RzaHg4c3dOQzdfaUx3LV9jblJ0YVdLMEh0LWwzTEhqcWdVWTg?oc=5",
+   "medio": "El Diario de Chihuahua",
+   "fecha": "2026-12-02T21:35+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "a7824cff4d18",
    "titulo": "MILENIO. . 🔴 El subcomandante Moisés, coordinador general de la Gira por la Vida, del Ejército Zapatista de Liberación Nacional, recibió a dos madres buscadoras que agradecieron el “abrazo” de este movimiento. El dirigente del EZLN salió del edificio denominado Casa de los Pueblos y Comunidades…",
    "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTTZlb0JPNDVVRUtLa190T09jSHVDRC0zaUc4RkhSN2g4NzdrS0FjcnlzMGNJZ20tX2tWT2Y5eW44Q0ZjWGlhQ3lVYUJISDMyNmgySmNMeXFESHZFX0syaU9hRnBUdzFHeG5fTnNpWWtta25IaW8tNDNJMlFzVmpoSjYwX1diSTlrdXRlVnhsaXltWUttLUtxUFo2bjJkTXd0a1EyZlZXX2hQY2JWRVFIWE52N2ZEQjRmSFdfc0loUFN0T1pYVHh4eXJfOU1LcG9uY2JsZnJDalRIek9fQlFSR1M1SGZrQTly?oc=5",
@@ -1525,7 +2384,8 @@
     "busqueda"
    ],
    "origen": [
-    "gn-gira"
+    "gn-gira",
+    "gn-ezln"
    ],
    "idioma": "es",
    "ejes": [
@@ -1536,7 +2396,10 @@
    ],
    "estados": [],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMVVNdi0zLVRodFozX3k2RnVxclQxRmNTVmhvZ2dLZjY1bXNiMFQxWnJrV3d2ZVM4MUlHMC1MdW9QNFgyVVprVG9HUTlkX0xkMGhLY1I0NGR5UFplaXBrZGV5SDVOVXlDOWhMRDVreHkzYkd1Yk1rbkt5MkdXWkFtUVR0dS1ieTd1WUt3QTY2V3NyenZqc3pNX3VTeC1ULTFnYUQ0cHpFcWxRT0dadWE5VUZDN2Q5ZEQ5LXRIV3lhQUJkZjdNMGlwY2lYazZMTzIxUEs4QkNsWWVfb2R3VzRzdmxYOHowTGFOZ1E?oc=5"
+   ]
   },
   {
    "id": "f77cdee40f9f",
@@ -1586,7 +2449,11 @@
     "busqueda"
    ],
    "origen": [
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-gira",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-estado"
    ],
    "idioma": "es",
    "ejes": [
@@ -1594,7 +2461,12 @@
    ],
    "estados": [],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ0JrMi02WlExMkd3Q2pXOEtaYXJnMWVYblBPckQ5OXQxV0FFei1iWjFPMTJVWkpWcUtYLU1JbW5UUnNOOW5POU1GU19QMzg1LWhkeDM5T2N0RXNHcWRRTGNGZFR4eWw3azFwOEdvSjJKbDhwWXZia0U1R1k0ajAtOXUxbE93ZUp5WWRfakl5aTQxV3dJQzJIa0hpaWlCNGZ0c24xWkNpMmwyUdIBqgFBVV95cUxOQ0JrMi02WlExMkd3Q2pXOEtaYXJnMWVYblBPckQ5OXQxV0FFei1iWjFPMTJVWkpWcUtYLU1JbW5UUnNOOW5POU1GU19QMzg1LWhkeDM5T2N0RXNHcWRRTGNGZFR4eWw3azFwOEdvSjJKbDhwWXZia0U1R1k0ajAtOXUxbE93ZUp5WWRfakl5aTQxV3dJQzJIa0hpaWlCNGZ0c24xWkNpMmwyUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTg2NUxTT1FmQzBhNU9MN29mQUFwMUxCUVZ6M084Nnh1aElnNUxqbm1sazE2Q0VtbUZGYmxfR1NmUHVNTlRodXNhSGhXUGdfazhPOV9jWlFxUDZQdWoxTmZEc2lKX1lkTlRRc1B5M0VraFZ4NXljLWs5VVUtbF9pX1hyUkZYdFJkMjJaeEJXeEJ4U1JBbTlfUkI4b0h3TjBnMWg3VdIBqgFBVV95cUxOQ0JrMi02WlExMkd3Q2pXOEtaYXJnMWVYblBPckQ5OXQxV0FFei1iWjFPMTJVWkpWcUtYLU1JbW5UUnNOOW5POU1GU19QMzg1LWhkeDM5T2N0RXNHcWRRTGNGZFR4eWw3azFwOEdvSjJKbDhwWXZia0U1R1k0ajAtOXUxbE93ZUp5WWRfakl5aTQxV3dJQzJIa0hpaWlCNGZ0c24xWkNpMmwyUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdG5abFBSRHloQWV0T3ZpMW5RWllDQjlRT08xd1laSWpvQThyaE5CbTZ3VHk3Z08wNGxFVWRERnBRRDhRUHIyMEZoaHlrUVpkY2czLU5NalhjUkQzSlVyaFdSR3VfcktXNVM1eHgzS0owMUFiaHpVSjJhbnBiVjRoSGFlSQ?oc=5"
+   ]
   },
   {
    "id": "023fe7213dd4",
@@ -1609,7 +2481,10 @@
     "gn-ezln",
     "gn-buscadoras",
     "gn-cdmx",
-    "gn-espana"
+    "gn-espana",
+    "gn-gira",
+    "gn-agenda",
+    "gn-recorridos"
    ],
    "idioma": "es",
    "ejes": [
@@ -1619,7 +2494,30 @@
     "CDMX"
    ],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWmwxcmxsUF9kZ3JpZm5GaUplUUFQTklqWm1BenEwTVFjSE8zemhqTHdfUGZNUlJwWmVubmZoeE40R0hxTzdwVnhOczI1dGRPZ3V3T3FjMWcwNmtocGxQRHB4RUt6RTAtTGFHb0xJN3NNeWxOaTdwdlNWWnQ2d2VjUFUxR2hyT0dLU183dFp1UWR3cUwxY1EwcDUtbFdsTWs1c3FXM0Rjb3c0ZnNBTmVPcTNHeUpBYklUb3haU19BS0hkRXozaVI0c0ExdlRNV1FYZ2ZJWnpEZGpnREhr?oc=5"
+   ]
+  },
+  {
+   "id": "ee962990d655",
+   "titulo": "¿Quién es realmente el Subcomandante Marcos? Netflix revive su historia en documental",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmQxNGtTOS1lRFkwUzcxUUg5aTM0VFcwa0c4eW9vZWVlMF9xZWNDREpHR0lWNllmS1Vzb2xLZXcySlRVUUpJSy04SGhTeDZwWFByc1FXOEtRd1JpRG9VNERZaExmaG5kRml1VVBrdXhaUVJkb3pwSFZ3cmpNenNFemZhb1RkS2VCamRNSnV2UVdfTFFDdW51M01OMjlVS2JFUzYxcG1qY0F3RlNvendIdUcwUHA1VThETmc?oc=5",
+   "medio": "Heraldo USA",
+   "fecha": "2026-12-02T20:26+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "palabra"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "f035f8666493",
@@ -1635,7 +2533,8 @@
     "gn-ezln",
     "gn-buscadoras",
     "gn-cdmx",
-    "gn-espana"
+    "gn-espana",
+    "gn-recorridos"
    ],
    "idioma": "es",
    "ejes": [],
@@ -1655,7 +2554,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [],
@@ -1664,6 +2566,30 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "d34a36bc4863",
+   "titulo": "EZLN recibe con abrazos a mujeres buscadoras en CDMX: “Aquí miedo no hay”",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdEg4UDZhUjUtLXlsRDZ5NEtBNmtNWHVOYkJrZXplUlRSRFl0QmplUWd2dlE0TGVIU1pTbG84THdMZVlGZWV1WnZHdEZmQTBOOGdKdmJrQnlSaDBZekdveUVuaGVESFBvMUVYaXlIVW5yS1YwQzJTX2x4cVJwNFh2T2U3MFNLT1lIazZtUVpXSUNLSm5RWkV3NkpsY1Z2NlliSThNbC1WNC1XRlJ6UHhEbVRKX0kxLUF2c1pBUHJ1UzhOeHQ5c2s1ejYxX29nU03SAdQBQVVfeXFMUENfWVI4Q3VKRzhWckxCQ0VOQjc3N1NiWktXZjFvVDg4X0g2QlVzYWhwYU1JcjhRa0dnTDVkSUhHVnFZMnA5b1hoeXBpNWVuSGJXd0JnUTRtQ21KWENjai1hZWdmamY2TlY3b2hLaE9yQUhoVnA2WnFtY1lGbG4yanVTeDA2U1NFNVlJemxwUlVsMzZCbXlpTVd4MHF3bmhySlpTVkRuUzVVcmhRZzYzQjhQTzlFdzFaN0ZZV2l3eTZsYzdmOWF2YV80a0ozaUpEOFcxWDA?oc=5",
+   "medio": "Periódico Correo",
+   "fecha": "2026-12-02T19:48+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "5c00136ad7dc",
@@ -1675,7 +2601,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-espana"
+    "gn-espana",
+    "gn-ezln",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [],
@@ -1695,7 +2623,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-espana"
+    "gn-espana",
+    "gn-gira",
+    "gn-ezln"
    ],
    "idioma": "es",
    "ejes": [],
@@ -1713,7 +2643,11 @@
     "busqueda"
    ],
    "origen": [
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-gira",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-agenda"
    ],
    "idioma": "es",
    "ejes": [
@@ -1735,7 +2669,11 @@
     "busqueda"
    ],
    "origen": [
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-estado",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1745,7 +2683,10 @@
     "CDMX"
    ],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUldKelU2bm5oRzBsb010cDFqQ21pOWZ6dVJmMENjeG43ajlFTUstSE83UFdWbGswVWk5eHpXemdKRVBxY0pBZUJyc2hLa2VJRFZHZ1FoX2xlSE05TlkxWXZrcTBROUdONnJnT2ZkQmw1NmNVdTNNVUtJMDZMNWNqajAyWjI2R2U0MkljVGh0MFkwWVXSAZMBQVVfeXFMTlJXSnpVNm5uaEcwbG9NdHAxakNtaTlmenVSZjBDY3huN2o5RU1LLUhPN1BXVmxrMFVpOXh6V3pnSkVQcWNKQWVCcnNoS2tlSURWR2dRaF9sZUhNOU5ZMVl2a3EwUTlHTjZyZ09mZEJsNTZjVXUzTVVLSTA2TDVjamowMloyNkdlNDJJY1RodDBZMFlV?oc=5"
+   ]
   },
   {
    "id": "248c96a1ed92",
@@ -1758,7 +2699,10 @@
    ],
    "origen": [
     "gn-buscadoras",
-    "gn-territorio"
+    "gn-territorio",
+    "gn-gira",
+    "gn-ezln",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1781,7 +2725,12 @@
    ],
    "origen": [
     "gn-cdmx",
-    "gn-estado"
+    "gn-estado",
+    "gn-gira",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-agenda",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1792,6 +2741,32 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "33ca5892e397",
+   "titulo": "Mil 551 zapatistas llegan a CDMX para encontrarse con familias de desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEhld2tMMDZIMi1MUWlBQlFtczctel9fR01ONHVMUFM4Q0thU1U4OWN0djJKcUhQU1o5a3VPVmdnc0FRUFA2UjlObkxEUjN5a3BhbnpsNFQ2Z0dxVzRnZnE1bDFZcHNNZ2pYWDFmSEZvM1lRZ3JXMDJ5VjRSTkNYTEdCNU45RUlDYTlQUXFjNG5iVllpd01sVDlhUzJVcWhhYkRFN0xYTzRodjF5RmxBLW53?oc=5",
+   "medio": "Maya Comunicación",
+   "fecha": "2026-12-02T18:54+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras",
+    "agenda"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "51d840272924",
@@ -1806,7 +2781,10 @@
     "gn-gira",
     "gn-buscadoras",
     "gn-agenda",
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -1833,7 +2811,8 @@
     "gn-cdmx",
     "gn-animal",
     "gn-espana",
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-ezln"
    ],
    "idioma": "es",
    "ejes": [
@@ -1849,6 +2828,33 @@
    ]
   },
   {
+   "id": "61e1599c1408",
+   "titulo": "Joaquín Cosío respalda las actividades del EZLN en la Ciudad de México",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWVwOHNyWnFFNmxwcUxUR2JSV2lYTV9hUHBxZUxBR2FWZnE4dUhEVS1EV1JyV3AwdjRXOHFVRGpfa3o1ZkRNOUV0NEhJUGU3VnFJNTNSUHFBbWdVcUZFc1NBS0tkYTFKY3JoSTdGY0EzWW9fQ1pPX0pENERWbEpIa0U5YWhwSXRsMk8wZktVSm9kR05IUmxTelZEZko4cS1EUkEzRHFkRWtJdDVxT0VLTFNYVmRUT0pXSHNN?oc=5",
+   "medio": "ContraRéplica",
+   "fecha": "2026-12-02T18:33+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-cdmx",
+    "gn-estado",
+    "gn-ezln",
+    "gn-agenda"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRF9hZUljOXpfTUtEWk5yT3NfRGJQdnpLbDEwdjFHaVFveHBxV1gyYmZmOWNDTjlCNm9ia3lzZGZNWHZzdU5sV254RDVEZURRUzExMVdYMFZPR3dSbi1NREw1WmRyNV9kN3JBSC14bW9JMEhGOXdUZHdBSWVqalJ6c0JzM00tZHV5SzNzZkgtRXBvUHRLSnZsMlhuZmJsOHlpZU82UzhVajc0Y01TaGJvR2lsa0tMQQ?oc=5"
+   ]
+  },
+  {
    "id": "24dcfd6a67f3",
    "titulo": "¿Cómo pueden participar las personas interesadas en las reuniones del EZLN con familiares de personas desaparecidas en CDMX?",
    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSlJkX3FqSURTT1B5U2c3RWhTc1JtSEhuT1hEWVQ5RlV3ZmpWeld1eEFPT1dFR0xBN09sSXZtNlp6VG5yUmkzSnpCY0IzZEZBaHBva194cVBIVWZSaHpacEFYTzMwU0hzcFJCejJfNVdsQ3RTVVg0V3RLT2RDblhaNHU1STZZMDk4YW1ZMHY2QWh1NTdGdEtxQ1Y4VjU3a1ZvalBYSHBhUlU4RFVRWVkzS2gzVzlNWkVrTnJ2SmVpSGhlSTBuNjRtUzQ2NlBra1ZScVhkdzNMcUpwc2w3NVdnZ2VBNzVZVDg3ZlgxMFY0QU9wSm9TcklMMdIBkwJBVV95cUxQS2NFWjBnbVIyUHdjY3UwWUY5bXJaN2dqaGRmTHB1YndMcVFnRmhhMlZUU0lyaWlXRC1pcWZWM3BuMG1KM3FVYVJOOGM1MXhhNDJ6aXI3WWNQUnVvelg5ZUFzeWpRUHU5TUY0WlZtcXlZdFpwMU1YdGlhMFVuaEljcmpaMWxGTDA4SzFMbml4ZFBvc2VoWTVTcHV1d1Jnc1FUbzE3VTYyLW5kd01ab0hEa0Y0Qjc0Y1ZVUEh3MU5LTXFwYnQzcTBRSVZobTFYY0g2cXpkT3JuaExEdm1KSUpyUTl3WXpfS01tM3JGallhZy1RRVZEbXZSdU9obUctQVB2bi0zV0tjbFVDdmRDTnllUUtrZw?oc=5",
@@ -1859,7 +2865,11 @@
    ],
    "origen": [
     "gn-recorridos",
-    "gn-espana"
+    "gn-espana",
+    "gn-gira",
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -1884,7 +2894,9 @@
     "gn-gira",
     "gn-buscadoras",
     "gn-ezln",
-    "gn-espana"
+    "gn-espana",
+    "gn-estado",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -1910,7 +2922,8 @@
    ],
    "origen": [
     "gn-ezln",
-    "gn-espana"
+    "gn-espana",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [],
@@ -1933,7 +2946,8 @@
     "gn-buscadoras",
     "gn-jornada",
     "gn-recorridos",
-    "gn-espana"
+    "gn-espana",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -1946,6 +2960,24 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWVZ6eHN5akFrOXlqcXpMdUpIOG5kb3FZdlRmRlAtMHJieURuRkFQbjRhV3IyYVF0b2M0d1ZBdEhxWFpWTjlWUGdUamg1WVV4cHQzN1pfTlhoYXBfc0NBNDRveXA5eVctMk1lVWNteFhGaW9DMDFLTEtJYWJMVk9VZ3pENEFBaDRDT0VEYnBZelZuNHdFYTZ3eWlwR0VzSllaQmFZRURYSm9VUXlmaXBuMmNYQjM?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTld1eGxHMUNHc0JCNmRxUEE2OE4tcEhNYzVuQmEwajZ6emdSZmJOV1k1bjFBVDhTZVJIYXljU3FwVFdBRWxmSl93ekttX0lnaUZVeDU0WkJIalhXUk5pLTRmLU8zbklfRHN3ZzdZdnZvYWk1dHM1bk94QjJxZjlqalQwLWJBTjhmY0ZJbE03Q00yTEs5ZmZ3bVY5aDNYQmVTaFFjZ3NqZ3kwM3o1Wl8yb0NudzZ2MlQwR3QwT2J2U2M?oc=5"
    ]
+  },
+  {
+   "id": "2e54fef15bd0",
+   "titulo": "El zapatismo llega a Netflix con el documental “Marcos: Otro mundo es posible” - FM105.com.mx - La Madre de",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTRKTUFPR3dBQXRIR2duWGxDNlBWNHY2d3dUV1hKVFhqZVQzVEV3ZmZBdEVmNDYybXRRcTdrZDdzR1ZDT3czVkVid3R5QnU4c01tNktpaEpFT091emMtdzBWNGd4X0MtampUbFRpX3h5MFRITXBFaUVYazlGaHZFbHNDc2RmWktSSGs4cWpUY1NNOEpCeVlXZWNiZ3VLUXQxdTZTRS1n0gGmAUFVX3lxTFBlNEpNQU9Hd0FBdEhHZ25YbEM2UFY0djZ3d1RXWEpUWGplVDNURXdmZkF0RWY0NjJtdFFxN2tkN3NHVkNPdzNWRWJ3dHlCdThzTW02S2loSkVPT3V6Yy13MFY0Z3hfQy1qalRsVGlfeHkwVEhNcEVpRVhrOUZodkVsc0NzZGZaS1JIazhxalRjU004SkJ5WVdlY2JndUtRdDF1NlNFLWc?oc=5",
+   "medio": "FM105.com.mx",
+   "fecha": "2026-12-02T17:35+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-ezln"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "6f4e8a6521b1",
@@ -1991,6 +3023,26 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "52df7ba01aea",
+   "titulo": "Joaquín Cosío visita caravana EZLN",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdU1VQkFSZHphV3ljSzJseC1CTmZZYkptSXp2Zy1oVVFKdW5YUXZiMnNMaDNOeUFjWS1jWTdqd2ZZeVFVR1ZjdEN0N3A2cEh2OEUyMmRWV0EzcUJmS2dlY1hGbkstN1I3OUE0T2doQ0RaeGJQMERzNUZiSXBNc3ZBcGlEVnNNRklvS2t0a0RtSkthZC1fNXfSAZsBQVVfeXFMT25CcVc0aXVjTl9FU0VaS1M2LXF6WkNmREdJZ1RTbk9JdWxxWGU0c2JqQ0EydnU4cFRfd2VvSXVGM2lYZ2tJdFJhVWdYUGVDOTVQaWhoalM2NzlJdkNIQ3kya1JkMm00YzMzWENsN3BPRm9BMWdIbnJ6V1B2dVBLUncxaFdSbk5xc3EyLW5CZkY2ME9JT0JuWGV2Q1E?oc=5",
+   "medio": "Pulso Diario San Luis",
+   "fecha": "2026-12-02T16:36+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "agenda"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "a74182278a13",
    "titulo": "Se reúnen buscadoras con zapatistas en la CDMX: quieren intercambiar saberes y construir desde el abrazo",
    "enlace": "https://adondevanlosdesaparecidos.org/2026/12/02/se-reunen-buscadoras-con-zapatistas-en-la-cdmx-quieren-intercambiar-saberes-y-construir-desde-el-abrazo/",
@@ -2007,7 +3059,8 @@
     "gn-buscadoras",
     "gn-cdmx",
     "gn-espana",
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-agenda"
    ],
    "idioma": "es",
    "ejes": [
@@ -2049,6 +3102,52 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "2cd7fe79b919",
+   "titulo": "EZLN en la CDMX; marchas exigen justicia y derechos laborales",
+   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEaW9KSnlZdVpQNnJYT19ySDUzbFZRWGhmaUZrNlEzTE13Nko0WmpVLU9wbDlEdWxGM2JucUJpLWU0YjdlWW1aZGJBNzA5TmdYZEt3X1ZIeTd6UVdXSkpBR2RrZTV3enAwOUNHdHBIMUE?oc=5",
+   "medio": "Amexi",
+   "fecha": "2026-12-02T14:18+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-cdmx",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "agenda"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "53132ca4634e",
+   "titulo": "Seis concentraciones en la Cdmx este martes 2 de diciembre: trabajadores, jubilados y EZLN realizarán movilizaciones",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUFZEOXlrQVFSTVVYYnNmSC1USlhEelpQOS0zS3dRckljMFZjcjROTi00WUsyWUdXTmtUSmVENF9TQk5XYmxGeldCeTI5SDY0VDFOR1RKMXJBQk5sd2FyQWI4UWh0WHk2NzR4M0N3U2pXdlNkVFd1VloyODg4RVlSc2Vic0NrbnRTYkJ6N3FWNTdVcFNERUlzLXFVTFhEQnNmNnlpM21nbnByNWpmTXFFTXpNT3FQOER1SktFVlNUWU5idC02LUtHVTY4bkZKWl9CcVFrWFJLcXpRZjI5RlJETHM4RUNVSnM5RkFlLQ?oc=5",
+   "medio": "Sociedad Noticias",
+   "fecha": "2026-12-02T14:16+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-cdmx",
+    "gn-agenda"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "agenda"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "d2c649728405",
    "titulo": "Zapatistas setzen mexikanischer Regierung Ultimatum",
    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01bk9PaDMzRndQcG9GSHZuY3QxTDFjS3MzaHVpRDRELXFVQndIRHFKcl9ieXFKMFFLdW1CZ3RDajRVZkIybGl4Z25FeTdWc0JPVTJCYS04S0w0RlpOVmFSMjJUcXhLSEZKTmtlcS0xbk82QktYUkdJOFNncnA1NEE?oc=5",
@@ -2067,6 +3166,28 @@
    "estados": [],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "a0b8cbddfa5c",
+   "titulo": "EZLN encabeza las protestas y actividades en CDMX este 2 de diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTXJtXzF5cWdtcmd3ZlFLdUdSRThSNW1iR2lkX0pmUTY1dlpadFpXc244QU1FaE5CYVJQTTR2QzktQnU2WEFkSEY5RXF6Nlo4VUtsc2EwRlJZaHV0YTB0OGdmNnRmcTFnWXdmZjVvR1JRNEViMDJLc2Q4ZFJ6a1NYWV9PcmJTVW82bkhyWTBxLUpES3NIeV9uTEFTNmFFSm93OEtqbGxjRHBBb2lQdTBPZGZtZU5kYWxV?oc=5",
+   "medio": "UnoTV",
+   "fecha": "2026-12-02T13:20+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-cdmx",
+    "gn-recorridos"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "aac573cc35ad",
@@ -2096,7 +3217,9 @@
     "busqueda"
    ],
    "origen": [
-    "gn-cdmx"
+    "gn-cdmx",
+    "gn-gira",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -2120,7 +3243,9 @@
    "origen": [
     "gn-gira",
     "gn-ezln",
-    "gn-proceso"
+    "gn-proceso",
+    "gn-buscadoras",
+    "gn-recorridos"
    ],
    "idioma": "es",
    "ejes": [
@@ -2128,7 +3253,10 @@
    ],
    "estados": [],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQU5BNmFmaWtrM0tFWTRSa1FIM3ZfNEZ5MXVDcllLY2hHLUc3a0tqTGVIc3Fkc2xlV3ViQXF1VkNGay0tOGo5LU1PZWYyZEYwVG9rVHVxS0N3aVdlVzlnVnNnUFF1TEsxaGVMaHJlMHFLVjliNDNuWUVKSzh1elNqSEFfaHB2c2FGcDFNQ0hTNV9ZaU8xQndXbk94SVNhVGdQUElMUWZ5cXpnNFZfTlE?oc=5"
+   ]
   },
   {
    "id": "fd50da389e8a",
@@ -2140,7 +3268,8 @@
     "busqueda"
    ],
    "origen": [
-    "gn-espana"
+    "gn-espana",
+    "gn-buscadoras"
    ],
    "idioma": "es",
    "ejes": [
@@ -2241,7 +3370,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-gira",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -2271,6 +3403,25 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "434a1082d103",
+   "titulo": "El EZLN da un nuevo paso",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSVk5NndSaS1TU0ZaZGhzVWVtVTBlRW1XZzJMQlo1QVBMU2c2enh0WWxkMWRKQ3c1M1pMamozYnY5bHpOZFhVMTVnLU1yek5yd0dHVHlzRkpBNHY3LXJIRHBsSlNxLUh6UGlnRUtUMTVyb2puZFJMeDctajZEVGFHTlZqdzBqNTNYb0xLUzhRZw?oc=5",
+   "medio": "El Heraldo de México",
+   "fecha": "2026-12-02T06:30+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-cdmx",
+    "gn-estado"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "879a15c2d375",
    "titulo": "Marcos : l'autre monde est possible sur Netflix, le documentaire sur le soulèvement zapatiste dès le 2 décembre",
    "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQW84SDNiS0ZaZ3pVbFNZS2xHRWxoRV9EU3lwR1VZUk5wTXlhMGpZdjNQX2g4aFZSU0ZFc01Cel82aTlQNmwxaTNnN19oSFVnS09TdUNNQkFhdWVLZ2dLMmtCNTFmQUl3cVhCQ3huTThuS3ljejloQ0tTTl91dzJLeFUyeUVFLUw3SnRIVXFuSkdDT2o5RUlGZm41UE5KejViMkNTOThTZzJUUjhXbzNyU1VxcG1nakk2TWp2TFZ1Q3phVTE5QzByVV9UNHNsUm1kOVVGcVkwbHRkSkMzYUtrbkVNNGs5cUZyMEEtQW4zWWdpMldidFJETFlnME1tTDFrMHNGS3FVRjR1Q01QbTRhQkZpeV83ZGRI?oc=5",
@@ -2289,6 +3440,31 @@
    "estados": [],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "75f357e422af",
+   "titulo": "EZLN y madres buscadoras: El encuentro de dos resistencias contra el olvido y la impunidad",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWTNnTHIwZkMwcHVCdmIwT0VMbENxbTM5a2JDSGF6VHFKWThOQV9aVjU4QVdvTlB2OENucVpHeEUxM3E2by1MQkRORVByaWFqdnBtcG8wUkxxTnh2ZWw1cFF2TkpPWTBGNW54b3V2cDJTOGpYVWtoVDliZUdnNXNTVnRjODNqa2xJaEJiWURDb1Z0YzNEMUZqSmNfSFB3a2FDWmJMN3M0eU1QdGtMcnF6a1RRR0liakhPdW0zN0xseHdoLTV1N2Z5YzZ1aVdsWHVzdmlzLWlHdHNWdE9wbE9MQw?oc=5",
+   "medio": "Reporte Indigo",
+   "fecha": "2026-12-02T06:10+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-agenda",
+    "gn-territorio",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "728aa4cc763e",
@@ -2360,7 +3536,8 @@
    ],
    "origen": [
     "gn-ezln",
-    "gn-espana"
+    "gn-espana",
+    "gn-territorio"
    ],
    "idioma": "es",
    "ejes": [],
@@ -2378,7 +3555,8 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-gira"
    ],
    "idioma": "es",
    "ejes": [
@@ -2389,6 +3567,27 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "1620fad1ca62",
+   "titulo": "Guerreras Buscadoras se reúnen con el Ejército Zapatista de Liberación Nacional",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWUg3U25EQklFNDBIdkFmT0dxUjJfSkp2RmxfcjJHc3VWaHIxTzE3VlUzNFlJVW5rRkY5VlUyenAzUkZaWV9QZERCQk92V3hqYkFVNzR2MlprTC1WVGlfc0hUU3R0NUoxcDBCWFJTSXlYU3NxRjMyenZvdWphemlUaTRBVEJFT05NOG5hUU1LUXBjMGxqUnJKM0NQeHk2MHNoamtXaHZENHdUMUNaaU9qUGQxUGdfOGF2RFFxTk4wdlU0MGJ0OHBwa1RHSnpob1VOYXFoSjV6el9vUjdLQ2c?oc=5",
+   "medio": "Meganoticias.mx",
+   "fecha": "2026-12-02T04:05+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-buscadoras"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras",
+    "estado"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "c4fa7686656c",
@@ -2411,6 +3610,76 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "20f58f93485e",
+   "titulo": "Zapatistas vuelven a CDMX ante la crisis de más de 130,000 desaparecidos en México / El Diario",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWjNTdXVkN1hOMDBKWlJrUWx1SHBFeUR4TklTR3J3elZNZjZ6MTNkUjhndGNUaVlON0dtbGFFa0FTUC1TSXg5eUxrT2F5VVFMd0d3aXRkc0ZlMHlUVUFpeGNIQndGSlZiVlktZXRkeFJTRlBsSkY4bmdDZklReDRmRXBBWVNlVzdGdFJsU3hmXzFOb195d2hWY0ZKN0F3U3ZhTHc2TDlaRW9WRm1YUGpGdG5Qb3REN2wycTBuemY1VQ?oc=5",
+   "medio": "El Diario NY",
+   "fecha": "2026-12-02T02:54+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "032365234379",
+   "titulo": "Más de 1,500 zapatistas llegan a CDMX mientras vence su ultimátum a Sheinbaum / La Opinión",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDlSN2djZVZabnBHV1hLeGp3SDY0SGRvbWM3cER1blcwMWMtZlBSMk4zM0pRcjM4RnBJZ1lzVXBHUmViWXFBWEo5RXRfdEdLZVB1WGRJdXNFSEtUcUpvZTAzbDRpZzVzYUYyeDR6RW5ESGtTQmZWd3JvZXZpRU5oQ2ZyTmJyUm9aX2hPVl9RQjRnTktvcjcxUnMxV1NPYm42VzE1YUI3VXZYSlBqTDh5Nk9yLTJsNFFC?oc=5",
+   "medio": "laopinion.com",
+   "fecha": "2026-12-02T02:53+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-estado",
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "agenda",
+    "estado",
+    "debate"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "81b0c72ac610",
+   "titulo": "EZLN llega a CDMX tras 20 años para acompañar a madres buscadoras y exigir justicia / La Opinión",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdndkZnlXWUJJLTU1eFJKNGxreHp5bll1cjBpY00wMWtteVVkd1dHSVFvTjFQWVFoUG9KX09uZjZJWkowdlBYb1JuT19uMDhfUkdUZWhRNWFQVTFTUkh5bjdjQjQtUUxnQmFpY3Nla2FGWGthVi1TZDRoOTBxT0R3Um1ZRHVuTE5fOEdzYVBhbVNlVVVZUmt4aFN1dmlKQjZvLTRsaWphQ2M5YnAyQWxkTHN1clAyM01WcUQwWUZkUTA3Zw?oc=5",
+   "medio": "La Opinión",
+   "fecha": "2026-12-02T02:45+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras",
+    "debate"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "404e3461b383",
    "titulo": "Zapatistas y madres buscadoras",
    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXd1em1YQVA3aUYxaERpcVBYYjB3QVhGYUQ4blpsUTE5SGUxczdnZExrVzNaTXRsLXhaRzk1TlU4RUo4ZTZFWU5aUGtkVlF1T3hLQ2ROd3Q3T29pUkRVRF9QcjZJQWZUb1lTWXYwd3lJNkxKOE5DQy1oWG9SbVNtTk5GOXZHWi14bnlvLXAzWTBEai1J?oc=5",
@@ -2420,7 +3689,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-gira",
+    "gn-agenda",
+    "gn-territorio"
    ],
    "idioma": "es",
    "ejes": [
@@ -2429,6 +3701,50 @@
    "estados": [],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "692f19b7d224",
+   "titulo": "Ocosingo: noticias de hoy, Toniná, Selva Lacandona y servicios",
+   "enlace": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pSzI2ZEMwTXU2bFZncklRRG05WDJtMHJZR0RjYzUyekVZd0JIaTF6TmNrdXhZTHlPaF9Ec1ExZVJZSGpVN1FXRnVTVERMSVJxdjRCWVdB?oc=5",
+   "medio": "alertachiapas.com",
+   "fecha": "2026-12-02T02:21+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [
+    "CHIS"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "6b5be88ecb06",
+   "titulo": "Ejército Zapatista llega a Ciudad de México para abrazar a buscadoras",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYkFjUElsMzVvMFB3cEdEc3JSX0tPaFZENER1REtqN05rUEdlRWdEX0M5U0VLTGNPVldNRTA5WVNGcHBwY2FqQTZ6a0hoWTdkWlFNYUQ2bFcwdEVPckRjd05fbmp2emVVT0x0WnpDeWhpcnNPb1psejkyY29kTmtTdEJLZlZyTkd2S0wwOU1ucGo2c3UtdWNxNVhzcWNLUV9ZLUFwUHVCSjRQcDBRMlZ3M0FfVDJQLWJKZWNfSzhRN3JValhVQ1E?oc=5",
+   "medio": "Meganoticias.mx",
+   "fecha": "2026-12-02T02:05+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-buscadoras"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras",
+    "estado"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "f420fe8ae876",
@@ -2440,7 +3756,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-cdmx"
+    "gn-cdmx",
+    "gn-gira",
+    "gn-agenda",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [],
@@ -2508,7 +3827,9 @@
    ],
    "origen": [
     "gn-buscadoras",
-    "gn-recorridos"
+    "gn-recorridos",
+    "gn-gira",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -2530,7 +3851,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-agenda"
+    "gn-agenda",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-estado"
    ],
    "idioma": "es",
    "ejes": [],
@@ -2539,6 +3863,76 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "a64e6a55265b",
+   "titulo": "Madres buscadoras de Juárez van a CDMX para exigir respuestas sobre sus desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb3d1Rld5NzRTSjRpN1YwdUVIcWZpemxwUkF5czdYczg2NzY1aVZtejJ1VmljWkV2RG5wM1hhODRRaW5SWEVNakp2akc4ZGJVVmlQc21jWXc3M3lBRnIwRGt6RlpWYklsdXVqMXYtQmc3Z1JuT2doMVVydHJVVk55cWRKQTBGV2xRMEozZWozRk9SdlBuQy1fU3FlRGFyU1VCVU4ySVlPUzItVWMtLUVz?oc=5",
+   "medio": "Norte de Ciudad Juárez",
+   "fecha": "2026-12-01T23:33+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "9ea3512f3c6c",
+   "titulo": "CIPO RFM se incorpora a movilización del Ejército Zapatista en Ciudad de México, en demanda de justicia por desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSjRwNUVzUXJfejhrR256cXBZUFVOM3lvUFdOdVdjWjlQREptWEl6UW9TZXVaQjVjb1dtQUFJQ0RMa3FzQVRUdjdXWndfeVN6RnZkRm85Z1JXdkxNdTJPcmNudUw5QnNFTWtjeEdoUzU5UVZFclJ4LXdvYlhxNjFzMW55cjdPaEhBRDM0eTdjLWFwaTN0QnNnSmhvN1pWM2J2VU81WUhYbGlwY1Ffc3BMOV9EWWpIcnYteDV3bHNMblY2cGxvQ2ZBRGxBNzItYnI2MENBUlRvc3BfckdBTHVMbG1qelZkdGo3bG1GMy16WU91UQ?oc=5",
+   "medio": "Primera Línea",
+   "fecha": "2026-12-01T22:59+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-buscadoras"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras",
+    "agenda",
+    "estado"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "c01c140a7fd3",
+   "titulo": "Delegación zapatista llega a CDMX para reunirse con familias buscadoras",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjMxYmhHUFFUNUJ6TlZ4Qnh0OUpWUFpHclZNY0FkN20xX0g0MW9SSVFHSC1HMGFWTXF4MjJxOXlNRkRXQ1dEMnU3R2tZbFpIVG1lV1E5N0N4LUU4YkUybGoyMzI0NzBLaG5oYWlGbnBwUzhRSjlmdjdfYlpBd05HLUF4SVdoeG12ckNnMXFEOFhpdHFBdnlkUWpHSzdkN0ZncEpublhrbWs2akNM?oc=5",
+   "medio": "El Chamuco y los Hijos del Averno",
+   "fecha": "2026-12-01T22:45+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "513b80407ce8",
@@ -2597,6 +3991,30 @@
    ]
   },
   {
+   "id": "b7a4be8845f2",
+   "titulo": "EZLN llega a CDMX con más de 1,500 integrantes para escuchar a familias de desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSzQwYWowUGtBSTV0Q1FDaGN5Z0diSWo5azI4R1UyWkZhYTg4eU1PRDFVU25PVFNwbm5jdU5iNWtsamdUcDBTTFl1UlAydDZuRllzZ3Y4QWxBaDhYUUpIbmdYVWNqUjR1alpTTlozMGZVTWNwQkZMQ1pqOURQVzlDWHp0NTVfUUlCQXhfSXJaa0FkdWNnSURiUWNYYXFhUE1GaWdGV1FfbFZKMHpYMXBvZm41MFpBM1N3eUVKODJNZlF4Tk5J?oc=5",
+   "medio": "El Diario de Sonora",
+   "fecha": "2026-12-01T20:39+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-cdmx",
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "6038326d60ec",
    "titulo": "¿ Quiénes son los zapatistas y por qué llegaron más de mil integrantes del EZLN a CDMX ?",
    "enlace": "https://www.record.com.mx/historia/quienes-son-los-zapatistas-y-por-que-llegaron-mas-de-mil-integrantes-del-ezln-a-cdmx-2026120119192386279",
@@ -2617,6 +4035,30 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "563bea5c3517",
+   "titulo": "¡El EZLN llega a CDMX! Más de mil 500 zapatistas se reunirán con familias de desaparecidos",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcUVoSGcwX1FZajUxMkVRa1ZJd1VoeTBuSzhSTThuQ2ZVazhDN3p5bGtKalhTTmRnekVxRHlUZEx3YVE2ZjVIUUE0RWNxVDFvQkN4NFRyS2w0VnVrYWFHcW1HUExwR3l2UURlcmhyLTBIX09abVJGSVNIMThYbXh6TVFNSDBRSmJpcV9uMzhPV2UyOGhjV1pCLWxKMVk2djJLa3Qwb3U0aDJleVp6cnF1OGZNNjRFcEc4SkpDMklTN1ptTnRXaFhv0gHMAUFVX3lxTE5lZ3dKczM3VmUtMm5XYUhqYTE1dlpoc1RkVl8waVdsVUVGQWVqaGRNbWpDZmhLdFotRHdYemtud3FrT1h5cTRmYV8tQnJnQmRlLTBaaHpoZjV5WU8xeU40dWlmTFpSeXpGTlhfU1JzNkNhUUMwZWhqZ3c1aUt1ZDVZZGYzTmV6b09kdU1uQU90d2tCMTdKY1dQNUwxaEN0Y3ZVS3BrdVhwWXdDcUNMYWR4aHZ4RnctdFlfdkhvZm5kbXdOVGtfOUNPajFmVQ?oc=5",
+   "medio": "PostaMx",
+   "fecha": "2026-12-01T20:14+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "fe753880dce5",
    "titulo": "Sheinbaum descarta reunión con EZLN en la Ciudad de México",
    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZW1EbGloMDc1bTh6dHhFRFcxWEZUMGI1Q3FUT2g5NmRHNE0yWGhjNjN4VTZXTDlIeTdlSTFFbU16czVMX21HMmd0eWJxdEFzb19BdTJqMWZnRXJNZU9NUmo4WGIyV1lMMy1PeHlHaUszbTRfdVRHXzc3MHZOa1l6OUllU1VPZlJsZWhMcWRDSEhadw?oc=5",
@@ -2627,7 +4069,12 @@
    ],
    "origen": [
     "gn-agenda",
-    "gn-estado"
+    "gn-estado",
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-recorridos",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -2638,6 +4085,30 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "0c0b5f29c4c4",
+   "titulo": "EZLN llega a la Ciudad de México para reunirse con madres buscadoras y familias de desaparecidos, harán lo que autoridades no hacen",
+   "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wMzVMdFNjcF9XZDIxS0J1OFBOcGtRZDVjaEZESUxwWGZPa2RjVGtjNk15NGFrNDBMNjdjdTkyUTV6QzZLWUljaVN1S1Q3aFhDQm1ZUnZvbDVZRXdtS2c?oc=5",
+   "medio": "Gobernantes.com",
+   "fecha": "2026-12-01T20:01+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras",
+    "estado"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "9c0e7b9d6463",
@@ -2688,7 +4159,11 @@
     "busqueda"
    ],
    "origen": [
-    "gn-territorio"
+    "gn-territorio",
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-agenda"
    ],
    "idioma": "es",
    "ejes": [
@@ -2711,7 +4186,10 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-ezln"
+    "gn-ezln",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [],
@@ -2732,7 +4210,8 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-ezln"
+    "gn-ezln",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [],
@@ -2751,7 +4230,8 @@
    ],
    "origen": [
     "gn-buscadoras",
-    "gn-espana"
+    "gn-espana",
+    "gn-gira"
    ],
    "idioma": "es",
    "ejes": [
@@ -2816,7 +4296,9 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-cdmx"
+    "gn-cdmx",
+    "gn-territorio",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -2829,6 +4311,25 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "b5e0da491226",
+   "titulo": "Reciben con calidez a contingente zapatista en capital",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMXI4anVqUTJOdWdFQUlLVzZTc0NTV19CVE1RS3MtZ3NVbHozVlU5cmFSLURSR08wOFJkZUpwSHNwdmduSThsRjRodUdHS0tweVpoZWdpa19QblRNOEFpZHdtd21pYzRfMkFiVVpXSWFOWFI1UzQtZ2l3MElOR2FwVV9Lc3JqOHc1TThGMFBIZGM1aDFXZ1JTSjZDZU1KVDZYU0xGUE1SNFo3WGlxRzJNY3RxYS05c091MURZYzRZQU8yQVF6Y2E2Rkp3NlA5bjRVazdZdGFfQXJvMmpacmpOcVJLR3oyRzNrdjZsNFdydHl3Ul96SDZENWFSOE1KVkHSAYQCQVVfeXFMUDlFbk1KVEkyOWVoSmFXZVotVXBkdVhpVXVkYnJFd0UzRFQxV0JLYU9saVRHdWk0OXJhRU1NUWxHODJDMDNSWC01MU41RnY2cGZCVUl5b05DY04yRTV1NGkwaDJNVzd2ZHlkMHJKUE8tcWIxelM2X25WZ3J6UHZxNVBLNG5JTVdmMVlvQ25EbTJlS1JXcmliN3JnV0hxUktDODduZ1Z1OUt4akhYLVotN1A5MzM1T2pXVzNycVp0R3N6RHc1MVcxZS1sbGFwN3NPZzVWdkhUTXVOX01ELVh6cTI4eE9YZUs5WENMc3REckZGSTZITHdqNnVBX0lWZ0V3UXFCbk8?oc=5",
+   "medio": "ANSA Latina",
+   "fecha": "2026-12-01T18:22+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-espana"
+   ],
+   "idioma": "es",
+   "ejes": [],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "4ef4a455fe51",
    "titulo": "EZLN llega a la CdMx con más de 1 mil 500 integrantes zapatistas",
    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlNa0s5ZjY3WUpfTWY0RW1ZQlY0c0sxWjhjZ2tHYU9kRTZGcjVlOFBHblAzaFZ0WVREOWNOOGJ3Y1N0VmdPU3prQWphYUtTUDdqR3phNWtQYWZ0NWpuWm04V1ZIcTVUWUFDTFM3RXdBMDVYMjdfLU53VjQwbDktVmRBWWxxNk81Nlh2WXhqdkxld9IBkgFBVV95cUxNZVJOOVA0ZUVjbnZZRXE4R2hmb1ZxbEcza0xWZ0RGZ1hnRU5mYVJQdHdPVTJHd1ZIdFZfYURLRWFZZTE4NVVnemltb3RqQVBoZ3lkcHZudFB1T1I4ejJBZjJIaDRHclBKXzRWamlFNFJiV2NYWTFFQVo3OGg4TXRvVHp5UVA0TmdCcTlqTTNhMTBEZw?oc=5",
@@ -2838,7 +4339,10 @@
     "busqueda"
    ],
    "origen": [
-    "gn-ezln"
+    "gn-ezln",
+    "gn-cdmx",
+    "gn-estado",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [],
@@ -2860,7 +4364,9 @@
    "origen": [
     "gn-gira",
     "gn-ezln",
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -2869,6 +4375,53 @@
    "estados": [],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "87655b5ab450",
+   "titulo": "Entre ausencias y esperanza, el EZLN estará acompañando a familias buscadoras hasta el 3 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcFFpMTloUW9uY25vUUowMHZlWGhZSmNyRmJJSjZMZkdrclFPNnp4MlRMdy1hMkJiZk9tZVdDQ1lkdVlzSS1RSlVpZ3hHVUctN295Nm85d3JCdjlLY3RDZFd4QzVTQVZpN1BhcC1CTDZNWXQ0d0RNTksxZVFBMDM2Yk44VENlVUtaNk5Kd01uVXBqOWdZenhodHRDNENWemJMSzlVQVN6WlZBQ29IZXZYUzZrcWJlSWNJX0o3b3RqZm1Ea1BFcnFRVmxMX182RmpxZHRUWXpuc9IB8gFBVV95cUxNREd4UUQyRC1RSEN6SFFqX29nN2pObkdKdzJtdU0yVnZGMlRFMFVnU0szMkxkWndXRzZmTWZXVWZhXy1WeWVHZVlfT05icFpOS29tY2Q3N2hFQm55SVBSUGl6STZtYXBuX2VOZEZEZkpRZGp1UWRBRW53TFdYb1JfVk8yQm95bVFZNzh1Vm5yY2NJLXVsRHRXQzJ3UnB2Q01sUWY4TWhVSGJEZDJZZTlqOUxKcUFreUc0SnNOendJOF90dFNfWmxwWjNOdk1Lc282Vk1qOTdyZ0Rqc3U2M1F1SVRXX2dhR1pjNGU0cXhKU1QzQQ?oc=5",
+   "medio": "La Razón de México",
+   "fecha": "2026-12-01T18:00+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-buscadoras",
+    "gn-cdmx",
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
+   "id": "8eb819a2afa3",
+   "titulo": "Más de mil 500 zapatistas arriban a CDMX como parte de la Gira por la Vida",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdUhVSWZMU2w2X3JGQXZIODJsOF9Ia1ljT1o2UThjMlhxZ0poUi1yeGN2Tmd4b2dqNEE1NFNNOS1INktIVXZpeE5YSW9abU1hTXFLRXFkcVdiakhLaXlYXy1oWWhNaXBnY2JMZlBLV012dnY0M2w0OEUtbnNjUFF4X2ZBbWQybGhWQklBN21RNUVla08xczdncUdpUXA0N3hWWDVLWVRrWWlmS1E2Q3BsbVNDSE9OVU9SakpZ?oc=5",
+   "medio": "ContraRéplica",
+   "fecha": "2026-12-01T17:49+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-cdmx",
+    "gn-recorridos"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "agenda"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "493757ad1a28",
@@ -2884,7 +4437,8 @@
     "gn-agenda",
     "gn-recorridos",
     "gn-animal",
-    "gn-espana"
+    "gn-espana",
+    "gn-gira"
    ],
    "idioma": "es",
    "ejes": [
@@ -2929,6 +4483,29 @@
    ]
   },
   {
+   "id": "ac9f6a69521d",
+   "titulo": "Delegación zapatista con mil 500 personas llegan a la Ciudad de México",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDBUSjVDN2JJMXc2V1F6bEd0SUZaaDZFUnA0d2NfOG11eGxMbjlJX1owczdvWUVWSjUxOWhUZWdXeFBsc3RmSC0tUm4wR0NMa0ZWbXRNNjBGbmFYcEZoQlhBUzc0VF9pVnRtNk1YeWFSaS1KaXI4TTktRTZ6c0NNV0hlYlFJZEZma0NhdkJxaEFWYkpPb3JPdW1SN2FiVlZhQVVHZVpNNV81VWVMSlgw?oc=5",
+   "medio": "Plumas Libres",
+   "fecha": "2026-12-01T17:08+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-gira",
+    "gn-cdmx"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "agenda"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "c55a0e12e2d0",
    "titulo": "EZLN se reúne con buscadoras en medio de desapariciones, que supera los 130 mil casos",
    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa21lOHEyR09mV3E5b2tKcV9XSDRGQnh3S3VmRXE1YVc0ZEZEU0RHM2RmSkFQMThRTGhWTTJrdk14QVBweTJDX1d4ZWx4Z3RZWml0MmlCbExIcDU2ZTBXRkJwdUN3QkJGUlRGU2R0YXpJZ2ppcThfRVNKX29TYnlpbkxYbkZaMG95bDJ0cFUwc0dMNmlqMXZ2eU5JYlJxZkNTZVZHWVBCTFdjcnVIQkZ0UGJaX05VdDdFbGV3?oc=5",
@@ -2939,7 +4516,8 @@
    ],
    "origen": [
     "gn-gira",
-    "gn-buscadoras"
+    "gn-buscadoras",
+    "gn-estado"
    ],
    "idioma": "es",
    "ejes": [
@@ -2959,7 +4537,8 @@
     "busqueda"
    ],
    "origen": [
-    "gn-estado"
+    "gn-estado",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -2970,6 +4549,28 @@
    ],
    "alerta": false,
    "primera_vez": "2026-12-04T16:02+00:00"
+  },
+  {
+   "id": "ad9e9fab8cb3",
+   "titulo": "EZLN en CdMx: ¿por qué llegaron más de mil 500 zapatistas y qué buscan con las madres buscadoras?",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZm5FMXVNMlM4OE1YUk1BRDNVOEpkaU9NdVlxMGt1UENhcGY0ZThqanVsMU9xOUFZak1xcXkzSjBHOXFiWWtmUEJFSmplcWNqZEZST2RyVjBBZEZ2S1hpSnk5d2lTS2tRajJKOXVmdTBsdk9jUXdQV2d2MC01dldrWjNfYUNjWlNuWkt6S0R6eThERGxlOVJwckFYNHd5UdIBngFBVV95cUxOZm5FMXVNMlM4OE1YUk1BRDNVOEpkaU9NdVlxMGt1UENhcGY0ZThqanVsMU9xOUFZak1xcXkzSjBHOXFiWWtmUEJFSmplcWNqZEZST2RyVjBBZEZ2S1hpSnk5d2lTS2tRajJKOXVmdTBsdk9jUXdQV2d2MC01dldrWjNfYUNjWlNuWkt6S0R6eThERGxlOVJwckFYNHd5UQ?oc=5",
+   "medio": "Milenio",
+   "fecha": "2026-12-01T16:46+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-estado"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
   },
   {
    "id": "68d7374ab3ec",
@@ -2999,6 +4600,30 @@
    "primera_vez": "2026-12-04T16:02+00:00"
   },
   {
+   "id": "c89b8d2b8488",
+   "titulo": "(VIDEO) Más de 1500 integrantes del Ejército Zapatista de Liberación Nacional (EZLN) llegan a CDMX para reunirse con madres buscadoras",
+   "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlOThxWkRVYWs0bkxqcW1KMnVQQW1vLVNnbnlmV01GWlcyblBwb2YxZjd6b1V4cThGbTJDQWJkZHRCcEU2VFJRR1Q5VVlYV29YOUhGejgyMHk?oc=5",
+   "medio": "Aporrea",
+   "fecha": "2026-12-01T16:41+00:00",
+   "grupos": [
+    "busqueda"
+   ],
+   "origen": [
+    "gn-territorio"
+   ],
+   "idioma": "es",
+   "ejes": [
+    "buscadoras",
+    "agenda",
+    "estado"
+   ],
+   "estados": [
+    "CDMX"
+   ],
+   "alerta": false,
+   "primera_vez": "2026-12-04T16:06+00:00"
+  },
+  {
    "id": "d89dec8bf8c7",
    "titulo": "EZLN inicia Gira por la Vida: recibe a familias buscadoras y emplaza al gobierno federal por la autopista Palenque-San Cristóbal",
    "enlace": "https://avispa.org/ezln-inicia-gira-por-la-vida-recibe-a-familias-buscadoras-y-emplaza-al-gobierno-federal-por-la-autopista-palenque-san-cristobal/",
@@ -3015,7 +4640,8 @@
     "gn-buscadoras",
     "gn-territorio",
     "gn-recorridos",
-    "gn-espana"
+    "gn-espana",
+    "gn-cdmx"
    ],
    "idioma": "es",
    "ejes": [
@@ -3048,7 +4674,9 @@
     "gn-gira",
     "gn-buscadoras",
     "gn-cdmx",
-    "gn-jornada"
+    "gn-jornada",
+    "gn-estado",
+    "gn-espana"
    ],
    "idioma": "es",
    "ejes": [
@@ -3074,7 +4702,8 @@
    ],
    "origen": [
     "gn-cdmx",
-    "gn-espana"
+    "gn-espana",
+    "gn-estado"
    ],
    "idioma": "es",
    "ejes": [],
@@ -3118,7 +4747,9 @@
    ],
    "origen": [
     "gn-cdmx",
-    "gn-agenda"
+    "gn-agenda",
+    "gn-estado",
+    "gn-territorio"
    ],
    "idioma": "es",
    "ejes": [],
@@ -3191,7 +4822,10 @@
    ],
    "estados": [],
    "alerta": false,
-   "primera_vez": "2026-12-04T16:02+00:00"
+   "primera_vez": "2026-12-04T16:02+00:00",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxONXFXQTJkTWVLaHhWVVFaYlVXZ1owYUw3OFpLU3VjY0VLUkp0TEdPMV9XcGNRRHMxOTVxYkxWd29pSUJGSlgxamRncUl4V3RFSFhienVrcmppYnNjRVBVc01wZ1MybnpPbm9KVWk3T1FzWGhFclM2ZUVpZ3c2d3k0TjJRWnV2azU2eGZZOFFXcUJ2VE8tRGVhb0ZRMG1NMGl0dl81MFVkZ29OUGR4Q2JrRjk5OHF4d01GdzFOeVBZckVCNGkzX3l2V21MVWtzdw?oc=5"
+   ]
   },
   {
    "id": "b04791336678",
@@ -3855,7 +5489,8 @@
     "busqueda"
    ],
    "origen": [
-    "gn-espana"
+    "gn-espana",
+    "gn-ezln"
    ],
    "idioma": "es",
    "ejes": [],
@@ -3866,7 +5501,8 @@
    "primera_vez": "2026-12-04T16:02+00:00",
    "enlaces_alternos": [
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3ZkRFRDd1ZEc2RkUldfcGVtTS1LVlJ0VnBfdjNkNTJGYVhYWlAwczFud3dJMEJTTjJmR3JvZUZrRWtaZ2ZBS0lJTEZyVFZSRHZucV83cF9NczlRLWZDSDBObFU2U01CQVYtYVhsVnVKb1NsdFI2QnoxN29Ia1JpWEJUdlNuVnFHT0trMGtnUWtUWVA4bXhlVlBYMmhZaXBpVk5NVFNGUDR1YXRQ0gGyAUFVX3lxTFBWdnZPWm02VVNiQ0QzNkw2UlRBU0owaUx6emNONG4zOW1yM2dQSGRzR0FYY1VjTy1fM2JJOFR4MHRlQ2phQ1ZJQ08zTDh1RU1sY2dsYTF6NExqLU1xLVNrSW9MLXB2c0k2LUFVekkzUkczUkNYQWplaWczN053cGJEU0xIV3VuQVk1OUJEa3RKY2M0cS1meFNNZ0tWSmhJNW5NVGdONmFuYnhUWVlGTFlOeFE?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1d5WjVhR1N1VER4a3dnaE9UVkdkTWtmRWFqLUJCaGdka3JtUVdJTllIa3JQOUpndTd4U0N5Wk1Ud2VpNmdQc19UZ0lSNm11bnQwLXFXdEVOelplQWxFOUl1bnJyRkRMaldfY29Ib2tmNEk2VTFadjVkNndDY3lRWEVIM3dhc0FPMHItRUxnYw?oc=5"
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY1d5WjVhR1N1VER4a3dnaE9UVkdkTWtmRWFqLUJCaGdka3JtUVdJTllIa3JQOUpndTd4U0N5Wk1Ud2VpNmdQc19UZ0lSNm11bnQwLXFXdEVOelplQWxFOUl1bnJyRkRMaldfY29Ib2tmNEk2VTFadjVkNndDY3lRWEVIM3dhc0FPMHItRUxnYw?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEFla1hSVDBsVm0yNjZySjR5Wl9zeDlSVVMxTlhselJaRkg0TlM4cVJKNl9pSG9BeUdhWXZIbFVZd19tbFotTV94T2YyNVllcFJDNE9rek5EZHFuTjItSnpaS29Ba2NNWHFiMTJ2OEh1a01naXJvaUc0S3JkTmwzTUxQQncxZng0ZUpOdWhqQWN0RVRXalkxQUZ3V2dnU19Od1pWb0l4Y1g5WDFJUzBtWi05NnpoN1B0WE1yZmFNc9IBvwFBVV95cUxPNEFla1hSVDBsVm0yNjZySjR5Wl9zeDlSVVMxTlhselJaRkg0TlM4cVJKNl9pSG9BeUdhWXZIbFVZd19tbFotTV94T2YyNVllcFJDNE9rek5EZHFuTjItSnpaS29Ba2NNWHFiMTJ2OEh1a01naXJvaUc0S3JkTmwzTUxQQncxZng0ZUpOdWhqQWN0RVRXalkxQUZ3V2dnU19Od1pWb0l4Y1g5WDFJUzBtWi05NnpoN1B0WE1yZmFNcw?oc=5"
    ]
   },
   {

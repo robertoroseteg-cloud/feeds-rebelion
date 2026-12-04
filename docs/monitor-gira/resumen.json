@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-04T16:04+00:00",
+ "generado": "2026-12-04T16:06+00:00",
  "inicio": "2026-11-20",
  "fin": "2027-01-10",
  "zona_horaria": "-06:00",
- "fuentes_ok": 41,
+ "fuentes_ok": 40,
  "fuentes_total": 41,
- "total": 527,
- "nuevas_esta_pasada": 3,
+ "total": 590,
+ "nuevas_esta_pasada": 63,
  "ejes": [
   {
    "id": "palabra",
@@ -190,12 +190,14 @@
   }
  ],
  "menciones_estados": {
-  "CDMX": 261,
-  "CHIS": 69,
+  "CDMX": 290,
+  "CHIS": 68,
   "PUE": 10,
   "CHIH": 4,
   "VER": 4,
-  "QRO": 2
+  "QRO": 2,
+  "SON": 2,
+  "BC": 1
  },
  "dias": [
   {
@@ -479,26 +481,26 @@
   },
   {
    "fecha": "2026-12-01",
-   "total": 67,
+   "total": 85,
    "alertas": 1,
    "por_eje": {
-    "buscadoras": 34,
-    "agenda": 14,
+    "buscadoras": 47,
+    "agenda": 19,
+    "estado": 12,
     "internacional": 11,
     "palabra": 7,
-    "estado": 6,
+    "debate": 3,
     "territorio": 2,
-    "debate": 1,
     "seguridad": 1
    },
    "por_grupo": {
-    "busqueda": 61,
+    "busqueda": 79,
     "global": 4,
     "zapatista": 4,
     "medio_libre": 2
    },
    "por_idioma": {
-    "es": 57,
+    "es": 75,
     "it": 4,
     "en": 3,
     "de": 2,
@@ -510,25 +512,25 @@
   },
   {
    "fecha": "2026-12-02",
-   "total": 56,
+   "total": 78,
    "alertas": 1,
    "por_eje": {
-    "buscadoras": 35,
-    "agenda": 10,
+    "buscadoras": 45,
+    "agenda": 15,
     "internacional": 10,
+    "palabra": 7,
     "estado": 5,
-    "palabra": 4,
     "seguridad": 1,
     "territorio": 1
    },
    "por_grupo": {
-    "busqueda": 53,
+    "busqueda": 75,
     "global": 2,
     "internacional": 1,
     "medio_independiente": 1
    },
    "por_idioma": {
-    "es": 47,
+    "es": 69,
     "fr": 3,
     "en": 2,
     "pt": 2,
@@ -541,21 +543,22 @@
   },
   {
    "fecha": "2026-12-03",
-   "total": 36,
+   "total": 52,
    "alertas": 0,
    "por_eje": {
-    "buscadoras": 26,
-    "internacional": 8,
+    "buscadoras": 37,
+    "internacional": 9,
+    "palabra": 7,
     "agenda": 4,
-    "palabra": 4
+    "debate": 1
    },
    "por_grupo": {
-    "busqueda": 34,
+    "busqueda": 51,
     "global": 1,
     "medio_libre": 1
    },
    "por_idioma": {
-    "es": 30,
+    "es": 46,
     "en": 3,
     "de": 1,
     "it": 1,
@@ -567,19 +570,19 @@
   },
   {
    "fecha": "2026-12-04",
-   "total": 12,
+   "total": 19,
    "alertas": 0,
    "por_eje": {
-    "buscadoras": 8,
+    "buscadoras": 10,
     "internacional": 4,
-    "agenda": 1,
+    "agenda": 2,
     "estado": 1
    },
    "por_grupo": {
-    "busqueda": 12
+    "busqueda": 19
    },
    "por_idioma": {
-    "es": 8,
+    "es": 15,
     "en": 1,
     "fr": 1,
     "it": 1,
@@ -612,7 +615,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-04T11:30+00:00",
+   "mas_reciente": "2026-12-04T15:10+00:00",
    "entradas": 100
   },
   {
@@ -624,7 +627,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-04T10:00+00:00",
+   "mas_reciente": "2026-12-04T15:10+00:00",
    "entradas": 100
   },
   {
@@ -636,7 +639,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-04T11:17+00:00",
+   "mas_reciente": "2026-12-04T15:10+00:00",
    "entradas": 100
   },
   {
@@ -648,8 +651,8 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-03T21:07+00:00",
-   "entradas": 56
+   "mas_reciente": "2026-12-04T05:00+00:00",
+   "entradas": 22
   },
   {
    "id": "gn-estado",
@@ -660,8 +663,8 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-03T04:15+00:00",
-   "entradas": 100
+   "mas_reciente": "2026-12-04T08:00+00:00",
+   "entradas": 28
   },
   {
    "id": "gn-seguridad",
@@ -684,8 +687,8 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-04T13:19+00:00",
-   "entradas": 60
+   "mas_reciente": "2026-12-04T14:34+00:00",
+   "entradas": 36
   },
   {
    "id": "gn-recorridos",
@@ -697,7 +700,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-04T12:00+00:00",
-   "entradas": 61
+   "entradas": 40
   },
   {
    "id": "gn-jornada",
@@ -709,7 +712,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-04T10:10+00:00",
-   "entradas": 98
+   "entradas": 36
   },
   {
    "id": "gn-animal",
@@ -721,7 +724,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-04T15:45+00:00",
-   "entradas": 100
+   "entradas": 86
   },
   {
    "id": "gn-proceso",
@@ -733,7 +736,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-04T11:00+00:00",
-   "entradas": 33
+   "entradas": 12
   },
   {
    "id": "gn-elsalto",
@@ -744,8 +747,8 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-04T08:34+00:00",
-   "entradas": 23
+   "mas_reciente": "2026-12-04T06:51+00:00",
+   "entradas": 22
   },
   {
    "id": "gn-espana",
@@ -756,7 +759,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-04T11:17+00:00",
+   "mas_reciente": "2026-12-04T15:10+00:00",
    "entradas": 100
   },
   {
@@ -769,7 +772,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-04T06:00+00:00",
-   "entradas": 34
+   "entradas": 9
   },
   {
    "id": "gn-italiano",
@@ -781,7 +784,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-04T09:50+00:00",
-   "entradas": 29
+   "entradas": 4
   },
   {
    "id": "gn-frances",
@@ -793,7 +796,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-04T10:28+00:00",
-   "entradas": 9
+   "entradas": 4
   },
   {
    "id": "gn-aleman",
@@ -805,7 +808,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-03T17:34+00:00",
-   "entradas": 10
+   "entradas": 3
   },
   {
    "id": "gn-portugues",
@@ -817,7 +820,7 @@
    "via": "feed",
    "error": "",
    "mas_reciente": "2026-12-04T14:12+00:00",
-   "entradas": 8
+   "entradas": 4
   },
   {
    "id": "gdelt",
@@ -825,11 +828,11 @@
    "tipo": "gdelt",
    "grupo": "global",
    "idioma": "es",
-   "ok": true,
+   "ok": false,
    "via": "api gdelt",
-   "error": "",
+   "error": "GDELT: HTTP 429",
    "mas_reciente": "2026-12-03T22:30+00:00",
-   "entradas": 68
+   "entradas": 0
   },
   {
    "id": "enlacezapatista",
