@@ -1,0 +1,1104 @@
+{
+ "generado": "2026-12-04T16:02+00:00",
+ "inicio": "2026-11-20",
+ "fin": "2027-01-10",
+ "zona_horaria": "-06:00",
+ "fuentes_ok": 41,
+ "fuentes_total": 41,
+ "total": 703,
+ "nuevas_esta_pasada": 703,
+ "ejes": [
+  {
+   "id": "palabra",
+   "nombre": "Palabra zapatista",
+   "descripcion": "Comunicados, discursos y voceros del EZLN."
+  },
+  {
+   "id": "buscadoras",
+   "nombre": "Familias buscadoras",
+   "descripcion": "Encuentros con familias y colectivos que buscan a personas desaparecidas."
+  },
+  {
+   "id": "agenda",
+   "nombre": "Agenda y movilización",
+   "descripcion": "Traslados, llegada, actividades públicas, marcha y aniversario."
+  },
+  {
+   "id": "estado",
+   "nombre": "Respuesta del Estado",
+   "descripcion": "Gobierno federal y local, fuerzas de seguridad e instituciones."
+  },
+  {
+   "id": "seguridad",
+   "nombre": "Seguridad e incidentes",
+   "descripcion": "Posibles agresiones, hostigamiento, amenazas, retenes, vigilancia, accidentes o campañas de desprestigio. Cada nota es una candidata a alerta: se verifica antes de difundirla."
+  },
+  {
+   "id": "territorio",
+   "nombre": "Territorio zapatista",
+   "descripcion": "Lo que pasa en Chiapas mientras la delegación está fuera: agresiones a comunidades, autopista, despojo."
+  },
+  {
+   "id": "debate",
+   "nombre": "Debate y tensiones",
+   "descripcion": "Críticas, desencuentros, disculpas, análisis y opinión sobre la gira."
+  },
+  {
+   "id": "internacional",
+   "nombre": "Eco internacional",
+   "descripcion": "Cobertura y solidaridad fuera de México (toda nota en otro idioma entra aquí)."
+  }
+ ],
+ "grupos": {
+  "zapatista": "Enlace Zapatista y medios afines",
+  "medio_libre": "Medios libres",
+  "ddhh": "Derechos humanos",
+  "medio_independiente": "Periodismo independiente",
+  "medio_regional": "Medios regionales",
+  "internacional": "Medios internacionales",
+  "busqueda": "Búsquedas de Google News",
+  "global": "GDELT (prensa mundial)"
+ },
+ "estados": [
+  {
+   "clave": "AGS",
+   "nombre": "Aguascalientes"
+  },
+  {
+   "clave": "BC",
+   "nombre": "Baja California"
+  },
+  {
+   "clave": "BCS",
+   "nombre": "Baja California Sur"
+  },
+  {
+   "clave": "CAM",
+   "nombre": "Campeche"
+  },
+  {
+   "clave": "CHIS",
+   "nombre": "Chiapas"
+  },
+  {
+   "clave": "CHIH",
+   "nombre": "Chihuahua"
+  },
+  {
+   "clave": "CDMX",
+   "nombre": "Ciudad de México"
+  },
+  {
+   "clave": "COAH",
+   "nombre": "Coahuila"
+  },
+  {
+   "clave": "COL",
+   "nombre": "Colima"
+  },
+  {
+   "clave": "DGO",
+   "nombre": "Durango"
+  },
+  {
+   "clave": "MEX",
+   "nombre": "Estado de México"
+  },
+  {
+   "clave": "GTO",
+   "nombre": "Guanajuato"
+  },
+  {
+   "clave": "GRO",
+   "nombre": "Guerrero"
+  },
+  {
+   "clave": "HGO",
+   "nombre": "Hidalgo"
+  },
+  {
+   "clave": "JAL",
+   "nombre": "Jalisco"
+  },
+  {
+   "clave": "MICH",
+   "nombre": "Michoacán"
+  },
+  {
+   "clave": "MOR",
+   "nombre": "Morelos"
+  },
+  {
+   "clave": "NAY",
+   "nombre": "Nayarit"
+  },
+  {
+   "clave": "NL",
+   "nombre": "Nuevo León"
+  },
+  {
+   "clave": "OAX",
+   "nombre": "Oaxaca"
+  },
+  {
+   "clave": "PUE",
+   "nombre": "Puebla"
+  },
+  {
+   "clave": "QRO",
+   "nombre": "Querétaro"
+  },
+  {
+   "clave": "QROO",
+   "nombre": "Quintana Roo"
+  },
+  {
+   "clave": "SLP",
+   "nombre": "San Luis Potosí"
+  },
+  {
+   "clave": "SIN",
+   "nombre": "Sinaloa"
+  },
+  {
+   "clave": "SON",
+   "nombre": "Sonora"
+  },
+  {
+   "clave": "TAB",
+   "nombre": "Tabasco"
+  },
+  {
+   "clave": "TAMPS",
+   "nombre": "Tamaulipas"
+  },
+  {
+   "clave": "TLAX",
+   "nombre": "Tlaxcala"
+  },
+  {
+   "clave": "VER",
+   "nombre": "Veracruz"
+  },
+  {
+   "clave": "YUC",
+   "nombre": "Yucatán"
+  },
+  {
+   "clave": "ZAC",
+   "nombre": "Zacatecas"
+  }
+ ],
+ "menciones_estados": {
+  "CDMX": 268,
+  "CHIS": 73,
+  "BC": 16,
+  "PUE": 15,
+  "QROO": 8,
+  "CHIH": 4,
+  "VER": 4,
+  "GRO": 3,
+  "QRO": 3,
+  "TLAX": 3,
+  "JAL": 1,
+  "MOR": 1,
+  "NL": 1,
+  "SIN": 1
+ },
+ "dias": [
+  {
+   "fecha": "2026-11-20",
+   "total": 10,
+   "alertas": 0,
+   "por_eje": {
+    "buscadoras": 5,
+    "internacional": 2,
+    "palabra": 2,
+    "agenda": 1
+   },
+   "por_grupo": {
+    "busqueda": 7,
+    "zapatista": 2,
+    "ddhh": 1
+   },
+   "por_idioma": {
+    "es": 9,
+    "de": 1
+   },
+   "archivos": [
+    "2026-11-20.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-21",
+   "total": 15,
+   "alertas": 0,
+   "por_eje": {
+    "agenda": 3,
+    "buscadoras": 3,
+    "internacional": 3,
+    "palabra": 3,
+    "debate": 1,
+    "territorio": 1
+   },
+   "por_grupo": {
+    "busqueda": 13,
+    "zapatista": 3
+   },
+   "por_idioma": {
+    "es": 13,
+    "de": 1,
+    "it": 1
+   },
+   "archivos": [
+    "2026-11-21.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-22",
+   "total": 12,
+   "alertas": 0,
+   "por_eje": {
+    "buscadoras": 5,
+    "palabra": 5,
+    "internacional": 4
+   },
+   "por_grupo": {
+    "busqueda": 8,
+    "zapatista": 4
+   },
+   "por_idioma": {
+    "es": 8,
+    "de": 2,
+    "it": 2
+   },
+   "archivos": [
+    "2026-11-22.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-23",
+   "total": 6,
+   "alertas": 0,
+   "por_eje": {
+    "internacional": 2,
+    "palabra": 2,
+    "buscadoras": 1
+   },
+   "por_grupo": {
+    "busqueda": 4,
+    "zapatista": 2
+   },
+   "por_idioma": {
+    "es": 4,
+    "it": 2
+   },
+   "archivos": [
+    "2026-11-23.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-24",
+   "total": 13,
+   "alertas": 0,
+   "por_eje": {
+    "buscadoras": 4,
+    "internacional": 4,
+    "agenda": 3,
+    "estado": 3,
+    "palabra": 2,
+    "debate": 1
+   },
+   "por_grupo": {
+    "busqueda": 10,
+    "zapatista": 4,
+    "global": 1
+   },
+   "por_idioma": {
+    "es": 9,
+    "fr": 2,
+    "it": 1,
+    "pt": 1
+   },
+   "archivos": [
+    "2026-11-24.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-25",
+   "total": 6,
+   "alertas": 0,
+   "por_eje": {
+    "buscadoras": 2,
+    "estado": 2,
+    "palabra": 1
+   },
+   "por_grupo": {
+    "busqueda": 6,
+    "zapatista": 1
+   },
+   "por_idioma": {
+    "es": 6
+   },
+   "archivos": [
+    "2026-11-25.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-26",
+   "total": 16,
+   "alertas": 1,
+   "por_eje": {
+    "buscadoras": 5,
+    "agenda": 3,
+    "palabra": 3,
+    "territorio": 3,
+    "internacional": 2,
+    "debate": 1,
+    "estado": 1,
+    "seguridad": 1
+   },
+   "por_grupo": {
+    "busqueda": 12,
+    "medio_libre": 2,
+    "zapatista": 2
+   },
+   "por_idioma": {
+    "es": 14,
+    "de": 2
+   },
+   "archivos": [
+    "2026-11-26.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-27",
+   "total": 26,
+   "alertas": 1,
+   "por_eje": {
+    "buscadoras": 9,
+    "internacional": 4,
+    "agenda": 3,
+    "debate": 2,
+    "estado": 2,
+    "seguridad": 1
+   },
+   "por_grupo": {
+    "busqueda": 24,
+    "global": 3,
+    "medio_independiente": 1
+   },
+   "por_idioma": {
+    "es": 22,
+    "en": 2,
+    "it": 2
+   },
+   "archivos": [
+    "2026-11-27.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-28",
+   "total": 70,
+   "alertas": 1,
+   "por_eje": {
+    "buscadoras": 26,
+    "agenda": 20,
+    "estado": 15,
+    "internacional": 12,
+    "debate": 3,
+    "palabra": 3,
+    "territorio": 3,
+    "seguridad": 1
+   },
+   "por_grupo": {
+    "busqueda": 57,
+    "global": 14,
+    "zapatista": 2,
+    "medio_independiente": 1,
+    "medio_regional": 1
+   },
+   "por_idioma": {
+    "es": 58,
+    "en": 8,
+    "de": 2,
+    "it": 1,
+    "pt": 1
+   },
+   "archivos": [
+    "2026-11-28.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-29",
+   "total": 83,
+   "alertas": 3,
+   "por_eje": {
+    "agenda": 45,
+    "estado": 23,
+    "buscadoras": 15,
+    "internacional": 9,
+    "territorio": 9,
+    "palabra": 6,
+    "seguridad": 3
+   },
+   "por_grupo": {
+    "busqueda": 69,
+    "global": 12,
+    "zapatista": 5,
+    "ddhh": 1,
+    "internacional": 1,
+    "medio_independiente": 1,
+    "medio_regional": 1
+   },
+   "por_idioma": {
+    "es": 75,
+    "en": 7,
+    "it": 1
+   },
+   "archivos": [
+    "2026-11-29.json"
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "total": 188,
+   "alertas": 13,
+   "por_eje": {
+    "agenda": 72,
+    "estado": 70,
+    "buscadoras": 54,
+    "internacional": 13,
+    "seguridad": 13,
+    "territorio": 13,
+    "palabra": 4,
+    "debate": 2
+   },
+   "por_grupo": {
+    "busqueda": 184,
+    "global": 2,
+    "zapatista": 2,
+    "medio_independiente": 1,
+    "medio_libre": 1
+   },
+   "por_idioma": {
+    "es": 178,
+    "en": 8,
+    "fr": 1,
+    "pt": 1
+   },
+   "archivos": [
+    "2026-11-30.json"
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "total": 98,
+   "alertas": 5,
+   "por_eje": {
+    "buscadoras": 34,
+    "internacional": 18,
+    "agenda": 15,
+    "estado": 11,
+    "palabra": 7,
+    "seguridad": 5,
+    "debate": 3,
+    "territorio": 2
+   },
+   "por_grupo": {
+    "busqueda": 92,
+    "global": 4,
+    "zapatista": 4,
+    "medio_libre": 2
+   },
+   "por_idioma": {
+    "es": 82,
+    "it": 10,
+    "en": 3,
+    "de": 2,
+    "fr": 1
+   },
+   "archivos": [
+    "2026-12-01.json"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "total": 73,
+   "alertas": 1,
+   "por_eje": {
+    "buscadoras": 36,
+    "agenda": 10,
+    "internacional": 10,
+    "estado": 6,
+    "palabra": 4,
+    "seguridad": 1,
+    "territorio": 1
+   },
+   "por_grupo": {
+    "busqueda": 70,
+    "global": 2,
+    "internacional": 1,
+    "medio_independiente": 1
+   },
+   "por_idioma": {
+    "es": 64,
+    "fr": 3,
+    "en": 2,
+    "pt": 2,
+    "de": 1,
+    "it": 1
+   },
+   "archivos": [
+    "2026-12-02.json"
+   ]
+  },
+  {
+   "fecha": "2026-12-03",
+   "total": 50,
+   "alertas": 3,
+   "por_eje": {
+    "buscadoras": 26,
+    "internacional": 8,
+    "agenda": 4,
+    "palabra": 4,
+    "seguridad": 3,
+    "estado": 1,
+    "territorio": 1
+   },
+   "por_grupo": {
+    "busqueda": 48,
+    "global": 1,
+    "medio_libre": 1
+   },
+   "por_idioma": {
+    "es": 44,
+    "en": 3,
+    "de": 1,
+    "it": 1,
+    "pt": 1
+   },
+   "archivos": [
+    "2026-12-03.json"
+   ]
+  },
+  {
+   "fecha": "2026-12-04",
+   "total": 37,
+   "alertas": 0,
+   "por_eje": {
+    "buscadoras": 10,
+    "internacional": 4,
+    "agenda": 1,
+    "estado": 1
+   },
+   "por_grupo": {
+    "busqueda": 37
+   },
+   "por_idioma": {
+    "es": 33,
+    "en": 1,
+    "fr": 1,
+    "it": 1,
+    "pt": 1
+   },
+   "archivos": [
+    "2026-12-04.json"
+   ]
+  }
+ ],
+ "fuentes": [
+  {
+   "id": "gn-gira",
+   "nombre": "Google News · «Gira por la Vida»",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T15:10+00:00",
+   "entradas": 100
+  },
+  {
+   "id": "gn-ezln",
+   "nombre": "Google News · EZLN y zapatistas (todo)",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T11:30+00:00",
+   "entradas": 100
+  },
+  {
+   "id": "gn-buscadoras",
+   "nombre": "Google News · zapatistas y familias buscadoras",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T10:00+00:00",
+   "entradas": 100
+  },
+  {
+   "id": "gn-cdmx",
+   "nombre": "Google News · la delegación en la Ciudad de México",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T11:17+00:00",
+   "entradas": 100
+  },
+  {
+   "id": "gn-agenda",
+   "nombre": "Google News · marcha, CNTE y aniversario",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-03T21:07+00:00",
+   "entradas": 56
+  },
+  {
+   "id": "gn-estado",
+   "nombre": "Google News · gobierno y autoridades",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-03T04:15+00:00",
+   "entradas": 100
+  },
+  {
+   "id": "gn-seguridad",
+   "nombre": "Google News · seguridad e incidentes",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-03T00:09+00:00",
+   "entradas": 18
+  },
+  {
+   "id": "gn-territorio",
+   "nombre": "Google News · comunidades zapatistas en Chiapas",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T13:19+00:00",
+   "entradas": 60
+  },
+  {
+   "id": "gn-recorridos",
+   "nombre": "Google News · recorridos anunciados (Puebla, Veracruz, Jalisco, Querétaro)",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T12:00+00:00",
+   "entradas": 61
+  },
+  {
+   "id": "gn-jornada",
+   "nombre": "Google News · La Jornada",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T10:10+00:00",
+   "entradas": 98
+  },
+  {
+   "id": "gn-animal",
+   "nombre": "Google News · Animal Político / Grupo Animal",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T15:45+00:00",
+   "entradas": 100
+  },
+  {
+   "id": "gn-proceso",
+   "nombre": "Google News · Proceso",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T11:00+00:00",
+   "entradas": 33
+  },
+  {
+   "id": "gn-elsalto",
+   "nombre": "Google News · El Salto",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T08:34+00:00",
+   "entradas": 23
+  },
+  {
+   "id": "gn-espana",
+   "nombre": "Google News · España",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T11:17+00:00",
+   "entradas": 100
+  },
+  {
+   "id": "gn-ingles",
+   "nombre": "Google News · en inglés",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "en",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T06:00+00:00",
+   "entradas": 34
+  },
+  {
+   "id": "gn-italiano",
+   "nombre": "Google News · en italiano",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "it",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T09:50+00:00",
+   "entradas": 29
+  },
+  {
+   "id": "gn-frances",
+   "nombre": "Google News · en francés",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "fr",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T10:28+00:00",
+   "entradas": 9
+  },
+  {
+   "id": "gn-aleman",
+   "nombre": "Google News · en alemán",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "de",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-03T17:34+00:00",
+   "entradas": 10
+  },
+  {
+   "id": "gn-portugues",
+   "nombre": "Google News · en portugués",
+   "tipo": "gnews",
+   "grupo": "busqueda",
+   "idioma": "pt",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-04T14:12+00:00",
+   "entradas": 8
+  },
+  {
+   "id": "gdelt",
+   "nombre": "GDELT · prensa mundial",
+   "tipo": "gdelt",
+   "grupo": "global",
+   "idioma": "es",
+   "ok": true,
+   "via": "api gdelt",
+   "error": "",
+   "mas_reciente": "2026-12-03T22:30+00:00",
+   "entradas": 68
+  },
+  {
+   "id": "enlacezapatista",
+   "nombre": "Enlace Zapatista",
+   "tipo": "feed",
+   "grupo": "zapatista",
+   "idioma": "auto",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-01T18:31+00:00",
+   "entradas": 20
+  },
+  {
+   "id": "radiozapatista",
+   "nombre": "Radio Zapatista",
+   "tipo": "espejo",
+   "grupo": "zapatista",
+   "idioma": "auto",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-03T06:22+00:00",
+   "entradas": 18
+  },
+  {
+   "id": "centrodemedioslibres",
+   "nombre": "Centro de Medios Libres",
+   "tipo": "espejo",
+   "grupo": "medio_libre",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-11-30T06:52+00:00",
+   "entradas": 5
+  },
+  {
+   "id": "avispa",
+   "nombre": "Avispa Midia",
+   "tipo": "espejo",
+   "grupo": "medio_libre",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-02T18:02+00:00",
+   "entradas": 5
+  },
+  {
+   "id": "somoselmedio",
+   "nombre": "Somos el Medio",
+   "tipo": "espejo",
+   "grupo": "medio_libre",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-04T02:24+00:00",
+   "entradas": 25
+  },
+  {
+   "id": "radiozapote",
+   "nombre": "Radio Zapote",
+   "tipo": "espejo",
+   "grupo": "medio_libre",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-11-19T22:34+00:00",
+   "entradas": 5
+  },
+  {
+   "id": "kehuelga",
+   "nombre": "Ke Huelga Radio",
+   "tipo": "espejo",
+   "grupo": "medio_libre",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-10-13T06:00+00:00",
+   "entradas": 5
+  },
+  {
+   "id": "prensacomunitaria",
+   "nombre": "Prensa Comunitaria (Guatemala)",
+   "tipo": "espejo",
+   "grupo": "medio_libre",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-03T21:04+00:00",
+   "entradas": 36
+  },
+  {
+   "id": "rebelion",
+   "nombre": "Rebelión",
+   "tipo": "espejo",
+   "grupo": "medio_libre",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-04T09:46+00:00",
+   "entradas": 50
+  },
+  {
+   "id": "frayba",
+   "nombre": "Centro de Derechos Humanos Fray Bartolomé de Las Casas",
+   "tipo": "espejo",
+   "grupo": "ddhh",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-03T19:08+00:00",
+   "entradas": 6
+  },
+  {
+   "id": "tlachinollan",
+   "nombre": "Tlachinollan",
+   "tipo": "espejo",
+   "grupo": "ddhh",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-03T01:02+00:00",
+   "entradas": 6
+  },
+  {
+   "id": "ladobe",
+   "nombre": "Lado B (Puebla)",
+   "tipo": "espejo",
+   "grupo": "medio_independiente",
+   "idioma": "es",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-03T17:59+00:00",
+   "entradas": 20
+  },
+  {
+   "id": "globalvoices",
+   "nombre": "Global Voices",
+   "tipo": "espejo",
+   "grupo": "internacional",
+   "idioma": "en",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-04T08:06+00:00",
+   "entradas": 15
+  },
+  {
+   "id": "democracynow",
+   "nombre": "Democracy Now!",
+   "tipo": "espejo",
+   "grupo": "internacional",
+   "idioma": "en",
+   "ok": true,
+   "via": "espejo del observatorio",
+   "error": "",
+   "mas_reciente": "2026-12-03T13:48+00:00",
+   "entradas": 25
+  },
+  {
+   "id": "piedepagina",
+   "nombre": "Pie de Página",
+   "tipo": "feed",
+   "grupo": "medio_independiente",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-11-29T06:48+00:00",
+   "entradas": 10
+  },
+  {
+   "id": "adondevan",
+   "nombre": "A dónde van los desaparecidos",
+   "tipo": "feed",
+   "grupo": "medio_independiente",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-03T06:14+00:00",
+   "entradas": 10
+  },
+  {
+   "id": "zonadocs",
+   "nombre": "ZonaDocs (Jalisco)",
+   "tipo": "feed",
+   "grupo": "medio_independiente",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed (3 páginas)",
+   "error": "",
+   "mas_reciente": "2026-12-04T05:33+00:00",
+   "entradas": 30
+  },
+  {
+   "id": "chiapasparalelo",
+   "nombre": "Chiapas Paralelo",
+   "tipo": "feed",
+   "grupo": "medio_regional",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed (2 páginas)",
+   "error": "",
+   "mas_reciente": "2026-12-04T04:43+00:00",
+   "entradas": 20
+  },
+  {
+   "id": "centroprodh",
+   "nombre": "Centro Prodh",
+   "tipo": "feed",
+   "grupo": "ddhh",
+   "idioma": "es",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-11-30T01:45+00:00",
+   "entradas": 6
+  },
+  {
+   "id": "schoolsforchiapas",
+   "nombre": "Schools for Chiapas",
+   "tipo": "feed",
+   "grupo": "internacional",
+   "idioma": "en",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-12-03T15:47+00:00",
+   "entradas": 10
+  },
+  {
+   "id": "chiapassupport",
+   "nombre": "Chiapas Support Committee",
+   "tipo": "feed",
+   "grupo": "internacional",
+   "idioma": "en",
+   "ok": true,
+   "via": "feed",
+   "error": "",
+   "mas_reciente": "2026-11-18T00:57+00:00",
+   "entradas": 5
+  }
+ ]
+}
