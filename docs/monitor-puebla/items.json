@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-23T18:58+00:00",
+ "generado": "2026-12-23T19:21+00:00",
  "ventana_dias": 10,
  "fuentes_ok": 31,
  "fuentes_total": 32,
- "total": 2792,
+ "total": 2790,
  "fuentes": [
   {
    "id": "gn-homicidios",
@@ -36,7 +36,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-23T18:37+00:00"
+   "mas_reciente": "2026-12-23T19:16+00:00"
   },
   {
    "id": "gn-agentes",
@@ -58,7 +58,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-23T17:40+00:00"
+   "mas_reciente": "2026-12-23T17:19+00:00"
   },
   {
    "id": "gn-feminicidios",
@@ -223,7 +223,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-23T13:32+00:00"
+   "mas_reciente": "2026-12-23T14:18+00:00"
   },
   {
    "id": "m-intolerancia",
@@ -245,7 +245,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-23T17:14+00:00"
+   "mas_reciente": "2026-12-23T18:59+00:00"
   },
   {
    "id": "m-poblanerias",
@@ -267,7 +267,7 @@
    "ok": true,
    "via": "feed (3 páginas)",
    "error": "",
-   "mas_reciente": "2026-12-23T18:34+00:00"
+   "mas_reciente": "2026-12-23T19:00+00:00"
   },
   {
    "id": "m-ladobe",
@@ -289,7 +289,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-23T15:43+00:00"
+   "mas_reciente": "2026-12-23T17:13+00:00"
   },
   {
    "id": "m-statuspuebla",
@@ -311,7 +311,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-23T16:26+00:00"
+   "mas_reciente": "2026-12-23T17:08+00:00"
   },
   {
    "id": "m-elcongresista",
@@ -333,7 +333,7 @@
    "ok": true,
    "via": "feed (3 páginas)",
    "error": "",
-   "mas_reciente": "2026-12-23T18:05+00:00"
+   "mas_reciente": "2026-12-23T18:42+00:00"
   },
   {
    "id": "i-fge-puebla",
@@ -379,7 +379,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4344f6484c6f",
@@ -401,7 +401,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
+  },
+  {
+   "id": "8c756471b846",
+   "titulo": "Hombre muere luego de ser golpeado en Acatlán de Osorio",
+   "enlace": "https://oronoticiaspuebla.com/hombre-muere-luego-de-ser-golpeado-en-acatlan-de-osorio/",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-23T18:25+00:00",
+   "medio": "Oronoticias",
+   "medio_url": "https://oronoticias.com.mx/",
+   "resumen": "Un hombre de 34 años perdió la vida durante la madrugada de este 23 de diciembre, luego de presuntamente ser golpeado por la actual pareja sentimental de su expareja, en el municipio de Acatlán de Osorio. La víctima, identificada como Refugio Herrera Salgado, habría acudido a visitar a su expareja en un domicilio de la […] The post Hombre muere luego de ser golpeado en Acatlán de Osorio appeared first on Oronoticias…",
+   "origen": [
+    "m-oronoticias"
+   ],
+   "grupos": [
+    "medio_regional"
+   ],
+   "regiones": [
+    "Valle de Texmelucan y región"
+   ],
+   "via_google_news": false,
+   "primera_vez": "2026-12-23T19:21+00:00",
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b11d6189d35c",
@@ -423,7 +445,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e1ded06f14d5",
@@ -447,7 +469,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "00bfcb209336",
@@ -469,7 +491,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "30195fa3eda5",
@@ -491,7 +513,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "53297b83ce11",
@@ -513,7 +535,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e665015d51e0",
@@ -535,7 +557,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "21c937f9e7a1",
@@ -549,7 +571,6 @@
    "origen": [
     "gn-homicidios",
     "gn-ataques",
-    "gn-custodia",
     "gn-feminicidios"
    ],
    "grupos": [
@@ -560,7 +581,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b5d5cef46324",
@@ -582,7 +603,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3428f7aa418b",
@@ -604,7 +625,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ab063152c643",
@@ -626,7 +647,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3bfc6b0dca2c",
@@ -648,7 +669,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "09189947afe6",
@@ -670,7 +691,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6d4f1b484478",
@@ -695,7 +716,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c3ced4fc2a49",
@@ -717,7 +738,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "eff3d9ac3a00",
@@ -741,7 +762,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4d91b5990064",
@@ -763,7 +784,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5430bf336024",
@@ -785,7 +806,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0762b8d218a7",
@@ -807,7 +828,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "689b01d4f81a",
@@ -829,7 +850,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0a5fa247dbc4",
@@ -852,7 +873,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e62aa0b8a51f",
@@ -874,7 +895,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "23561e268ceb",
@@ -897,7 +918,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b15511f0e46d",
@@ -919,7 +940,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "803b810f7c05",
@@ -941,7 +962,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "59ff31bf87e7",
@@ -964,7 +985,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0e3c6ecfc5f8",
@@ -987,7 +1008,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "687a9baca4e5",
@@ -1009,7 +1030,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a008091afb03",
@@ -1033,7 +1054,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3972cb7f8b7e",
@@ -1055,7 +1076,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "9303ea6e6467",
@@ -1078,7 +1099,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "409c8ad13b38",
@@ -1103,7 +1124,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4c5712839031",
@@ -1125,7 +1146,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "33912ab7d1ea",
@@ -1148,7 +1169,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e0ee8ee15e4b",
@@ -1171,7 +1192,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "dde2b2e06af5",
@@ -1184,8 +1205,7 @@
    "resumen": "",
    "origen": [
     "gn-ataques",
-    "gn-hallazgos",
-    "gn-desaparecidos"
+    "gn-hallazgos"
    ],
    "grupos": [
     "busqueda"
@@ -1195,7 +1215,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "9775f91195c3",
@@ -1217,7 +1237,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "500a36b01762",
@@ -1240,7 +1260,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7c13ae385b80",
@@ -1262,7 +1282,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e0f8fc7ae776",
@@ -1285,7 +1305,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "bc84727c4737",
@@ -1307,7 +1327,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a96359e98e1a",
@@ -1329,7 +1349,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "405443433edf",
@@ -1352,7 +1372,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "031ef32c9e70",
@@ -1374,7 +1394,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "fe242af8ddd0",
@@ -1396,7 +1416,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "db98414889af",
@@ -1440,7 +1460,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "83742412c7f7",
@@ -1452,19 +1472,17 @@
    "medio_url": "https://retodiario.com",
    "resumen": "",
    "origen": [
-    "gn-hallazgos",
     "gn-texmelucan"
    ],
    "grupos": [
     "busqueda"
    ],
    "regiones": [
-    "estatal",
     "Valle de Texmelucan"
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "57a72cbbb834",
@@ -1487,7 +1505,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "bdb882575bb5",
@@ -1511,7 +1529,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "fa3db0725bee",
@@ -1533,7 +1551,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "01b5e6a8cda8",
@@ -1556,7 +1574,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "fdaddd714f7a",
@@ -1578,7 +1596,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d6ccf6244dcd",
@@ -1600,7 +1618,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "2c4f0932f774",
@@ -1622,7 +1640,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d6358b3170e4",
@@ -1644,7 +1662,34 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
+  },
+  {
+   "id": "2c4a4c3c31df",
+   "titulo": "Encuentran a hombre sin vida en Rancho Las Josefinas en Santiago Miahuatlán",
+   "enlace": "https://oem.com.mx/elsoldepuebla/local/encuentran-a-hombre-sin-vida-en-rancho-las-josefinas-en-santiago-miahuatlan-33713102",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSmcwVmRuQmVJMzY5Vy1EMnFQaXZiNTVGbGpRRldQQm01S3ZmNEh2amJzdzNPSkJFLWRMN2N0cFRIWWdob3JEOG1sNFpyN0JKejh2VVM0YmZDajRKZTFEcFJqQ3lQV0RyV1dQZkF1XzUzYVlhZWNwUy1iMG9TcUNJa05LSzlLVDRJMGNReUpFR3ZRa085Mmt4Q2MxVXJaVDF3b0U3ekE5MGphaEl0Z2dvTS15NWlVUWlzd1U1cUVnSjg?oc=5"
+   ],
+   "fecha": "2026-12-23T14:05+00:00",
+   "medio": "El Sol de Puebla",
+   "medio_url": "https://oem.com.mx/elsoldepuebla/",
+   "resumen": "El auto de la víctima fue localizado a media calle y con los vidrios abajo",
+   "origen": [
+    "m-elsoldepuebla",
+    "gn-hallazgos"
+   ],
+   "grupos": [
+    "medio_local",
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal (corresponsales regionales)",
+    "estatal"
+   ],
+   "via_google_news": false,
+   "primera_vez": "2026-12-23T19:21+00:00",
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "cffd772430ae",
@@ -1667,7 +1712,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4cabf25181c3",
@@ -1690,7 +1735,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7c4a24482bef",
@@ -1712,7 +1757,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a7b6c3341d50",
@@ -1734,18 +1779,21 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
-   "id": "f15494d371e8",
+   "id": "73508933c009",
    "titulo": "Sacan chispas candidatas a alcaldía de Puebla en el CEN del PAN",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1JwSkdFVmVTSjMtTzFtVmZTYWlBZDFkYWJBem10aVBLdlI2ZWNxV3JjemVQRHJ2aTdoeVVTN05hYkpuSEtLbXdhZWlfU3NldGkwNGdFWUVUNWx5NnA5VXozWGl5d0phOWNHdklELWxlUEh5dkJEcjhnUFFFNHpzNkFzRFhESUJ5QnpEam91YkI3bGdxTE1Ud1Fn?oc=5",
-   "enlaces_alternos": [],
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1h4SjJodHREdkxRcWFqTUJvWk14WmdxTzNjRHo5RFNkRDd3QlZldVEtUVd5WHlibTlxTmg5VFFsX0ZBSkxuR3RpcHVPUzhSdFpXc254VWNuRVNrbGRaLW9EZTJsZVUtY1JMdExlbHJXU3M0Ty1mOXdSMUNvUkhkVnJXdGFkT3U4Q1VXS1JMaFlNR1ExZlczZGZ3WQ?oc=5",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1JwSkdFVmVTSjMtTzFtVmZTYWlBZDFkYWJBem10aVBLdlI2ZWNxV3JjemVQRHJ2aTdoeVVTN05hYkpuSEtLbXdhZWlfU3NldGkwNGdFWUVUNWx5NnA5VXozWGl5d0phOWNHdklELWxlUEh5dkJEcjhnUFFFNHpzNkFzRFhESUJ5QnpEam91YkI3bGdxTE1Ud1Fn?oc=5"
+   ],
    "fecha": "2026-12-23T13:07+00:00",
    "medio": "Reto Diario",
    "medio_url": "https://retodiario.com",
    "resumen": "",
    "origen": [
+    "gn-hallazgos",
     "gn-custodia",
     "gn-feminicidios"
    ],
@@ -1756,8 +1804,8 @@
     "estatal"
    ],
    "via_google_news": true,
-   "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "primera_vez": "2026-12-23T19:21+00:00",
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "172d14f34abc",
@@ -1779,7 +1827,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b0db3d8b162c",
@@ -1801,7 +1849,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "dde8b4a88030",
@@ -1823,7 +1871,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7f5b3d7e0699",
@@ -1847,7 +1895,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5a9223a5956b",
@@ -1871,7 +1919,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0cbce224fb3e",
@@ -1893,7 +1941,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "18d0476f4c1d",
@@ -1915,7 +1963,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T11:53+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "aa2afca33e52",
@@ -1937,7 +1985,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3d849d00c756",
@@ -1960,7 +2008,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3f2e4fcf7039",
@@ -2004,7 +2052,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "862f3cd184e4",
@@ -2026,7 +2074,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "54fdc23d2170",
@@ -2048,7 +2096,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f3a2cf18daf8",
@@ -2092,7 +2140,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b628b1d432e7",
@@ -2114,7 +2162,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "2b8ffe395841",
@@ -2158,7 +2206,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c56c029cae43",
@@ -2180,7 +2228,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "dba0edbb30f0",
@@ -2202,7 +2250,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3aa4900294d1",
@@ -2224,7 +2272,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f364f7a85c3e",
@@ -2248,7 +2296,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1a718e110666",
@@ -2270,7 +2318,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "23d51716e19d",
@@ -2292,7 +2340,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "11332ee80dce",
@@ -2314,7 +2362,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0bd1cc7c95bd",
@@ -2336,7 +2384,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "97759c45fba2",
@@ -2359,7 +2407,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
+  },
+  {
+   "id": "d268c163355e",
+   "titulo": "Incendian cerca de 10 taxis en Coatepec Harinas, Edomex",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjE0UTlfMmduRFZSMXFsZFF2eWh5T01wSlU5cDFmS0F1QzhLTXAzUkxYZlVycDFYc0EzNFR2ZFZYWFdwcEQtZ3RONkdTOHhfbTVsMDdfRkVuWG5UZDBZcE96ZFNQb2YtQjFsQWNRMnljaUdBbjE2SExsTDRvd0tQTldmVE1vNDBZ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-23T02:53+00:00",
+   "medio": "Cinco Radio",
+   "medio_url": "https://cincoradio.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-ataques"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-23T19:21+00:00",
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a052d2b5fa42",
@@ -2381,7 +2451,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "74acb8ea1728",
@@ -2404,7 +2474,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1da1c053bd1e",
@@ -2426,7 +2496,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "2e2751e31b67",
@@ -2448,7 +2518,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3d6290305f6e",
@@ -2492,7 +2562,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "fb098e820e4c",
@@ -2559,7 +2629,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ba56f947d08a",
@@ -2581,7 +2651,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5fc25d39c7c1",
@@ -2603,7 +2673,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1888cada65b5",
@@ -2625,7 +2695,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "cdfe61062081",
@@ -2647,7 +2717,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "9bbf2bfac708",
@@ -2669,7 +2739,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "8a03244ad90d",
@@ -2693,7 +2763,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "661dab7de3e6",
@@ -2715,7 +2785,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "90157a9a1bd6",
@@ -2737,7 +2807,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "480e8351d471",
@@ -2759,7 +2829,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "21fc14d6b64c",
@@ -2781,7 +2851,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5c4865878c5d",
@@ -2803,7 +2873,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1f6734c2afd4",
@@ -2825,7 +2895,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "01b1e78cfd47",
@@ -2847,7 +2917,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "62a3ed92883b",
@@ -2891,7 +2961,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
+  },
+  {
+   "id": "9dea7d55ca70",
+   "titulo": "Vecinos de colonia Santiago denuncian arrojo de orina desde vivienda contigua",
+   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbTM1VVlwQ3VFYWlZN09XLTlMT3daeHZrVUZuaWk5UzhINVlPQ1picE5ST1VWZjNvckdFemlZSWVYYktHR1Z0YmNjV28wUnBfM0dFczNhMEVzdnZNQVhiQm1FVmc1Z0lpZlNvaDdrVVhXWGo5alNxT0JYZzN6UnlNay1IZ05vRFQ4M3I2RzBNM3RlN19ZYXpENjh2ajNyUXczQkhHdnFQNA?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-22T23:15+00:00",
+   "medio": "Cinco Radio",
+   "medio_url": "https://cincoradio.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-23T19:21+00:00",
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "8e6870e73578",
@@ -2913,7 +3005,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3265ead1b10f",
@@ -2935,7 +3027,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a2d4953e9051",
@@ -2957,7 +3049,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "15c397b62580",
@@ -3023,7 +3115,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d7ae288401f1",
@@ -3046,7 +3138,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "518e5490d76b",
@@ -3090,7 +3182,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f5353ab3fff4",
@@ -3135,7 +3227,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "101b4fbaeb6a",
@@ -3157,7 +3249,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "416189647fd3",
@@ -3179,7 +3271,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "182368066b2c",
@@ -3223,7 +3315,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "31e965c4b486",
@@ -3268,7 +3360,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c956571d040f",
@@ -3290,7 +3382,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b43f55082c66",
@@ -3312,7 +3404,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e8e8103f6dae",
@@ -3334,7 +3426,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5cfcd3177226",
@@ -3378,7 +3470,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "defa2dc1119f",
@@ -3446,7 +3538,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "21a48c55c6eb",
@@ -3468,7 +3560,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "edb901ecaf3b",
@@ -3490,7 +3582,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6006a0e28386",
@@ -3512,7 +3604,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c1d3688ede93",
@@ -3556,7 +3648,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b1290604177e",
@@ -3600,7 +3692,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a4e5e01b70af",
@@ -3645,7 +3737,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "2aa9de4af9fb",
@@ -3667,7 +3759,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "700d989653cb",
@@ -3711,7 +3803,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T11:53+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1ce86d0a0882",
@@ -3733,7 +3825,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7049c8cc8321",
@@ -3755,7 +3847,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d942e2220c65",
@@ -3777,7 +3869,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ca82a55b5e55",
@@ -3800,7 +3892,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "67e09c86ce8f",
@@ -3822,7 +3914,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "8ba1300b2046",
@@ -3844,7 +3936,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d51457ed88ca",
@@ -3888,7 +3980,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1fb1db5f9052",
@@ -3911,7 +4003,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ee0e2a7338fa",
@@ -3933,7 +4025,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a86e275dced3",
@@ -3977,7 +4069,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "11af894ead02",
@@ -4000,7 +4092,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a22adf14f388",
@@ -4022,7 +4114,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d40ff4cf7a1f",
@@ -4044,7 +4136,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7f86e84a8998",
@@ -4067,7 +4159,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "05185bac9359",
@@ -4089,7 +4181,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d3372779b4d5",
@@ -4111,7 +4203,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "336c2ba3307c",
@@ -4133,7 +4225,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "de780ffac0f5",
@@ -4155,7 +4247,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "49c0974316aa",
@@ -4177,7 +4269,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6f3b2f2e738f",
@@ -4199,7 +4291,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "70f01c32af08",
@@ -4221,7 +4313,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e906e57faa65",
@@ -4265,7 +4357,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d5c1b18579bd",
@@ -4287,7 +4379,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b6049692bdfd",
@@ -4331,7 +4423,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6f3c8d8d9471",
@@ -4353,7 +4445,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b1b2b279ba2f",
@@ -4397,7 +4489,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b25a1ce2cd10",
@@ -4420,7 +4512,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5fc7f2195f8b",
@@ -4442,7 +4534,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "661d84333301",
@@ -4465,7 +4557,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f4114e263be0",
@@ -4487,7 +4579,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e53f4f984f9d",
@@ -4509,7 +4601,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b8afc9677e37",
@@ -4531,7 +4623,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T11:53+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5855511c93f3",
@@ -4576,7 +4668,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "933591a88bb9",
@@ -4602,7 +4694,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6fd1646802f7",
@@ -4625,7 +4717,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "189b814b04f9",
@@ -4648,7 +4740,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f6f077553169",
@@ -4670,7 +4762,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3eb0c92d0958",
@@ -4692,7 +4784,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a5e5a4e218b0",
@@ -4714,7 +4806,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5dd04a5c827c",
@@ -4727,7 +4819,8 @@
    "resumen": "",
    "origen": [
     "gn-homicidios",
-    "gn-ataques"
+    "gn-ataques",
+    "gn-feminicidios"
    ],
    "grupos": [
     "busqueda"
@@ -4737,7 +4830,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "73bfebc2e162",
@@ -4761,7 +4854,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "aa4f4c85477b",
@@ -4783,7 +4876,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "841a06ed71fc",
@@ -4806,7 +4899,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c92e393922fd",
@@ -4853,7 +4946,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b9060b8343ba",
@@ -4875,7 +4968,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7ff5ba514982",
@@ -4919,7 +5012,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d02346f2e342",
@@ -4986,7 +5079,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "623741b6f83f",
@@ -5030,7 +5123,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ec6c4dcbf5cb",
@@ -5052,7 +5145,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "2d21bff16064",
@@ -5074,7 +5167,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d892473adb10",
@@ -5118,7 +5211,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1004ac9cfb10",
@@ -5164,7 +5257,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "869ba427d355",
@@ -5186,7 +5279,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1dd06d40a1b9",
@@ -5208,7 +5301,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3d97e32be2ec",
@@ -5230,7 +5323,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "350a1ce49e5e",
@@ -5274,7 +5367,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "357cbdeee56e",
@@ -5296,7 +5389,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1abc911e09bb",
@@ -5318,7 +5411,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "fc81f7d60463",
@@ -5362,7 +5455,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "981c0740643e",
@@ -5384,7 +5477,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1dcdbfa94132",
@@ -5409,7 +5502,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "86aeb89b349d",
@@ -5431,7 +5524,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "fdb2ff78c312",
@@ -5453,7 +5546,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d4309ffbcd10",
@@ -5520,7 +5613,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c1804908c525",
@@ -5542,7 +5635,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "21938a26f1f6",
@@ -5567,7 +5660,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4780f3101ec9",
@@ -5589,7 +5682,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "601b7bee176d",
@@ -5611,7 +5704,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "226c620f2aa4",
@@ -5656,7 +5749,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3f45f10965c3",
@@ -5746,7 +5839,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7f45e6f3e3f7",
@@ -5790,7 +5883,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "992c59658591",
@@ -5812,7 +5905,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "2caf59f45367",
@@ -5834,7 +5927,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ab7bac0b6b76",
@@ -5904,7 +5997,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "457a79d60533",
@@ -5927,7 +6020,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
+  },
+  {
+   "id": "20239219f78c",
+   "titulo": "Registran 19 mexicanos muertos bajo custodia y operativos de ICE",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWERqcDRnWm1DNjVkX3I4VEtRcU9fZUllajcyTVgwZzVSMldMdVMyTWNEajBEcnNQOGIyeGQ2aHVfWW1oS2NzeVBneE4ydVhGZGRHV0R6bUg3U0dPeE5JNTFSc3I5VTNHSlhVX3NOWF9oNFJ5VDlsM2tnM0xLbWlXTk4wc0Y2dzhVX3JIMThES3F6TlQzMmk1OEgyUdIBoAFBVV95cUxPc2ZXUG0tVlVWTVAybnlFRG90SEJWZkJ1dUZnWFI2dUcybkhodXhGRVczS3N2VnlDWWpJOGZhUHU3aG9hN1hoLUJSMFBkSm1GdzhYOXNHaUtfUTNxT1k2SDN3WHVxMlU2c191b1FmMlo0SjdCdm9GVlZxZTFhZmJ3dmlSQVRZYXZMNGYyMlN3Wjk3VkY2OGg1dW1vVUV4Y3l3?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-22T16:29+00:00",
+   "medio": "Oronoticias Puebla",
+   "medio_url": "https://oronoticiaspuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-23T19:21+00:00",
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0537a83753e0",
@@ -5971,7 +6086,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-22T21:43+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5e0274adfe45",
@@ -5993,7 +6108,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d17529e8df62",
@@ -6061,7 +6176,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3db9f0d55fc7",
@@ -6087,7 +6202,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3c2e5a6bcd96",
@@ -6112,7 +6227,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a89248c0aaf9",
@@ -6138,7 +6253,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d133e7a84337",
@@ -6160,7 +6275,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "634940eab176",
@@ -6183,7 +6298,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "bfb13f3161da",
@@ -6274,7 +6389,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "491f524b21a8",
@@ -6298,7 +6413,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b7d817a6ec5f",
@@ -6320,7 +6435,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e8ed87298f50",
@@ -6386,7 +6501,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "113ea316c88b",
@@ -6434,7 +6549,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3bdf4e068589",
@@ -6456,7 +6571,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e1f7865226ed",
@@ -6478,7 +6593,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "84d5a53b9f7a",
@@ -6501,7 +6616,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "98ec9eff602e",
@@ -6523,7 +6638,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "51232b4a35f1",
@@ -6535,6 +6650,7 @@
    "medio_url": "https://www.nmas.com.mx",
    "resumen": "",
    "origen": [
+    "gn-custodia",
     "gn-feminicidios"
    ],
    "grupos": [
@@ -6545,7 +6661,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4b31f1ff2a02",
@@ -6567,7 +6683,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "022011ac07c5",
@@ -6591,7 +6707,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "9ab890f30ea1",
@@ -6614,7 +6730,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "883feb2ab96a",
@@ -6658,7 +6774,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7f0c38f904ea",
@@ -6684,7 +6800,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7c0eb018aa56",
@@ -6750,7 +6866,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "891e66a4c026",
@@ -6772,7 +6888,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "95d0d89bc0dd",
@@ -6794,7 +6910,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e125f666bc08",
@@ -6816,7 +6932,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4c8e207032d0",
@@ -6838,7 +6954,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "197aad692a4e",
@@ -6884,7 +7000,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7ea1dacb1ad0",
@@ -6950,7 +7066,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "86cf15ace454",
@@ -6972,7 +7088,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "be4a74425e2f",
@@ -6994,7 +7110,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "57faec8caff0",
@@ -7016,7 +7132,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5291e62e74dc",
@@ -7038,7 +7154,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f18724188ae9",
@@ -7060,7 +7176,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "13f302d9a226",
@@ -7083,7 +7199,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "94288f6b90d7",
@@ -7107,7 +7223,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "93da69367d4c",
@@ -7129,7 +7245,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ee8f5da70aad",
@@ -7173,7 +7289,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "8b8e767aa1b3",
@@ -7220,7 +7336,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "61152946e84b",
@@ -7242,7 +7358,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "18f8caeea685",
@@ -7292,7 +7408,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a71303bc00a5",
@@ -7314,7 +7430,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "cd4253535d03",
@@ -7338,7 +7454,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ab7ee8c7d81b",
@@ -7360,7 +7476,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "80756b3e5af4",
@@ -7404,7 +7520,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a128e9fea5da",
@@ -7426,7 +7542,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "01dbf34ccf5c",
@@ -7470,7 +7586,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "eab65740430c",
@@ -7497,7 +7613,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d8d7e9a2b74a",
@@ -7519,7 +7635,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "115398161d8c",
@@ -7541,7 +7657,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ed391dd8d604",
@@ -7563,7 +7679,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c087595868a8",
@@ -7585,7 +7701,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a9e1bf62bd1b",
@@ -7629,7 +7745,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f02740cdf717",
@@ -7652,7 +7768,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "de7d2bb19786",
@@ -7696,7 +7812,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6fd0bcb3a68d",
@@ -7718,7 +7834,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T11:53+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "41247337f262",
@@ -7740,7 +7856,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "32088a876c66",
@@ -7762,7 +7878,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5084ca673476",
@@ -7784,7 +7900,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "50ff18b730e6",
@@ -7832,7 +7948,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f8477c1a3e90",
@@ -7855,7 +7971,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f4f5cf21fa1c",
@@ -7902,7 +8018,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1880f9ac246e",
@@ -7925,7 +8041,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c7b57cbdc739",
@@ -7947,7 +8063,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e5d8bf0198f5",
@@ -7969,7 +8085,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "54c4bcc25053",
@@ -8015,7 +8131,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5d07e22cfd87",
@@ -8041,7 +8157,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4750f4ebaa35",
@@ -8107,7 +8223,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c3930e873c28",
@@ -8152,7 +8268,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "716c6e3f2901",
@@ -8218,7 +8334,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a01d34adb863",
@@ -8240,7 +8356,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5c25608f11a9",
@@ -8284,7 +8400,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "14e594b6bca8",
@@ -8307,7 +8423,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "debe5d5120f8",
@@ -8329,7 +8445,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d42ea9ee861c",
@@ -8353,7 +8469,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5589127bb9b5",
@@ -8487,7 +8603,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ff775e19e0dc",
@@ -8509,7 +8625,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "82c6eb9ed731",
@@ -8575,7 +8691,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "535615964820",
@@ -8597,7 +8713,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6f7d2d378d29",
@@ -8641,7 +8757,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "62507e4dffab",
@@ -8663,7 +8779,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "31f13eebdeb0",
@@ -8685,7 +8801,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b4ae28a80333",
@@ -8731,7 +8847,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "561d7a8e8b62",
@@ -8775,7 +8891,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f1733b40faa5",
@@ -8934,7 +9050,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ab5fc7d2d6e6",
@@ -8956,7 +9072,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7c7d90f5ba9e",
@@ -8978,7 +9094,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a511fce32109",
@@ -9066,7 +9182,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f991df6e2963",
@@ -9088,7 +9204,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4d34cc2d3e9a",
@@ -9110,7 +9226,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0228fea62c93",
@@ -9132,7 +9248,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "34202c66e154",
@@ -9177,7 +9293,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T18:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "66bf8488a84a",
@@ -9265,7 +9381,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "cc0b39896a0d",
@@ -9287,7 +9403,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d8bad4cbc6af",
@@ -9331,7 +9447,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4d091f728f29",
@@ -9397,7 +9513,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ed8b727336fd",
@@ -9441,7 +9557,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "8d3d1844f84b",
@@ -9463,7 +9579,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d1ce2593390c",
@@ -9485,7 +9601,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "fafe8b63ccc5",
@@ -9530,7 +9646,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T11:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "fa05bfd41056",
@@ -9554,7 +9670,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "2f5692f9bc8e",
@@ -9577,7 +9693,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c0c9fbecbc0b",
@@ -9599,7 +9715,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f2e6c2f4743c",
@@ -9665,7 +9781,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f47f00738688",
@@ -9709,7 +9825,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "3480b51852c0",
@@ -9797,7 +9913,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0bb34f89dffb",
@@ -9863,7 +9979,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0265cf77a23b",
@@ -9885,7 +10001,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e2abdacb8e7f",
@@ -9929,7 +10045,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d40eb1b1a4be",
@@ -9951,7 +10067,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d041aee1c76c",
@@ -9973,7 +10089,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-19T23:36+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5ca7a5370f95",
@@ -9995,7 +10111,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7a1a1640b8e2",
@@ -10041,7 +10157,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f2e7fa15c941",
@@ -10063,7 +10179,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "583aacfa448d",
@@ -10218,7 +10334,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a93ba49255d5",
@@ -10266,7 +10382,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "85c5ef1e8c32",
@@ -10288,7 +10404,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f044f956b76e",
@@ -10312,7 +10428,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "77d48e623f90",
@@ -10334,7 +10450,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0d16eb67fbb1",
@@ -10402,7 +10518,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "313f7f5cdcb1",
@@ -10446,7 +10562,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "1707ae102ef5",
@@ -10492,7 +10608,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "92d22bc59193",
@@ -10536,7 +10652,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c578b2ed8b34",
@@ -10558,7 +10674,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "670e9b0c7c49",
@@ -10624,7 +10740,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "9f77fd91d146",
@@ -10651,7 +10767,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "cc5e74f93b32",
@@ -10739,7 +10855,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f5ec2102b95d",
@@ -10805,7 +10921,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4ac2a85dd888",
@@ -10849,7 +10965,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "4a8f4d584616",
@@ -10871,7 +10987,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "87c90692ce0f",
@@ -10915,7 +11031,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "bb0dde768b5d",
@@ -10939,7 +11055,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "04d49d384c53",
@@ -10983,7 +11099,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "2f1fc2516b87",
@@ -11027,7 +11143,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "33eae5dc673f",
@@ -11073,7 +11189,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b30784937906",
@@ -11139,7 +11255,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "769457117911",
@@ -11386,7 +11502,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "da13cdd0f9ca",
@@ -11681,7 +11797,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ee566b2b7361",
@@ -11753,7 +11869,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "bc2d4021f55a",
@@ -11911,7 +12027,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a57e0f79e12b",
@@ -12250,7 +12366,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "e3eab1fe18d3",
@@ -13182,7 +13298,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5dc99ec762e2",
@@ -14446,7 +14562,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T21:03+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0afb19bfe384",
@@ -14516,7 +14632,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "17ebff4e1aef",
@@ -14626,7 +14742,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f582d25cdc7d",
@@ -16112,7 +16228,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-20T23:54+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "db0dd149d7a1",
@@ -16382,7 +16498,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-20T23:54+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "5472ed5f87f7",
@@ -17498,7 +17614,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-20T23:54+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "031e182a6fe8",
@@ -17943,7 +18059,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-20T23:54+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "8c524a1c5f33",
@@ -18864,7 +18980,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "88cebc1cceba",
@@ -19021,7 +19137,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d5e55d7a6de0",
@@ -19484,7 +19600,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-20T17:15+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "d1315cd863fa",
@@ -20507,7 +20623,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-20T05:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "393c1f714c1a",
@@ -20774,7 +20890,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-20T05:43+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "c6e8e6645a37",
@@ -23339,7 +23455,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-19T18:53+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6db33381832b",
@@ -24965,7 +25081,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-19T23:36+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0092061621e6",
@@ -25213,7 +25329,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-19T05:46+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "a02590591937",
@@ -25767,7 +25883,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-19T05:46+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "74641533646a",
@@ -27499,7 +27615,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T23:57+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "eca520b0f3dc",
@@ -28570,7 +28686,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T19:19+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "04ae956a60b9",
@@ -28861,7 +28977,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T23:57+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "60f2736a784c",
@@ -29087,7 +29203,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-19T12:49+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f8dbd340da04",
@@ -29197,7 +29313,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T13:26+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "f23eb9768e00",
@@ -29532,7 +29648,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T17:42+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "245ab7815a6c",
@@ -29937,7 +30053,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-20T17:15+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "43377e9c1f92",
@@ -30049,7 +30165,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T17:42+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "563f86d33ce7",
@@ -30205,7 +30321,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T17:42+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "ebe2e1aa5187",
@@ -30851,7 +30967,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T17:42+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "7f19ec920331",
@@ -31522,7 +31638,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T13:26+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "06998382d332",
@@ -32554,7 +32670,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-18T05:58+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "6f48e761eef3",
@@ -40632,7 +40748,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-17T23:56+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "0dbd3f89dbd8",
@@ -40724,7 +40840,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-16T23:17+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "46288f9aded7",
@@ -44729,7 +44845,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-16T15:42+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "b1aa7e08c5fc",
@@ -45963,7 +46079,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-16T03:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "dfb4560acca5",
@@ -54106,7 +54222,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-16T03:59+00:00",
-   "ultima_vez": "2026-12-23T18:58+00:00"
+   "ultima_vez": "2026-12-23T19:21+00:00"
   },
   {
    "id": "cff8f2d34e5c",
@@ -62631,161 +62747,6 @@
    "via_google_news": true,
    "primera_vez": "2026-12-14T03:45+00:00",
    "ultima_vez": "2026-12-14T10:17+00:00"
-  },
-  {
-   "id": "9c742c19a42a",
-   "titulo": "Localizan Cuerpo en EUA Que Podría Ser de César Humberto, Desaparecido en Tijuana, BC",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR1ZBRXZJV3daMHB0ZkU1Rk5tVC1MaWl0S3dRNXVxMEt3cjVuSVdoTzZqbTZORk5BNWxBOWRrOXJhWWpPNllVNmQ1UUZMTTVua3d6UFNaNUhmR201OXNqZzQyUE4zekJ5LWpqdFp0R21VcmlldVBra212R0pJdE8xS0VHc3Y5ajRZdWhMai1SZHdDRGN5b19KOWhFSGtqQjJHb2Z1dGdLSTBkNU1ZaXFJU3RHcnVrNXlyWk5tY2lPRU9XZXBiY2ZEZ2dzb29iTmM?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-13T19:16+00:00",
-   "medio": "N+",
-   "medio_url": "https://www.nmas.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-ataques"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-13T22:21+00:00",
-   "ultima_vez": "2026-12-13T22:21+00:00"
-  },
-  {
-   "id": "e36c5294eb4b",
-   "titulo": "Localizan a menor inconsciente dentro del motel Majestic en Puebla capital",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVGZxLTQtTnhjLVg2S1RVaUhaM200RXQ1WmdQMGFaZ3RDNmVNQUpIVWpOazBqNHc4WlBualplc2YzN2VlNzBBWUlfX1BVTVA2ckhObU1sUEptX1pfVzE3VEI3ZzdtQnh0ZUVxNjZLeW5lb3ZTYmNyVVhMVkQwdnMtdlVQRlZMZUNad243dXY3cFdOSlpDSjliSGhQMFVzVlpxTHZYdHpoSWRlblYySW5pamxOa3AzNk9sa2dFWjlNb3BVQXdj?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-13T19:14+00:00",
-   "medio": "El Popular, periodismo con causa",
-   "medio_url": "https://elpopular.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-13T22:21+00:00",
-   "ultima_vez": "2026-12-15T08:00+00:00"
-  },
-  {
-   "id": "14a767f961e0",
-   "titulo": "Tabasco: Mujer fue asesinada en ataque a taquería en Centro",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSjdFcVlRWHl2ci0wWXRsZVVVVlp2YkQxMWlQTzFibGRWWXdORmRhck9ZUVVDWVNXWk1IT2s5dHZDWU1LaDZQMk1ORURKMDFTY1hCUTNVdnNQUFYwUGktR0VpYlZmRGZBVVJteFUtSXUtRTVqN05OXzZfZlJyUjlZdENseUZqbktBMnlIbndLNUlRemRDSHBTNTY5eGFjVUgwdEJ2QQ?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-13T19:13+00:00",
-   "medio": "TV Azteca",
-   "medio_url": "https://www.tvazteca.com",
-   "resumen": "",
-   "origen": [
-    "gn-homicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-13T22:21+00:00",
-   "ultima_vez": "2026-12-15T08:00+00:00"
-  },
-  {
-   "id": "b57783ca792f",
-   "titulo": "¡A reparar carreteras! Congreso de Puebla pide revisar estos tramos por daños",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1o3OXNMTXFaODNNME02c1FMMkxxYkg2TV9sbG9fdWJtR2NuemhhZHdEMTFVZjdkUGhGM2dIUS1oRkl1dDlTbUQ1cGJ5eWRES1dvTHBaQU9vQU9uVUhELUFfcTd0QnpBcFVhLTlXdkxJeFdOck5IN3VKeUt6a0ZuTEViRHhpUUVXWUphZ1NnQ1psamhjeHJmUVZhZlcySzgyYmZTbU1DUHQ2dzlNLWttUmRnVnN5SEYzZG1J?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-13T19:12+00:00",
-   "medio": "MTP Noticias",
-   "medio_url": "https://mtpnoticias.com",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-13T22:21+00:00",
-   "ultima_vez": "2026-12-14T10:17+00:00"
-  },
-  {
-   "id": "2db9fedd56a4",
-   "titulo": "VIDEO: Así hombre detonó una granada frente a su exesposa durante discusión",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmplU3ppSUwxS04wR0ZUSGNkNVRTV0dNVE1DZHBFQjF6dkc5N2lxeWtQOE82amxmbGt3Um03U2NvNWNBc0tyNTJWaGluWGg2ZnJhdmlVREdHVmhyVHpyUzJtd2FHLWtrVmJiRU9WRFJuam5QUkNIazVFSzBxdnQ4djZDNmNqSmhsNzNOT0Z4RDJOQ09NTXYyZTFVb0N6NmVXcVZKa3lfakQyaHRURUJDbA?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-13T19:11+00:00",
-   "medio": "Azteca Puebla",
-   "medio_url": "https://www.aztecapuebla.com",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-14T03:45+00:00",
-   "ultima_vez": "2026-12-14T10:17+00:00"
-  },
-  {
-   "id": "2885c19ce3bc",
-   "titulo": "Se registran ataques armados en Coatzintla y Tuxpan; sigue la violencia en el norte del estado",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMVhXdF9WU3NIRGtOSGZyS3VkZEFZSGM3cWpfdnVKSjgxeXVQa3piWEtITUhnQTRGNUMyeW9fWDVWZFRvVVMwenpkR2U5ZnFBdUwtbVY1S3ZVamN0ZFNsUGZZMkJHQ01IYWRJbUNDWGh1aTI4X1E4X2UtRnlrelhodXZKZ0JxMmN0cktEazl1U2JFdk9KOW54SlhUZ0ZndjdHMTNwNVdCRmNablJudUp5enJKS3E2Y0VJUHdFWmVxb2Q0TllzOEVmYWRJZGozQ0JnU1hRQ3lBbW_SAd4BQVVfeXFMTkZ4YjFuOXVPaFRsZ1poUTNveUtHS2V5WXk4cFMyLUR0blN0QnhRTmpLTEdXeWRQeHIyY3lLYU9qNzlUN1kwczRsLXBXQXhyMXNhbzB4RFQ3XzFrSUVIb1N4Ulp2c3B1S2ptdnd4bE5hMUNxNm53dVZROUxTRDlCQ013UG9ENmcxU2tNcDRIaksyY3l2Zm1OTVFQVUZmWWplSVFwYTA4c3lpQnNSNXpBaHQ0bUZUdERvLTRxVDR4UE5rQU8yXzYyelY1QUIwb013bmZUNzNMSld3R19xX1Bn?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-13T19:02+00:00",
-   "medio": "Imagen del Golfo",
-   "medio_url": "https://imagendelgolfo.mx",
-   "resumen": "",
-   "origen": [
-    "gn-ataques",
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-13T22:21+00:00",
-   "ultima_vez": "2026-12-14T10:17+00:00"
-  },
-  {
-   "id": "02c2e6b3b52c",
-   "titulo": "Muere hombre en situación de calle sobre la avenida Juárez",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYVBpazJvRGJSamYxdzdFZVIzTl9pWUdBamxlak5GR0FFckNnVHFaa2RCRGhZUmVvRDNheDhrOE5JVmxSalRFbU5yam1IM216U1ZDZ3hMOEQwZEFNZm92TXg5RTZaVE1YcEZ6OUJWdEJaanJDWmU0Ni0tTWtxQkV2MXg1U3JMbXFo?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-13T19:02+00:00",
-   "medio": "PUEBLAROJA.MX",
-   "medio_url": "https://pueblaroja.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-13T22:21+00:00",
-   "ultima_vez": "2026-12-15T10:02+00:00"
   }
  ]
 }
