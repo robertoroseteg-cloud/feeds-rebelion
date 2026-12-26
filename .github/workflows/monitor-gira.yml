@@ -1,0 +1,62 @@
+name: Fuentes del monitor de la Gira por la Vida
+
+on:
+  schedule:
+    # Cada 2 horas en el minuto 27 (el espejo corre en el 17, el monitor de Puebla en el 47
+    # y "Generar feeds" en punto).
+    - cron: "27 */2 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - monitor-gira.json
+      - monitor_gira.py
+      - espejo.py
+      - .github/workflows/monitor-gira.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitor-gira
+  cancel-in-progress: false
+
+jobs:
+  fuentes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      # Como el espejo, no falla por una fuente caída: el detalle queda en
+      # docs/monitor-gira/estado.json y en el tablero docs/monitor-gira/index.html.
+      - name: Actualizar las fuentes del monitor
+        run: python monitor_gira.py
+
+      - name: Publicar cambios
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/monitor-gira
+          if git diff --staged --quiet; then
+            echo "Sin cambios en las fuentes del monitor."
+            exit 0
+          fi
+          git commit -m "Monitor Gira por la Vida: fuentes $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # Publica en la rama que disparó la corrida (main en las programadas). El espejo, el
+          # monitor de Puebla y "Generar feeds" también publican: si alguno se adelantó, se
+          # rebasa y se reintenta (tocan carpetas distintas, así que no chocan).
+          RAMA="${GITHUB_REF_NAME}"
+          for intento in 1 2 3; do
+            if git pull --rebase origin "$RAMA" && git push origin "HEAD:$RAMA"; then
+              exit 0
+            fi
+            sleep $((intento * 15))
+          done
+          exit 1

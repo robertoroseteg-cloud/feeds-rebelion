@@ -90,6 +90,45 @@ archivo de fuentes y no toca el espejo del observatorio.
 
 ---
 
+## Fuentes del Monitor de la Gira por la Vida (EZLN)
+
+El Monitor de la Gira por la Vida, Capítulo México, sigue la estancia de la delegación
+zapatista en la Ciudad de México (del 26 de noviembre de 2026 al 4 de enero de 2027).
+Lo lee el **Observatorio de la Gira por la Vida**, un panel HTML hermano del Observatorio
+de protesta social: carga `resumen.json` y los archivos de `dias/` desde GitHub Pages y
+completa con GDELT en vivo. `monitor_gira.py` usa la maquinaria de `espejo.py` con su
+propio archivo de fuentes y no toca el espejo del observatorio ni el monitor de Puebla.
+
+- **Fuentes:** `monitor-gira.json`. Diecinueve búsquedas de Google News (por tema: la gira,
+  familias buscadoras, la delegación en la CDMX, marcha y aniversario, gobierno, seguridad,
+  comunidades zapatistas en Chiapas, recorridos anunciados; por medio: La Jornada, Grupo
+  Animal, Proceso, El Salto; y por idioma: España, inglés, italiano, francés, alemán y
+  portugués), GDELT, Enlace Zapatista, medios independientes y de derechos humanos, y
+  trece fuentes que ya baja el espejo del observatorio (tipo `espejo`: se leen de
+  `docs/espejo/` sin volver a descargarlas).
+- **Salida:** `docs/monitor-gira/`:
+  - `dias/AAAA-MM-DD.json`: las notas de cada día (hora del centro de México), acumuladas
+    desde `inicio` (20 de noviembre). Una nota que deja de salir en las fuentes se queda.
+    Un día con muchas notas se parte en `-b`, `-c`… de hasta 150 KB, para que el panel
+    los cargue rápido.
+  - `items.json`: las notas de las últimas 96 horas, para consultas rápidas.
+  - `resumen.json`: conteos por día, eje, grupo de fuente, idioma y estado, y el estado de
+    cada fuente.
+  - `<id>.xml`, `estado.json` y el tablero `index.html`, como en el espejo.
+- **Etiquetas:** cada nota lleva sus ejes (palabra zapatista, familias buscadoras, agenda y
+  movilización, respuesta del Estado, seguridad e incidentes, territorio zapatista, debate
+  y tensiones, eco internacional) y los estados de la República que menciona. Las del eje
+  de seguridad llevan `"alerta": true`: son candidatas para revisión humana, no hechos
+  verificados. Los patrones están en `monitor-gira.json`; tras cambiarlos,
+  `python monitor_gira.py --reunir --reclasificar` vuelve a etiquetar todos los días.
+- **Cada cuánto:** cada 2 horas en el minuto 27. Workflow: `.github/workflows/monitor-gira.yml`.
+- **Límite conocido:** buena parte de lo que circula sobre la gira vive en redes sociales,
+  canales de mensajería y radios comunitarias, que la fábrica no puede leer.
+- **Agregar una fuente:** una línea más en `monitor-gira.json` con `id`, `nombre`, `sitio`
+  (o `q` para una búsqueda) y `grupo`.
+
+---
+
 ## Puesta en marcha (una sola vez)
 
 1. Crea un repo nuevo en tu cuenta llamado **`feeds-rebelion`** y sube estos archivos.
