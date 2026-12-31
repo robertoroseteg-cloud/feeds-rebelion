@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-31T01:22+00:00",
+ "generado": "2026-12-31T09:54+00:00",
  "ventana_dias": 10,
  "fuentes_ok": 31,
  "fuentes_total": 32,
- "total": 2442,
+ "total": 2463,
  "fuentes": [
   {
    "id": "gn-homicidios",
@@ -14,7 +14,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-30T23:59+00:00"
+   "mas_reciente": "2026-12-31T05:42+00:00"
   },
   {
    "id": "gn-ataques",
@@ -25,7 +25,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-31T01:14+00:00"
+   "mas_reciente": "2026-12-31T05:42+00:00"
   },
   {
    "id": "gn-hallazgos",
@@ -36,7 +36,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-31T01:08+00:00"
+   "mas_reciente": "2026-12-31T06:02+00:00"
   },
   {
    "id": "gn-agentes",
@@ -58,7 +58,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-31T01:08+00:00"
+   "mas_reciente": "2026-12-31T06:02+00:00"
   },
   {
    "id": "gn-feminicidios",
@@ -69,7 +69,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-31T00:11+00:00"
+   "mas_reciente": "2026-12-31T06:02+00:00"
   },
   {
    "id": "gn-linchamientos",
@@ -91,7 +91,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-31T00:27+00:00"
+   "mas_reciente": "2026-12-31T06:06+00:00"
   },
   {
    "id": "gn-tehuacan",
@@ -102,7 +102,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-31T01:08+00:00"
+   "mas_reciente": "2026-12-31T05:01+00:00"
   },
   {
    "id": "gn-texmelucan",
@@ -113,7 +113,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-30T23:02+00:00"
+   "mas_reciente": "2026-12-31T02:10+00:00"
   },
   {
    "id": "gn-triangulo",
@@ -179,7 +179,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-31T01:14+00:00"
+   "mas_reciente": "2026-12-31T06:32+00:00"
   },
   {
    "id": "m-diariocambio",
@@ -190,7 +190,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-30T23:45+00:00"
+   "mas_reciente": "2026-12-31T04:10+00:00"
   },
   {
    "id": "m-periodicocentral",
@@ -201,7 +201,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-31T01:16+00:00"
+   "mas_reciente": "2026-12-31T04:18+00:00"
   },
   {
    "id": "m-municipiospuebla",
@@ -212,7 +212,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-30T23:08+00:00"
+   "mas_reciente": "2026-12-31T04:35+00:00"
   },
   {
    "id": "m-elsoldepuebla",
@@ -223,7 +223,7 @@
    "ok": true,
    "via": "feed",
    "error": "",
-   "mas_reciente": "2026-12-30T20:12+00:00"
+   "mas_reciente": "2026-12-31T00:01+00:00"
   },
   {
    "id": "m-intolerancia",
@@ -234,7 +234,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-31T01:07+00:00"
+   "mas_reciente": "2026-12-31T01:51+00:00"
   },
   {
    "id": "m-elpopular",
@@ -254,9 +254,9 @@
    "grupo": "medio_local",
    "region": "estatal",
    "ok": true,
-   "via": "feed (2 páginas)",
+   "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-30T17:11+00:00"
+   "mas_reciente": "2026-12-30T20:38+00:00"
   },
   {
    "id": "m-jornadaoriente",
@@ -267,7 +267,7 @@
    "ok": true,
    "via": "feed (3 páginas)",
    "error": "",
-   "mas_reciente": "2026-12-31T00:14+00:00"
+   "mas_reciente": "2026-12-31T06:10+00:00"
   },
   {
    "id": "m-ladobe",
@@ -289,7 +289,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-31T01:05+00:00"
+   "mas_reciente": "2026-12-31T02:24+00:00"
   },
   {
    "id": "m-statuspuebla",
@@ -311,7 +311,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-30T22:34+00:00"
+   "mas_reciente": "2026-12-31T06:07+00:00"
   },
   {
    "id": "m-elcongresista",
@@ -322,7 +322,7 @@
    "ok": true,
    "via": "google news (site:)",
    "error": "",
-   "mas_reciente": "2026-12-31T00:53+00:00"
+   "mas_reciente": "2026-12-31T09:39+00:00"
   },
   {
    "id": "m-oronoticias",
@@ -333,7 +333,7 @@
    "ok": true,
    "via": "feed (3 páginas)",
    "error": "",
-   "mas_reciente": "2026-12-31T00:13+00:00"
+   "mas_reciente": "2026-12-31T03:42+00:00"
   },
   {
    "id": "i-fge-puebla",
@@ -360,8 +360,511 @@
  ],
  "items": [
   {
+   "id": "70ade63a1831",
+   "titulo": "La colección inmobiliaria de Rocío Nale: Así multiplicó su fortuna",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV1hBZzFSZkkzdjJaOUhjQURaXzFFVUdEZmVGOFFvcVQzQTFuZVFacVMtWHBaT0dqZm5wb0FRa3dOaS14anFpaUU3WUpGYXlsVVl5OW5wVFY0M0lTMHAxT0Z5SVYyWTlGN2V1ZHJwRUlkcTRjZ1J5QS1mdFl2UDdyVUFXa1VFMzUyWWQydXZuMmlqaFJmZko1c285VTRqcEYzV0hMY0FWdTVuZw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T06:06+00:00",
+   "medio": "TV Azteca",
+   "medio_url": "https://www.tvazteca.com",
+   "resumen": "",
+   "origen": [
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "1d0c6a829272",
+   "titulo": "En 2026, cinco menores fueron víctimas de feminicidio en Puebla; solo hubo tres detenidos",
+   "enlace": "https://www.lajornadadeoriente.com.mx/puebla/2026-cinco-menores-victimas-feminicidio-puebla-solo-tres-detenidos/",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlRYbUd2NkNyLVFjM1ZnZERnR1EzbWpLZGdRMVFsSFlWMGxPTTIzNzJGZFRibnRkQkcyOURoVVNWdy1VMkpIQUkwcWU0QVFIaVFNRVdVeG1xNTdXNFZQWDhkaGlIVTl5UThrMHRNaGN6YXVpeUw5TmZYclUxZ3p0SUtVN3ZxNjhnU1dwVENIQWlRd3cyaUY3VkhSMmRPamczTmdobWh0bmNZZ1BzRkJyalFB?oc=5"
+   ],
+   "fecha": "2026-12-31T06:02+00:00",
+   "medio": "La Jornada de Oriente",
+   "medio_url": "https://www.lajornadadeoriente.com.mx/",
+   "resumen": "De enero a los primeros días de diciembre de 2026, en el estado de Puebla se registraron cinco casos de feminicidio perpetrados contra menores de edad, de los cuales únicamente hay tres agresores detenidos, mientras el resto permanece con avances desiguales y sin esclarecimiento pleno por parte de las autoridades ministeriales. Los hechos se registraron […] La entrada En 2026, cinco menores fueron víctimas de…",
+   "origen": [
+    "m-jornadaoriente",
+    "gn-hallazgos",
+    "gn-custodia",
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "medio_local",
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": false,
+   "primera_vez": "2026-12-30T23:06+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "a05ad6d9fa23",
+   "titulo": "La violencia no discrimina: mujeres, niños y familias son víctimas en Sinaloa",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbTlkSTA0dndRRmRIeEpHOXhySUp2aXdOd3gyVlZkbzJ0ME9iRnpraFBLZ0tnWVFvTGtyUzBGa3dOb1V6RnB5ZnQ1bGhaVWJPbXdlb0hVYUlCaGNCdkhLY3NSWXFsTGVDMDZMYm1rTkVrdjg2LVpDUl9BSHVqRUdmZG1zdTRPSUVEWGNBVEh4T0QzVUx6Ui1CX3lWc2pUeE4yT3J2R3hqV2lwZTdwSEVtc19PZzYtTGdqQXRiM1V3MWgzV3ZrNkVpcXNoRTBGWVZR?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T05:47+00:00",
+   "medio": "TV Azteca",
+   "medio_url": "https://www.tvazteca.com",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios",
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "54104b4a74b9",
+   "titulo": "Familiares exigen justicia por Zuleima, asesinada junto a un taquero en Tepanco; su hija quedó huérfana",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLVliOVJkWU5Kb2t0RDFkUDJCRmpmUE9sT05BMjB6SDJLWE53d2R4bHNXYS1CV2JRV3U5SEpsZmRjZEdid1luRU9MQTQ0VXBOV0dJc0E4MDRVZXJIX3RCTXY4TTU0RFMzUWNTOF9EdlY3UWVUNDNXekdKT1pRU3BNX0hEZC1DR3B0TUtIR1hZT0QxQVNmYm9LUmlGazh0UFlLQjUyVVRQelRTSkZVQk5LM0hKRlltOXNxaWExcXFPSGxGeG5l?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T05:42+00:00",
+   "medio": "El Piñero, Periodismo y Debate.",
+   "medio_url": "https://www.elpinero.mx",
+   "resumen": "",
+   "origen": [
+    "gn-homicidios",
+    "gn-ataques"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "17f4881f92c7",
+   "titulo": "Dos mexicanas en Georgia denuncian agresiones sexuales bajo custodia del ICE en EE. UU.",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGo5cmxrSDV5aGxvdVRRRVJ6eDhCYUlyU1p3ZVc4b2FZZUJ2RGYyR2M0Q2V2Rnl4UTV4NW9YaU51NjZONjJNMG9uSXdwSlJ5bDMwc2kzR0tZMERwZDJZYk5VS2NSckxJRWVxejlIY3BqbVFGU2RXRWZPYU4xdmVLbg?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T05:09+00:00",
+   "medio": "El Congresista",
+   "medio_url": "https://elcongresista.mx/",
+   "resumen": "",
+   "origen": [
+    "m-elcongresista"
+   ],
+   "grupos": [
+    "medio_local"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "c69ceb5d7130",
+   "titulo": "Hallan sin vida a la fotoperiodista desaparecida en Nuevo León",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkQ3MGozVmxLUWVON3U5aGt1TjUwNHlpUzlEX2YyS0tIWUM4TGJ6SUZkTkkwQTZMNm5tN3lPXzlKWDk2bzV2b0xDbjBWWkVMMVVnT0lPYjhlbnRxTXQ1eEhUYVhVbzdOckFFN1VpN2tVTjB0MTczSElSMHdXVlFyR2hOVmxUdF80M3ZlT2VjSFh2U0ZI?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T05:01+00:00",
+   "medio": "tribunanoticias.mx",
+   "medio_url": "https://tribunanoticias.mx",
+   "resumen": "",
+   "origen": [
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "7d297c7c0322",
+   "titulo": "Seguridad debe ser la prioridad de autoridades en Tehuacán rumbo a 2027: Coparmex",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbG9pS3VIZEN0VVllNVN3UDhVQ0Zwc1lIdWlsdTNaOWp5OHA0ZXlFTGNpcUtNSm5IamZHSnJHRTBWcWFkd0RRejk4NjBUZUdUc2ktOURoMUVTNThnNXFFLThlWGVSRGpVU09aVk5pOElCQ1BNczhGSjBmQlZMRXhRRG1rbklDdDhFbmVfLWxqbWNla3fSAZMBQVVfeXFMUEh2aDBWYnFLYy1xemNKZE13UUhPUnVZRmM3am9kMGJCWjBxR1BpZDcwWEx5SUQtQzBMUlBPNmRCSEV5S0tPZk9DeXRhYlhWZ01HRTE4U2x0WHpwVmxad2lOcFNWN21MVWFLNThBUUFFb3BnM3ZKUnBicFF2VlJFOXF3cFpDbFFLYkhzYm40Z0didFJz?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T05:01+00:00",
+   "medio": "MILENIO",
+   "medio_url": "https://www.milenio.com",
+   "resumen": "",
+   "origen": [
+    "gn-ataques",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "facf98a2c564",
+   "titulo": "¿Quién era Marianita Villalobos, la influencer hallada sin vida en Reynosa?",
+   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQi1ubWFPTEtSWkFydGNFUGc5VVRQY1lZV1AzUGxOREFFRzFOcHp2cFlVcWhITDBBQjRrM2oycHNRQUR2NWQwQk8zTDZfMldjWm5yZktEYV9PLWtHV1QtNk82TWxsR0N4U1FPWHdfUlpjaEYxdHJ3UVJFdE84V21sMTFjY2d3NWRuRGQ5Qnl4ekxvWHpXRG0yN3M3MXlFVlJ5UHdYOS1kbUozbkpSQkFaT2lIM1BITTZEWHBHdzdUbnFpWndoSmdENEdIUQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T04:03+00:00",
+   "medio": "Proceso",
+   "medio_url": "https://www.proceso.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "0fe4344a3cce",
+   "titulo": "Exsubdirector de penal en Puebla recibe 10 años de prisión por tortura y queda inhabilitado",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMkpKU0Uzb2JDUVlXVFB2YVJ3cUxMTm1CcWZuNktPSVBEeHdWTURnVXFsZldqUHlkZkdOelhDRXI1c183MHRPT3lMYmRVSFhYczZqN0tVNy14TDRnVnpOeDg1Rmc4TzFuMXNlQnBzUFFXbUt3VVVXM1o0RkQyWjdyX3A5d09MQVZMTngzYThGWUs3dDB3TWpteFVDWGlGTkpJdllLdjJMbmo0ZmlWbjFpU0szMExveFZ0SlpFMnF0Qk9vZ2x5cUgzT0RGNl9mdUtLaG5tby1TMXRsMXZvY1lfdQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T03:42+00:00",
+   "medio": "Debate",
+   "medio_url": "https://www.debate.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "1fdbec44b242",
+   "titulo": "Hallan sin vida a Joel Domínguez en Acajete; dejaron mensaje atribuido a La Barredora",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdU51QVJ3aGJXSnFDbWpqaEREZ1BXZld3LXprNElGaWpJTTlCcGgxZjF1Vm5ha09xSDc1cGFDSEk5by1FWmZiZnFZRFg4MHdaZ0FiLVlyZVRuNHVFQWxDNFptQ0xrdU51dXlSb05qd2FZRFM5LTJtOHFxVUFQTUhjQS11d05pYzlFWHB3?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T03:35+00:00",
+   "medio": "Almanaque Puebla",
+   "medio_url": "https://almanaquerevista.com",
+   "resumen": "",
+   "origen": [
+    "gn-homicidios",
+    "gn-hallazgos",
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "768ff7d4e849",
+   "titulo": "Localizan sin vida a un hombre en el bajopuente del entronque de Amalucan",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWloeWN2OGxHT1o2MURlRGlLc3FTRWxxZHR6bzNtVjJEU3htV0c2Mmw1NUhqSlN0UlVDanVhVkJ1cnI5QmdzQ1IzMkZuZW9OQ1RVbnVndVhhanF6Q2tpdTVxLUJ2SVdzQnRpbXZnY3VSSzlZR0t4RnRQbWR5b0xZNEVTdTVQR084LUQtamdSSjFxeG9zbmZJMEYwMTQxMzctMjl1dnJMV211QldNUVBV?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T03:20+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "3bb20a8e7748",
+   "titulo": "Zacatecas enfrenta 2026 violento: 10 asesinatos y ataques que marcan ferias",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNckdEN3o3eTNfZ0lrQ1B1LTZUYkprN1UwRGRuV0xQMnFSMF9BSW1YZElISGNta1FMTzVmQ2p1MzB5SGpyaVQ2QjdGMzFLMHFmQlkyMHZEZWlQZDBraURUaHYtbDc5SUczcFpEdk5wX1hBVmJPM3UxeUxxUWR1VGpiYXJVOHdrUGttM1Q4?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T02:59+00:00",
+   "medio": "El Congresista",
+   "medio_url": "https://elcongresista.mx/",
+   "resumen": "",
+   "origen": [
+    "m-elcongresista"
+   ],
+   "grupos": [
+    "medio_local"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "b689502539bc",
+   "titulo": "Exsubdirector de penal en Puebla es condenado a 10 años de prisión por tortura",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVRhOGQzcGx3MWpmaHZ3azVCVFlWQmtNN1lpNDJ3cUFHTVpuSDE1U1h4ZlFsaVJqVEdOU0NpOHRpZXVoRG9wVzFrWU5mSXNKYTRPUDlleEo1Wk9RM1lEaWktRXlnZk80SjE1aTg3VW9wSUpkRzYwd2RPX1REb19WOFZNQ3Z2YndfQkI5TndsRzItUnhZOUxESzYtX2dCUUwwU1JPcmxlU2FjYUw0NE9WYlF3XzJua2hmWFBadThfYk4xVnpQTTFj?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T02:57+00:00",
+   "medio": "Diario de Yucatán",
+   "medio_url": "https://www.yucatan.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "a2288a52f766",
+   "titulo": "Mujeres de 15 a 19 años encabezan registros de desaparición en Puebla durante 2026; suman 170 casos sin resolver",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTjROQ2Y1VlBxVFRRTW16eGstaDJPNjkzTnJBSUJ4TlJqN3FDcXJrcWdIX3NqM2lra3NYd0N1Y2VrT0IwN2ZRVncwWm1xVUtySGZQVlVXZ2E4ZnhiN2Q5am1LdE5XY05PRVBTSGtydW50QmUyOTFDSFdJTDNRbTdLeg?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T02:10+00:00",
+   "medio": "MAGMA Noticias",
+   "medio_url": "https://mgmnoticias.mx",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-desaparecidos",
+    "gn-texmelucan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Valle de Texmelucan"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "ed33fada2905",
+   "titulo": "Muere Peter Walker, uno de los primeros vaqueros de Marlboro",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeElYVGFGbGtGZ0VqZXVEM1FpMk5POVNsZVNsUF9VOThkWEFNcHlGRnppQnFiNHBqU3NrMEl4d0xmdHRrWExId3JxRjF0djdpdGtGT25tbDRMS2UxWjk4bjdlUzVwWll1SnhLS243Vk5QVkRCUTl6QzU3aExmdWZvbTdvSFdQMUtUVGFpU05fMGNDc1YzaU5EcElDTzB2UE5jM3c?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T02:09+00:00",
+   "medio": "Municipios Puebla",
+   "medio_url": "https://municipiospuebla.mx/",
+   "resumen": "",
+   "origen": [
+    "m-municipiospuebla"
+   ],
+   "grupos": [
+    "medio_local"
+   ],
+   "regiones": [
+    "municipios del interior"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "554576b7d341",
+   "titulo": "Joven de 18 años muere bajo custodia en MP de Metepec; familia exige esclarecer el caso",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRTEyaktURFczWDNVY3JfbTcxNXBQV05UaFVJTTFERzdzZlREQWdQUU1xT1NOMXR6dHdaU1JuemZ2NjJKeHRkWnFiYk9jZVJYYUgwTmZFMWdnUmItemZ6ZXJDUllkNDhGT0djTmU0S01mNGxJT1UzYlcwMlktLVo5eFl2VXJyVnJPQlpwZW5YbFFkSTh4UUpWUWZJM1JPeWdqMWtmSzVqNHhqb1dWREQxWU9QYzlBRDVnM1hmVEpzWWE3cjRsVjktN2xzQ2tqSE0?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T01:46+00:00",
+   "medio": "UnoTV",
+   "medio_url": "https://www.unotv.com",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "a6e0c64ca68e",
+   "titulo": "Presumen que se quitó la vida, fotógrafa localizada en Monterrey tras 18 días desaparecida",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmhITEQ4Q1NJSEE4T3hIMFYtVkRRczhOMW5jS3IwOUVjTk8wcWxCTndMVDJHWHlIVXlCNWxlOGNnUUR2azdNcmtVTDdMcXJmOS0tZjJRcXpMSTBMTjRBcm1YRXdJamxST3U5dVhvRFNXLVdQZl9OVmQtUDF2Rl8taGJPb0Vndmh3aGUyRUpyUl9jZnVGVFFoQUdYTWN5VllwZ0hNMVhzVEZqZFdXN0pYaWx2WEotRDQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T01:44+00:00",
+   "medio": "Cinco Radio",
+   "medio_url": "https://cincoradio.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-custodia",
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-30T23:06+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "1d84227483c0",
+   "titulo": "Detienen al conductor de la lancha tras encontrar el cuerpo del portero Diógenes Vinicius y su bebé de 11 meses",
+   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxON3RtLXlSU014MWk2c2w0cnhGRVNISEdTTWdGZ3ZZWDdzZktjR1p5bmpUSm44S2pQTklqNGZsRS1lM0Y1N0hCVDZfZkpxQU8ya3FST2V2dTBONHNGZThZRWRISEtEdlplNnotaGJOdFUxQXd3RE1rYzBZR0RvVnBXc3p2QXpGc0R4TDJVZ01HRkRSU0R2ekJDQkwzRDQ2WFVwa3BVNDBmTGp4OEVIY0I4czdHUVY1OUNnQlhwdEF0VXdkaXlnM0Q5Ql91SThabXV3NzF2Y0hSR05FTTBWLWYzOTh0MFl3OVdCSlo1ZUw5MWExNUpLRmY5anJoX3o?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T01:40+00:00",
+   "medio": "TV Azteca",
+   "medio_url": "https://www.tvazteca.com",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "81deef675065",
+   "titulo": "Detención de dos jóvenes en Zacatecas tras ataque a grupo musical deja un muerto y un herido.",
+   "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDd0Y2pmNno5QW5xT1pRUkFRamNYc1liRDJXZVBmNXFlNlRoT2xRdHUyR0RHcjB6bEZRSmVDSHNYdnRJNHlfSHdwZ1VsaHdjVFZFano4ZW5FdFA0bHl0bzRieVFza1oxQVl2dUh5bzYwZ0VheHJyRzlZSENVbmw0SjNQNDUxY0JRZFVZOHpR?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T01:31+00:00",
+   "medio": "El Congresista",
+   "medio_url": "https://elcongresista.mx/",
+   "resumen": "",
+   "origen": [
+    "m-elcongresista"
+   ],
+   "grupos": [
+    "medio_local"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "d83c52722e7d",
+   "titulo": "Condenan a 10 años de prisión a exsubdirector de Custodia del CERESO de Tepexi; golpeaba y torturaba a internos",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNm5iN3VUQ09LRkMwZHQ4aVVwZmxoQnBjNUx6YjBWREdZOV9WUkV6WnZzRWlUSi1YUm9qMWh6aWtaV19vVl81S2RKdk1OUGRVTjQyZllPa3I0eUVlOGdlU082TVdlWk5leE51akw0QTRBWWtORldpTnp0S28tS3Fpc3h6bTI5NkNZbFpEUnJReXF3b3BJdXF0cDFsRG9Kck1UUlFTY2R0SFp4bmM5aVQtYUh2MG5RVy1qWEV1Wno2Ul8ydmVhTXhpci1ZdkpDSWhTSUpNUUVBelhmQlBCb3diaw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T01:30+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "e94f9dc0c04f",
+   "titulo": "Fiscalía confirma muerte de fotógrafa Paola Santoy, desaparecida durante 18 días en Nuevo León",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUS04c1pGQUZrTExvMm85bkg1SUoxNVB3aDNfd2FZRTFNdmNQZTBBb0VpNDlWcDVpalozM2lZYk00UVUyU0FWeVRMakxycWRyc045ODVpQmRPMkNUcGpDVmRpZXRRNXBtcHFqWEFYYkxJNk1rWDM3bVg2TzBFY2d5cWFyU210dk9rWmpNX0l0WHpUZW1yT1M2WVFDdVhPNG5ubnZNSVBYSXFsQVh5MXFGcU15MjhyeTU1SGdoYXNGaWc5eGhZRE8xMXMtQ0lfWmJqckc1VHdMblhlUQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T01:27+00:00",
+   "medio": "Ángulo 7",
+   "medio_url": "https://www.angulo7.com.mx/",
+   "resumen": "",
+   "origen": [
+    "m-angulo7"
+   ],
+   "grupos": [
+    "medio_local"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "4ec46a6a7767",
+   "titulo": "Actriz brasileña casi muere electrocutada mientras grababa un video; su madre la salva",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY3FQTk5USXpmQUwwUEMzV0t0QUo0OXpDWlVlLVJZbFg2Q2dkWS1BN3JocEhsSVIxSjRLUWdjUFR6ZGR5dnVITnJxSklJSDg5Nm42RFk2WEN1ekU3N0p0dC1rejNQS3YzR3RnV1ZIVGJKUHNMOWR0dExtWksxTnB5RmRDS2VtekhYcUhUWmZEZk9rb2l3QURYVUs2UnJkTGRUd2puMWN0cENZSm14ZFRZeFBUNS12clRKbzRNY093SWxuSXowQ1ZuRl9GZ00?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T01:18+00:00",
+   "medio": "Municipios Puebla",
+   "medio_url": "https://municipiospuebla.mx/",
+   "resumen": "",
+   "origen": [
+    "m-municipiospuebla"
+   ],
+   "grupos": [
+    "medio_local"
+   ],
+   "regiones": [
+    "municipios del interior"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
    "id": "6f74405300e9",
-   "titulo": "Armenta suma 500 kilómetros de asalto; obras frenan por omisiones y desperfectos de Agua de Puebla",
+   "titulo": "Armenta suma 500 kilómetros de asfalto; obras frenan por omisiones y desperfectos de Agua de Puebla",
    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGJoUXhlMTRYN01VTUZEVFlsdlY4N3BaMjhCR1BtR1FlMjI0RGpCekhoOWxDRUdGN1VzRml1Tmx3OUZvU1RXZDdlbS1zMTktckhoUEdsNTR2T1NpSmpYVHZOcmxpTWtWLXRvNUFmMjBaRi0yM0h5emNEX2lleGl4Mk1iTWpUWXo1SDZpVHR3bXp1bEo0YXY1aDZUY0NJWmptWjZIejdaVHpteWw5YXdLOFNIU3JQbHFSM1hUWnQtTzBzUUctSmFsbFVlRzhIZw?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-31T01:14+00:00",
@@ -379,14 +882,14 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "9333864ae518",
    "titulo": "Pablo Lyle queda bajo custodia de ICE tras cumplir cinco años de prisión; supervisión terminará en 2034",
    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb1NjLUJ2bWFKbE5meU9fMHhZSnYtekpOWVBfYzN3Q2VQeXpQdkFoQV9KWEpocVd5STdtVzQzeldVQ25jS2wzOGZwZXd4WDZURW9KS3VNbG9wOEJVMlJjVXNCdWxhcHlWRS1SNlhyNml5bWpiaFhrWkZsTVRHMXR2dXZuX2JLODRhS2d3ekdwUF9yazRkbWFLVmxVVUJTelpBQVhycC1wU1RYVU0tckZJNEV4cGFwN1QzMUVla2llQUllT0FHdkdvTWt1N1ZXQkpnX1Y3VXVXM1B3eUhoZEI2clQ4cFE?oc=5",
    "enlaces_alternos": [],
-   "fecha": "2026-12-31T01:08+00:00",
+   "fecha": "2026-12-31T01:10+00:00",
    "medio": "Reto Diario",
    "medio_url": "https://retodiario.com",
    "resumen": "",
@@ -404,7 +907,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "88b462756896",
+   "titulo": "“No puede seguir cobrando la vida de nuestras niñas”: colectiva exige medidas urgentes en Mazatlán tras asesinatos",
+   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcm5pcU1MeUk1Z3MybHQ5TG90VjVaeHpDdzdlUmdIaG9yTG41cVdaRjZiNFM5dGRYaU5NRWphcVpucHlkQUdFRDJldC1qbTJXTm5GOU9QN2lUMThZb3Vmd2M0Skd6X1ExQllQLWJ0VkZsVmV1bURCS0Z4REhhLVRFTTZuc1BLNDIzcWo2TGlmR09zTWd2cmdFQkxLMDlJSS03ODAxeXR1ZUFOSTZyaHd3SFE4b25ONk5lZTQ1VWFaUV81eGkzazgzaXdWWmItT3Z2ZUVENm1sSQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T01:08+00:00",
+   "medio": "Diario 24 Horas",
+   "medio_url": "https://24-horas.mx",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "81ecbc9ddbec",
@@ -426,7 +951,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "63ba6b3ad65b",
@@ -448,7 +973,31 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "597bc2ea9ea4",
+   "titulo": "Multihomicidios, balaceras, feminicidios y detenciones marcaron el 2026 en Puebla",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcE0yZUhuVU5VZ0RtTXdIV3EyXzFoaU5QbFBJRjNZVnVZLXE1NEhHOG9GWE1TT1ZUeV9HS19yMUp2SkwzdzBmYzhGQ0ppYkJITXhOZXFtU0hRMWFfQU51Q1Q0QlFuNC1wemo2Ri1hZ05pUDkzM3liSnRqUUdCMWNvWk55QzZqcmh0VkF0U0dkeFhGaERmTUxKWWpoakl6TXJaREx4Njc0eVpKZm5pU19ibg?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T00:41+00:00",
+   "medio": "Periódico Síntesis",
+   "medio_url": "https://sintesis.mx",
+   "resumen": "",
+   "origen": [
+    "gn-ataques",
+    "gn-custodia",
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5db21ec0d545",
@@ -470,7 +1019,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "63ff95ea183e",
@@ -492,7 +1041,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "717da105c80c",
@@ -504,6 +1053,7 @@
    "medio_url": "https://latinus.us",
    "resumen": "",
    "origen": [
+    "gn-feminicidios",
     "gn-desaparecidos"
    ],
    "grupos": [
@@ -514,7 +1064,73 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "8e3aef1f33ec",
+   "titulo": "Hallan muerta a una fotoperiodista que estaba desaparecida en México",
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeHRZWENaQjB1Tk9MUlR0NnNBRWdaa2FsYWxNRXZYamJsMC1fX1g3cGcxVlUxTzJJWE1PcS10djZ4V2dlN2FmeWVNTXNLMkE0aHA0cVhmeTdMNXNWTFVTYk5GZE9nOF9UOVcxeHRaVVk4alZBR0xOZjB1Y0dIUENDU0JkQ3RWRnZBbnZ0cF9PLTRlZjVCUENJVV9UTdIBmwFBVV95cUxNRnlqTGpRSTgyN1RuSXVERjlycm9oV3BDUFZ5QUo1QkFVa3ZJLXRXVUFTQ2djbXFvaTdWMFROMmNnaGFIN3RxY2s4c1RGVXQtTlIwMFJFc3JpNDJlbWx0TnljcjY1LXM1cTQ1a1hYelJsamRPTmRXMUhUQW1MUTlKcXRkM09RelBMSmJER3hwenpMT3NTYnZBSXVwYw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T00:25+00:00",
+   "medio": "DW.com",
+   "medio_url": "https://www.dw.com",
+   "resumen": "",
+   "origen": [
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "1abb5a91784b",
+   "titulo": "Revelan Causa de Muerte de Paola Santoy, Fotógrafa Localizada en el Centro de Monterrey",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUGVjcUptc216REJPZzMyNjlVZG9PdTByZEYtU3VHY0hMMVNlYVFPUG01UGlZaEtSTXNNX1gwNmN6NXJSVWhOVWxMS2NTTmFyWU1ON01jY0NKcWZPLWJCOTVIcm5WVTFiUTNKUm43X3NUcEdNTVcwSDFESzA0QTUyckExRXBQOUFNUTYyRUJncjJvZXl6Y2pWNGpVN1gyOXdTMFlGZmNvTFpjdHZOZVFWSEd3UDU2bHFvWjBoelYwMlJteThHVDctTmVyZUY?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T00:24+00:00",
+   "medio": "N+",
+   "medio_url": "https://www.nmas.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "a574e4cd42ec",
+   "titulo": "Uva verde se vende hasta en 140 pesos en mercados de Tehuacán",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR0Z6aldxdzBqalhnZW5JZnVXV3hTc2FHS2FIbjZSZkt2NDNYLWdQSnpPRDU0a2ZhUjZjRl94M0c5SDB4SW5EMnoyTU9ZaWQyYzdWUmNpaG9XeU9BOGtMYjYtaVRZUXhSQS1wX0NfbGlDbFdhRHoyZVRpYmNLTHptN1hxQ0F4MW1YQ3pOc1VqUTFpVlgzeFJpV1RGLW5oNExn?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T00:15+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "c9385850ba00",
@@ -537,7 +1153,51 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "fe70187538c0",
+   "titulo": "Carne congelada importada desplaza ventas de tablajeros en Tehuacán",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlVqQkJEV3RudmF5ay02bjRGVTNyay1vUXpzWmpmaEVzTGdXdUZ3R2JDa3JUWHpwZlNibThZbThBV1U1Y1dLYnhYUmFVY0Y3bFJJY3VXbGJCRjVFQmtRd1V5ZmRqdEVzeURqT3J2dlBXN0h0Y0I4SHo0clQwX0Y4UFMySlZsdUJhUWNyaFNyczA3MUhJbzNSVF9Pc25RVk50Y2o2eUh1UXY?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T00:10+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "02a852206550",
+   "titulo": "Localizan Sana y Salva a Mujer Alpinista Reportada como Desaparecida en el Volcán Citlaltépetl",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmpGUmtOeVJNb3FhSmJGVXR0WmZvOTRNWkVuVGV6SWcxaGVBZ2pGTWlHSjVMcE9LUUpuR0IzOVRSOV94aEdYTjJXNXRaQkZDZENEYVBPMzBGSzZCYzU5QmZEcDFicTVQZExZVkItNDlfTXdpdm5meW1lZ0J0dWhpVE1yRjUwLVlpb1U0Y2dmTWlnbDMxQVJxcGREWHdEdmF3OEtTSlpydEFYLUdCOWJPRGhsaF9JQmxGZUNQS2p5Z1VkYTRCU0YwOUpGY2k1OUt1LW9DU21BWHNqazBJ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-31T00:06+00:00",
+   "medio": "N+",
+   "medio_url": "https://www.nmas.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T01:22+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "58b6dad5e82e",
@@ -561,7 +1221,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ff9c515e3797",
@@ -584,7 +1244,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b70e7e82b166",
@@ -606,7 +1266,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "9f0f6c8a5de2",
@@ -628,7 +1288,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "9849aae88b7f",
@@ -650,7 +1310,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "55eefd587cb3",
@@ -672,7 +1332,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "210bd702ef55",
@@ -693,52 +1353,6 @@
    "regiones": [
     "estatal",
     "Tehuacán y Sierra Negra"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
-  },
-  {
-   "id": "a6e0c64ca68e",
-   "titulo": "Presumen que se quitó la vida, fotógrafa localizada en Monterrey tras 18 días desaparecida",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmhITEQ4Q1NJSEE4T3hIMFYtVkRRczhOMW5jS3IwOUVjTk8wcWxCTndMVDJHWHlIVXlCNWxlOGNnUUR2azdNcmtVTDdMcXJmOS0tZjJRcXpMSTBMTjRBcm1YRXdJamxST3U5dVhvRFNXLVdQZl9OVmQtUDF2Rl8taGJPb0Vndmh3aGUyRUpyUl9jZnVGVFFoQUdYTWN5VllwZ0hNMVhzVEZqZFdXN0pYaWx2WEotRDQ?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-30T23:38+00:00",
-   "medio": "Cinco Radio",
-   "medio_url": "https://cincoradio.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos",
-    "gn-custodia",
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
-  },
-  {
-   "id": "02a852206550",
-   "titulo": "Localizan Sana y Salva a Mujer Alpinista Reportada como Desaparecida en el Volcán Citlaltépetl",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSmpGUmtOeVJNb3FhSmJGVXR0WmZvOTRNWkVuVGV6SWcxaGVBZ2pGTWlHSjVMcE9LUUpuR0IzOVRSOV94aEdYTjJXNXRaQkZDZENEYVBPMzBGSzZCYzU5QmZEcDFicTVQZExZVkItNDlfTXdpdm5meW1lZ0J0dWhpVE1yRjUwLVlpb1U0Y2dmTWlnbDMxQVJxcGREWHdEdmF3OEtTSlpydEFYLUdCOWJPRGhsaF9JQmxGZUNQS2p5Z1VkYTRCU0YwOUpGY2k1OUt1LW9DU21BWHNqazBJ?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-30T23:34+00:00",
-   "medio": "N+",
-   "medio_url": "https://www.nmas.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
@@ -767,6 +1381,28 @@
    "ultima_vez": "2026-12-31T01:22+00:00"
   },
   {
+   "id": "5c75cb585702",
+   "titulo": "Puebla cierra el 2026 con mil 296 desapariciones; 76 fueron localizados sin vida",
+   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNndrLTNDN2ZUMHRIZURwUmRWU0NFZ2NTV3A1aWxhbTYtQVNlQmszX0hObkJDVTZPODAwZEJmVmgtMHpDWGhPU3kteEdGellrNzBHR2lRb2Q3WGh5dE1NTFBydm0wamxJQ3pDYWlqc0lYSkl1NW1RejR2NmstWTVGbGQ5Nk1JbzFOcE5UWHZTUXBkSzM0UXNvVG9VLXhyLTNQRFZ2ejJDbThHMkotTC1BQQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T23:25+00:00",
+   "medio": "Periódico Síntesis",
+   "medio_url": "https://sintesis.mx",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
    "id": "c2d81b490fbd",
    "titulo": "Fue de cacería y ya no volvió: hallan muerto a hombre en zona montañosa de Hueytamalco",
    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2RyLWZUZ0dLZ1pOMjMtU2dnbjZTTWJQbW5Uakt6NXl2cGo2MWVNVE5aSUNWM2J3QW9aR29QazR6X1RyS01lN3FDc3FtT2sxcUlBN2xVTmJvV0U1VmdkNlJlNUw3TURmTm5tb3F6UmFqcTFFNmFnZDRSd3k2WC1sSWhuZHgxSWt4ckhfRGw5WUIzaHBPMFJ5UlVJSTlmT1FpWlU5RzBLeFVST2UyeXhpbVJSTDlPQlZ5SFFOV2hXVWdTTmhLcmVmYmR6RkpVZw?oc=5",
@@ -786,7 +1422,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ae14a4bb26fb",
@@ -808,7 +1444,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a104f2fac91e",
@@ -830,7 +1466,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "158fb4cfd07d",
@@ -896,7 +1532,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8cfd2bff7b46",
@@ -921,7 +1557,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a957a964e38a",
@@ -929,13 +1565,12 @@
    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUU5ZNjBXdjlNd0FZaklXYXRBdVVHQ2FRVTR6VW1vRHFxRnVlM0cybGFUem11WVhSeU5EQUhRME04RHVKWnlpRkNHLTJJVkpMVkxGaTNrOU1MTlI1V0hvaHlOSTdWNExEVko4dVdUcEtxUk5QUkRLSTJ5dy0yQjVwRjE0WkVHc3NtTmcyR2QyM2tRVk3SAZMBQVVfeXFMTjRwS2EtbC1ja0RjZ2ctcEM4N0hRNEJ0TEh4ZmU4NGR1VUt6Wkk3WFNTWTkteExrU0pTN2FramQtdkctVVJpWVpTd2VjS3M0NVJ1aVloVGlLRE12WDg1UDRXeGxFc2IzQ0l6S3ZsNTYxRHowcV9ocnVEeVhuLUV4Q20zTnQxdEo4dkJKWHRPcl9XMmRz?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T22:40+00:00",
-   "medio": "MILENIO",
+   "medio": "Milenio",
    "medio_url": "https://www.milenio.com",
    "resumen": "",
    "origen": [
     "gn-ataques",
-    "gn-hallazgos",
-    "gn-custodia"
+    "gn-hallazgos"
    ],
    "grupos": [
     "busqueda"
@@ -945,7 +1580,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "fa9b37fccc2b",
@@ -967,7 +1602,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3a7b296dd504",
@@ -989,7 +1624,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "31ef79679bfd",
@@ -1011,7 +1646,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "c57bcbeee021",
@@ -1041,7 +1676,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb1I2eXI5bzQ0X2VSMTRJbVItbDdEN1R0UktmejZKM3ZyYnpVdlFlM3ZDQmVsWWYyM2t4VVNtRDNna2hRaWxFTWJrMGlweUN1WW1Ma2N5Z0pvSkVtUzhBVkpuOVlURFkyQW5JQU8yTGlVWGZNZFFVck80dTVlODM2d2RmX2c0b0Y2WHotb2pYVVNhc2s30gGUAUFVX3lxTE9iT1QwMGktbkRfMzc0cVpnb3V0SHNkRFM0cjFpUDBPSXJ0TEsxMDZIVndyWm9JZ3Q4QkJaTlBEMXhrQVV5NTRaYXRPbm9JTWc4Ul8xdThoQ2hjdW9icEhJUEsxMFN6ZU5HOHNnWVc3dkllc0R5blVleVVsRW1OeFFBdXZvQk5PTFkyaF8tZDVYUVAwZ2w?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T22:24+00:00",
-   "medio": "MILENIO",
+   "medio": "Milenio",
    "medio_url": "https://www.milenio.com",
    "resumen": "",
    "origen": [
@@ -1055,19 +1690,47 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "80429e53cc76",
+   "titulo": "Sentencian a 10 años de prisión a exmando del penal de Tepexi por torturar a dos internos",
+   "enlace": "https://oem.com.mx/elsoldepuebla/local/sentencian-a-10-anos-de-prision-a-exmando-del-penal-de-tepexi-por-torturar-a-dos-internos-33780285",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbWdjVEk0aTFlQjB6NTcySE5NVEhlaDB5Yzk4aU5lVFlPSDJNeGNCVE0xNnNiYTg4M2NBeVRjUzRYQ0wtNnRFWGJoY3c5cjVjZHQ1c2RwYk1WM3FORXZpSEIwMkRQS2dacThiNWNCVVZSeFF2Z0VoaW5feW41Ty1Fc2FCcG53VkVpZ05kcFI0aHdhNlpOWjdxRmcwRXlrMV9zTXozdHdxSk4xRDRyUXMxSE9sMUVoRHQtSXBDTlBQWEVNWlB4T2JXQnNhY0VFN1oyMVFrTlAzQjJDXzFLbHBxRnlnSmhYQQ?oc=5"
+   ],
+   "fecha": "2026-12-30T22:17+00:00",
+   "medio": "El Sol de Puebla",
+   "medio_url": "https://oem.com.mx/elsoldepuebla/",
+   "resumen": "El exsubdirector de Seguridad y Custodia ordenó revisiones al desnudo, el uso de perros sin bozal y golpes contra las víctimas",
+   "origen": [
+    "m-elsoldepuebla",
+    "gn-custodia"
+   ],
+   "grupos": [
+    "medio_local",
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal (corresponsales regionales)",
+    "estatal"
+   ],
+   "via_google_news": false,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b120ba64ad01",
    "titulo": "Asesinan a un hombre dentro de su casa en Chiautempan, Tlaxcala; Fiscalía abre investigación",
    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbWJqVl9GRWwxMmRjTmZWNlJxa2pHS3RUU3VtV2Nrbl9Wa3JuNDhIS2ctdjBUam1ZN0Y1UWVFREZaOGdScW5HNFJLaHlmVzI1ZU1wR1AySU9qMjNCRmxnd2pfUXZpV2xBUVJtdGc2TzFHQTNhSUwwM0NXS3QwY1RWcFhLZzNKalhGX2NMa0lBdUJTd29iaGZKTE9VV0NMekJIb1JoamJZRXdzR0V2eFRTbGc5bEVVYjN6XzJjY1U2SmxsWWNtWE4tYmxyWVBhQQ?oc=5",
    "enlaces_alternos": [],
-   "fecha": "2026-12-30T22:06+00:00",
+   "fecha": "2026-12-30T22:10+00:00",
    "medio": "Urbano Puebla",
    "medio_url": "https://www.urbanopuebla.com.mx",
    "resumen": "",
    "origen": [
     "gn-homicidios",
+    "gn-ataques",
     "gn-custodia"
    ],
    "grupos": [
@@ -1078,7 +1741,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "36cd0aeced5a",
@@ -1100,7 +1763,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "934bf0d5575e",
@@ -1122,7 +1785,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a37afeec9593",
@@ -1166,7 +1829,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6386e70e3ceb",
@@ -1178,6 +1841,7 @@
    "medio_url": "https://www.ambasmanos.mx",
    "resumen": "",
    "origen": [
+    "gn-homicidios",
     "gn-ataques"
    ],
    "grupos": [
@@ -1188,7 +1852,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3791b2f60a2e",
@@ -1213,20 +1877,42 @@
    "ultima_vez": "2026-12-31T01:22+00:00"
   },
   {
+   "id": "3351ea1cf54a",
+   "titulo": "Popocatépetl registra siete exhalaciones y mantiene emisión de gases hacia el noreste",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUHhjb0dBaWhGMjY3RTJZaFJMbnFnVHJwampOekdIWDFyYm83ZFBWalRVcFZoSkpraS1PY2N0NEQ2WEpRRHoxMm9SWFVQNXFpaUs3SDZVNENBMjRDSUc3NURzU0RIamt3TnhHXzFXbUZPbmNzZEllc2dFUURMNTBtc2ZOWmswUkNzOUpsT015RzlKTnpacEZ6QThkd1hGRW5oQ0M4TEJKYmtEWEZ4dlVUY2JkR2lqX0I4YTRGRXhxNjhmUE5ZOVg3Zg?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T21:35+00:00",
+   "medio": "Reto Diario",
+   "medio_url": "https://retodiario.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
    "id": "43e3c8f8c60b",
    "titulo": "Exsubdirector del penal de Tepexi irá 10 años a prisión por torturar a dos internos con perros",
    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZUJqWF9lMzdkY2t4bGVHU3NBaFBWZVFIZHc4MUJIYnhmQkdBQmxmX0dybHFsM0FFWEYyckxPTG5SUGxPSlg5NUczYzA5cXR4UEtnR1BBWVU5N0UycEhPX1A0bnRpTS1FVk5LYXFVeHQ2Q0tPMVdLWUVpOWZmbGtiajFpTlJtcHo4dWZmT1FIblBzcmtrcThtTGJwS0VIUVlzQjh4RlFJWktsVkdJZXYtc2pJRFZPZHUyVHUzaFVScnRGdHRfbFp5ZEJIVEM4cEQ3VGlQYy1wbThsUQ?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T21:32+00:00",
    "medio": "Diario Cambio",
-   "medio_url": "https://www.diariocambio.com.mx",
+   "medio_url": "https://www.diariocambio.com.mx/",
    "resumen": "",
    "origen": [
-    "gn-custodia",
     "m-diariocambio"
    ],
    "grupos": [
-    "busqueda",
     "medio_local"
    ],
    "regiones": [
@@ -1234,11 +1920,11 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "17f3642327d5",
-   "titulo": "Por las Mujeres de Puebla pide que Ley Monzón sea independiente a ley federal contra feminicidios",
+   "titulo": "Por las Mujeres de Puebla pide autonomía de Ley Monzón ante iniciativa federal contra feminicidios",
    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVUktQ1dwTXFxa1NPNXZ0c3JlMWR5TXY4TGJ0cTFGMG00c1hTdTZQdngwYW5rUlRKZVhiaW1IcEpPZENUWDFZZzdvV0ZYLXNWTUlKT2NjeGZWdlkzMjZSczRMa3VsQ1R1ZG1VNlgxZWVYN1NDSENuWDFGX2hYWXNleWRUSGMtSWk5MDFTZlUxNzkwY1h5VC1qZXdUZnNQcEpaZDFpV2JBZ0h0ZjFsbm9FV2lkYmUzZWtlVGx6ZXZDeEZZa0oyb094N3ZabEJ5UkRsRDgzTGFqTXpuaHhHRnRCYzNJbw?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T21:31+00:00",
@@ -1258,7 +1944,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "69aaab1c803e",
@@ -1280,7 +1966,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3240672242bd",
@@ -1302,7 +1988,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5beedf2cd414",
@@ -1346,7 +2032,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "624f49301b77",
@@ -1354,7 +2040,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOUg3cm4zMnNEZTdJbkdOS1lUMnlqek9WWUVPUjQxS3czTFA4WUswVE1lN2J2ZElaY0NLUWJOTFdncHRPUkt0c255WHZaTGtkd1U1VHY2YUM0NldJWTZYMG10dkp0dEhFdW81WmtLV0xQQXBIYlF6QlRfejJVN3FlY1FTMXlQUHMzSm5SWGdvSzhEQWhtOEZXdk10Yk9nZnFl0gGgAUFVX3lxTFBGbk1hajBqTl9aazlrRWxldC0zY3BQTmFGWkxiRnQyS3pDcEhDcThVVDJtQ1B1dElhYXZqeVBPZmIxZkp2TmhNcnZ2MkoxeFhJclZvYURaZDRZa0hvUUhFZlhBTFE3NC1vNlFIcHBDOGsxVEdfSUEyMGg2RFNMQ3dKX0xjZXUwWTEtWVo1eVM5VHJWTUdqWE9KdW9EclRfNEM?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T20:53+00:00",
-   "medio": "MILENIO",
+   "medio": "Milenio",
    "medio_url": "https://www.milenio.com",
    "resumen": "",
    "origen": [
@@ -1368,7 +2054,31 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "77e8512be996",
+   "titulo": "Diputada Gabriela Chumacero impulsa reforma al Código Penal en materia de crímenes de odio",
+   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GQnozcHdBOXNGRnVIYWRIOVBBWWxGUFY3ZmZIWTg0V2oydTBJUGZ4RmJCci1tWEJmb2RR?oc=5",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdkNJMUxXOHpOX2diWnpIVlc5bHVZM0hDLU4tbXBFQmhmVUpDUjViemFfaXNCNnhYT3V5QWg0anBJTE5EcmxXSXJST09iWjhiRUw4QVZiRTVrdmZUT211andTTTdvQ09xdnotVEUzbEZ4Tkw2R0E4VWJ4MWlBMkZObTd1QWxUY1AyZTlRcEIyNWNSZEE0WnZ6a2JzZlJheGNqTHdzN21fQ25WVTJfdXNCZWR5Z2EtZWhNVmtDMjlyTlNoZmlGVFdoQUN4NEd5MHM?oc=5"
+   ],
+   "fecha": "2026-12-30T20:51+00:00",
+   "medio": "Howl.Link",
+   "medio_url": "https://t.co",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3fadd6ae07ad",
@@ -1376,15 +2086,13 @@
    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDV5Vk9XMExHZjYwWXNOMFUySHdCMzZxcXJZR3lWa1R6Vko3Z0lWZFh3RlEyZ2xHU1dBaUtOSWphUVNHeVB5NWJITlFsWDJUMi16OFVqQjcwaGsxcUZhTlRraXhKRTc2Y2VPbFRrdjNDLXRJWmgtMWN5UTByZUNHUFplcXg1Sm5KRlNLTXJzXzM4d0NURVhBa01KdUNmLXgxbkRR?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T20:50+00:00",
-   "medio": "e-consulta.com",
-   "medio_url": "https://www.e-consulta.com",
+   "medio": "e-consulta",
+   "medio_url": "https://www.e-consulta.com/",
    "resumen": "",
    "origen": [
-    "gn-ataques",
     "m-e-consulta"
    ],
    "grupos": [
-    "busqueda",
     "medio_local"
    ],
    "regiones": [
@@ -1392,7 +2100,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3d16e4626b0a",
@@ -1436,7 +2144,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3cae5010db7e",
@@ -1458,7 +2166,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4ef8aac3ae20",
@@ -1480,7 +2188,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ba85f7843fc5",
@@ -1502,7 +2210,29 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "d8bf0809fc38",
+   "titulo": "Fuego despierta y causa PÁNICO entre vecinos de Caucel Pueblo (+Video)",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2YyWjhCUV9TeG1BR21fVDMtcGZjLVhUOWZiUkw3NW9rQmgwZ3k0bzd3UTdReDNQbGhoV1FkLUVudVl0TkJOVkVsNmc2R0xNUkZvNFFxaXMxcXo4ZlpYYlUwNWxQSi1tYjQ1T2dmWkZMZi1MMUo4MjdhYnlIUDUtOGEwQ09PSV95QW1zZU9fY2NUTUN3eGQ0RlRZU2U3NjY0WGlUcHcybzdoU25D?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T20:36+00:00",
+   "medio": "TV Azteca Yucatán",
+   "medio_url": "https://www.aztecayucatan.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "97a7ef12469a",
@@ -1546,7 +2276,33 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "fb4f4406bd0a",
+   "titulo": "Hallan sin vida a fotógrafa desaparecida en edificio del centro de Monterrey",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0RNVGM2NVl1Z3lLY2lfSERrMXpvbHo1eVM0czhSd3A0ZkRBSjlrc1F2dEZRbHozTXhhblhDLTJIbS1Yek14Sm5JekRxc0ZNcDRxd29yb1J4M1BNTW5LR2NheU5SRFY2eWxOYnBjSGRZU0xCbWtyaFF1WnlneXdQbTRwS3ZQNHdWVVZPbENxcDZSMzMtel80a21nWmZKRWJBUUJ1ei1DZ3p3Z3gzdE4yQlVGWjJyNnpVYTUwZGQ3eDV2UTZSNlA4?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T20:24+00:00",
+   "medio": "El Popular, periodismo con causa",
+   "medio_url": "https://elpopular.mx",
+   "resumen": "",
+   "origen": [
+    "gn-desaparecidos",
+    "gn-texmelucan",
+    "m-elpopular"
+   ],
+   "grupos": [
+    "busqueda",
+    "medio_local"
+   ],
+   "regiones": [
+    "estatal",
+    "Valle de Texmelucan"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "89b6cc993b5e",
@@ -1559,7 +2315,6 @@
    "resumen": "",
    "origen": [
     "gn-homicidios",
-    "gn-ataques",
     "gn-tehuacan",
     "m-e-consulta"
    ],
@@ -1573,34 +2328,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
-  },
-  {
-   "id": "c6fdd7f3aaf3",
-   "titulo": "Diputada Gabriela Chumacero impulsa reforma al Código Penal en materia de crímenes de odio",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdkNJMUxXOHpOX2diWnpIVlc5bHVZM0hDLU4tbXBFQmhmVUpDUjViemFfaXNCNnhYT3V5QWg0anBJTE5EcmxXSXJST09iWjhiRUw4QVZiRTVrdmZUT211andTTTdvQ09xdnotVEUzbEZ4Tkw2R0E4VWJ4MWlBMkZObTd1QWxUY1AyZTlRcEIyNWNSZEE0WnZ6a2JzZlJheGNqTHdzN21fQ25WVTJfdXNCZWR5Z2EtZWhNVmtDMjlyTlNoZmlGVFdoQUN4NEd5MHM?oc=5",
-   "enlaces_alternos": [
-    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GQnozcHdBOXNGRnVIYWRIOVBBWWxGUFY3ZmZIWTg0V2oydTBJUGZ4RmJCci1tWEJmb2RR?oc=5"
-   ],
-   "fecha": "2026-12-30T20:03+00:00",
-   "medio": "Reto Diario",
-   "medio_url": "https://retodiario.com",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos",
-    "gn-custodia",
-    "gn-tehuacan"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal",
-    "Tehuacán y Sierra Negra"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "0b16c3bc1326",
@@ -1622,7 +2350,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "610be7a4af4e",
@@ -1644,7 +2372,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6e5d4fbe713f",
@@ -1666,7 +2394,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7dcecac5e218",
@@ -1696,7 +2424,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdnlyQ1EtdnB6aDRKNVI4ZnNoVDJWMkFiMnhVbTVwWWRQV0Zqbi1BWS0tYWdtaGdpZm5Xa0RIZ1laYklWZGN2WGRlclo0clpvMnZkZk9VNks4N3NENzZzQUxsSXZMWlZzaktXQnlnTVVmbFJwWEM3ODVEWlhRU3lQcGJDelYyY0FsdFY4YW5XaDhndUVNanBXNktvYjF4elFIZG03cVVCdVJ1eVRIOXBXcTFkRzlxR05aWkdCRmZTalkxUGc?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T19:43+00:00",
-   "medio": "carlosmartinhuerta.com.mx",
+   "medio": "Carlos Martin Huerta",
    "medio_url": "https://carlosmartinhuerta.com.mx",
    "resumen": "",
    "origen": [
@@ -1710,7 +2438,54 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "cee61438e38a",
+   "titulo": "Realiza Ayuntamiento de Puebla jornada de limpieza en Boulevard Hermanos Serdán durante las fiestas decembrinas",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONU83ZE1MQ3A0dy1LUDVwZGtYNVUyUTVZNWVvOHJuSmNPN0dGcGFIaXFpUkhfS3owblNBaWhBblZMLTNzdVNBc0tCUjZIU0NzT08tMWtRVWtvZF9LWjBFeE1XQVhMN2NPNE00LTNHeUNJdmZURy1HWVpONmM0MVFldmZSNTVEVjB3NDF1ZTFRTG1GVnVGRjd4TkRZbWNCX1FIQmZONnp0VjVheng3OUZCY19JaXAyMjNXQklNUDhXdUxJTTJKelF4SVlYc1NlX29QQXp2UHo4eTVDMDVEQ28wcWxwTW1NOGFBN1E?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T19:40+00:00",
+   "medio": "Reto Diario",
+   "medio_url": "https://retodiario.com",
+   "resumen": "",
+   "origen": [
+    "gn-ataques",
+    "gn-hallazgos",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "48e5cbbd1d5b",
+   "titulo": "Tehuacán: Santa María Coapan espera hasta 3 mil 500 visitantes por festejos de Reyes",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWtJY2dMcW1FR1VTLUJzRmhxVmcxVmx0U2M2N3hVZGxSdlpRaXZXbDZ0andkRmk3dnFpOVp1c2pFd1pTTGpYbDlZXy1fajl4LTFYWTc0bTlycXpGNjFXU2tpaEdUODA3c3hISUpMNUVNUFZtcjRhZXlTTFpRdUp0TmZzZWZ5SnVHRG53ellwVjEyMThsSDFzUnFmLURjb1NfandhVEZITHJVVXM0ZV9nU0FFS1BzZDRKUUFWOXlB?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T19:32+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "1e14db676e59",
@@ -1732,7 +2507,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "cb6b97156600",
@@ -1754,7 +2529,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d4ff3c6b71ca",
@@ -1778,7 +2553,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "1fdf03dd44d5",
@@ -1800,7 +2575,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3a1d2718ad8c",
@@ -1822,7 +2597,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "e84e69ec6408",
@@ -1845,7 +2620,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d8f9b236abf0",
@@ -1868,7 +2643,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "34959023b133",
@@ -1890,7 +2665,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5efd2bcaeb1b",
@@ -1914,7 +2689,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a087b49f2494",
@@ -1936,7 +2711,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d655386504c1",
@@ -1980,7 +2755,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "32042f130cb8",
@@ -2002,7 +2777,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "80f561e039b7",
@@ -2010,13 +2785,16 @@
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVdDSElldk1mMkRvWkVtM0dLSXN2YS1QRzR5RUdZNlc0OFFnV0xxcUVRUzhDVENVWWJWRVZqY3pFUExPdkxoanNaNW1fMDR6cHpvdWNsdy1rd25OMG82UVpTWGpmOFNOVzc5a0hKN1RmNE9ObmlwaXBtZWxfQ3hKLWpUODJSWHhQWV9YaGJMNE42TEhjREpYQ0VWQVZvUElMb1BqU2xn?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T18:53+00:00",
-   "medio": "e-consulta",
-   "medio_url": "https://www.e-consulta.com/",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
    "resumen": "",
    "origen": [
+    "gn-custodia",
+    "gn-feminicidios",
     "m-e-consulta"
    ],
    "grupos": [
+    "busqueda",
     "medio_local"
    ],
    "regiones": [
@@ -2024,7 +2802,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7fb78f186e82",
@@ -2070,7 +2848,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7d1e81842301",
@@ -2092,7 +2870,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "735519c2de51",
@@ -2114,7 +2892,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "850c20f68ee1",
@@ -2137,7 +2915,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b123185ff391",
@@ -2159,7 +2937,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "142d0f76ba46",
@@ -2184,6 +2962,30 @@
    "ultima_vez": "2026-12-30T23:06+00:00"
   },
   {
+   "id": "c2ad6d614ba8",
+   "titulo": "Festival Navideño fomenta sana convivencia familiar y reconstrucción del tejido social",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeXBYRGVCZWg4SVFCZTEySmdTaUpwcVZLWlY1LXR6dmRsdTlPOWhDNDNTbkFwUFk1cEdMemM0clBKMjZrTVVDX3Y5ckJlemRZY0lBVVFKV2hrWEx6ZFkyRVVEcUk5eDc1YnVSM0NYUGYtdmNtR1NsUXBsTlltcFJzSXgtV0gwckR1THZ4a1lIMmpMQ1YyeTcyeXBQWVZ4SHYwV0FBTEdvYldjaExONVV1SzloT1Nsdll5Z3Z6WTFYSGEwX1lhd2RrbQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T18:32+00:00",
+   "medio": "Reto Diario",
+   "medio_url": "https://retodiario.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
    "id": "6cfd7f618af0",
    "titulo": "La Secretaría de Salud alerta sobre el MERS-CoV en Urumqi, China, tras reportar 3 casos y 1 fallecimiento.",
    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MQk8zWDNOZW4zeDNmdi01UVZFOUdST1FDblFqYVhobm5fNDJoN205UEg3RUhGR201NWZtN0hyWVZTQThXaTlHVTFLRHZCbGFEMkFsSXo3V080SUgySGNjWEVFSmdCNlhF?oc=5",
@@ -2203,35 +3005,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
-   "id": "1d0c6a829272",
-   "titulo": "En 2026, cinco menores fueron víctimas de feminicidio en Puebla; solo hay tres detenidos",
-   "enlace": "https://www.lajornadadeoriente.com.mx/puebla/2026-cinco-menores-victimas-feminicidio-puebla-solo-tres-detenidos/",
-   "enlaces_alternos": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlRYbUd2NkNyLVFjM1ZnZERnR1EzbWpLZGdRMVFsSFlWMGxPTTIzNzJGZFRibnRkQkcyOURoVVNWdy1VMkpIQUkwcWU0QVFIaVFNRVdVeG1xNTdXNFZQWDhkaGlIVTl5UThrMHRNaGN6YXVpeUw5TmZYclUxZ3p0SUtVN3ZxNjhnU1dwVENIQWlRd3cyaUY3VkhSMmRPamczTmdobWh0bmNZZ1BzRkJyalFB?oc=5"
-   ],
+   "id": "a7cb34015c6f",
+   "titulo": "Muerte de mujer en zanja de San Luis Potosí se investiga como feminicidio",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWl8xcmN3d2ktV0ZQdFRCTVpIUnVYaGNSSTRRYlZJRWRCNHlBYTE3UlRvR2EzeG1mS1FRVlRyZWpEMVRUT2RVWHExb0FvN0hfSk5HeC1pUFJGcXhvaEhCYk1MRWVSMDNhWG5xa29IVEVGc3lES3pvUFFyMXFxUHNwX1BQWmhsNzVSenNXc0g0N2c2Q0hleFNLTVVTRlpYRFZWYW1vTFZLd3hvRUV5bGgwTlhXcEx5ZzhkYVFieA?oc=5",
+   "enlaces_alternos": [],
    "fecha": "2026-12-30T18:30+00:00",
-   "medio": "La Jornada de Oriente",
-   "medio_url": "https://www.lajornadadeoriente.com.mx/",
-   "resumen": "De enero a los primeros días de diciembre de 2026, en el estado de Puebla se registraron cinco casos de feminicidio perpetrados contra menores de edad, de los cuales únicamente hay tres agresores detenidos, mientras el resto permanece con avances desiguales y sin esclarecimiento pleno por parte de las autoridades ministeriales. Los hechos se registraron […] La entrada En 2026, cinco menores fueron víctimas de…",
+   "medio": "UnoTV",
+   "medio_url": "https://www.unotv.com",
+   "resumen": "",
    "origen": [
-    "m-jornadaoriente",
-    "gn-hallazgos",
-    "gn-custodia",
     "gn-feminicidios"
    ],
    "grupos": [
-    "medio_local",
     "busqueda"
    ],
    "regiones": [
     "estatal"
    ],
-   "via_google_news": false,
-   "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7264242d0d8a",
@@ -2280,7 +3076,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3cd5f30f56b2",
@@ -2307,7 +3103,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f8837dfdbc6b",
@@ -2329,7 +3125,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "73c9805c72c2",
@@ -2351,7 +3147,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7eb949119757",
@@ -2395,7 +3191,51 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "e9c1f252e0a0",
+   "titulo": "Sátira Cupulosa: José Luis García Parra, el nuevo “Noroña poblano”: presume zapatos de más de 20 mil pesos, pero en redes SE BURLAN de él",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVWlxT2ZuYmg2ZUpXYXJoY1BrSkV4QUJYV052Y0dNNkd6VGRqblFrcTNrTU1aX2xSMmJXa2NjeUxsU2dkZFhHVTRnVlRsRXhvOHpLUFdDNk1XeFhUNGVYNGdCT3NFWE5PUEtneU5feDU3M04xMGI1N2piLURSLURQdXJMNVg5anZQbVQxd2lLbHhPdGRDbjQxTUNUaEx2TTRWM0RrMUE4ZUVEQ2pEZV9rbmcyb2hJSWxRMmVOZ0tVNGVUZFJLV29lQWVrWGplNFRrdmxEcmhzU0o1X3RXdndSVkZKa3VxR1ZfZVExVXJ3UE9BUUVyTkhKNDlSMFRYRlU?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T18:08+00:00",
+   "medio": "Azteca Puebla",
+   "medio_url": "https://www.aztecapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-homicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "96cb7204e8bb",
+   "titulo": "Ataque armado en taquería de Tepanco de López deja dos trabajadores muertos",
+   "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aQWluWGppeEt5YXlLLTYzeDEzN1lHNERhekY0RXJnajZkM0VObWlxangzME5RQ2ZuSnV2SFBRZzZzS3Z6Y0tKekZwS2hVbVdfSWwzSm9uVzhDTFlIenZ6ZmRhdzB5TzVnR0ZvcGQwQ0xyWE1fU2RTUGkyZw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T18:06+00:00",
+   "medio": "Periódico Síntesis",
+   "medio_url": "https://sintesis.mx",
+   "resumen": "",
+   "origen": [
+    "gn-ataques"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3c2102addc1d",
@@ -2417,7 +3257,51 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "4b2e6805f871",
+   "titulo": "Accidentes en Puebla inspiran pinturas que vuelven al lugar del choque",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOXdueTlpbUh6WVNnQzZsSEVYQWdzQWd6NHhUcm5PdVY3WWxSQkZWdW9oMzhYdGExam5OSzlkejZEakNHLVM1eHg2VmZGQ0ZqSUstbThUS0RVZDJrdFZnWmticm1IR0hVWndpdi1RQm9leHU1ZkduWkJWZUxMX1otdzZQa3V4VGRiOEt3MXpmMmpYc2V2MEJUQVluQ2otSTFId0NrZ1lFcTg?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T18:02+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "40aa1c0632e2",
+   "titulo": "Secretaría de Salud anuncia atención médica universal sin derechohabiencia",
+   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSnpRMS0tV2U1cTBteHNPVTJNbG5wLTZSWjE0NnFnZURncDk2X2VyNGpkNkpFN180Tk9VWm5VbEZCTWFpVEdobGo1MW9OWTFfbFhEeDdrMHNXTTNRQXFHd2xUSEg4MFFmaUFyaXdZMDNEVFUtbzB3NVBCTFRkdTVXeUVrSWR6V05fVDVDSkdGQ2FaYzRpUTJFZnBla2dERXlOcXfSAacBQVVfeXFMUFBlb2VrS2JLeGR2RXktNENENWk2R3R4b0pXUEhHYU9kT2U4NGppLXEySzdzYzl2WU1ybXlCSWs0aVVLc0JmOFpDVy1idkdGSzJjU2puT3BabTBHUlEyZFo2Q1lra0RzOEJ6RDZLMzF3SFllNzg1ZVVNQlNkRzhJTkFHU24wNTJEQjFreFg3YzdmMnl5Z0RTbTB3TnJNb0RmcTh0aGZHcEU?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T18:00+00:00",
+   "medio": "Pulso Diario San Luis",
+   "medio_url": "https://pulsoslp.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b330ca00e4a1",
@@ -2439,7 +3323,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "299cd59c97a6",
@@ -2461,7 +3345,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "80f9a3a6abfa",
@@ -2483,7 +3367,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "2ffa1a72b4c7",
@@ -2505,7 +3389,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a87c69492444",
@@ -2527,7 +3411,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5f65e4df3cb6",
@@ -2554,6 +3438,30 @@
    "ultima_vez": "2026-12-31T01:22+00:00"
   },
   {
+   "id": "39a064985c36",
+   "titulo": "Sobras de comida y empaques elevan la generación de basura en Puebla durante diciembre",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS0xyWnR2VEt1d29fWU5uMzlmU0hqeEFQbVBuZ3BibzA1enZLWGdaamc4MUdqdUliUklFRnlnM3JKbWQ1RENtZGZld2Z5QzU0b29FTk1pYjhacE5kZUlPNmtPSzB6SS1feEV5U2VIZlhSTS0tVkNqZVFIWHl5TVpvd0xFaFdzZC04TjFkcE9yOUdQUy16Vy1vZk5BcEI4Tk1NVGR4OHU5ck1iOFBjSC1xU011aTl2QU9mQ1RCREZLU05UQmNLU2cyLQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T17:44+00:00",
+   "medio": "Reto Diario",
+   "medio_url": "https://retodiario.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
    "id": "9038f07fd6f1",
    "titulo": "Tragedia enluta al Santos FC: muere su portero y su bebé en accidente en Brasil",
    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd01ZSjJjVmZCRkROOE5BTVN6elJVOVcwcTlObU5uRVFhaGhMd0RKc0ROd2JxRFo2cU41ZmRsMlZ6WWFmckhrMGU3dUs3ckhQMEMxZ21RVk94QnNKMl9tUWVwRW9CckFXeTRVcTgtRGxmNGFZMmVVdG9ZdER0Nm9FY0VKV0E2aE1Cak9WMVk4c19XbGU2YS10b1pFb2lHSlUyMGgwWl9xUGVBbnVVdnRj?oc=5",
@@ -2573,7 +3481,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ba3ad2e8b07c",
@@ -2595,7 +3503,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "c85af19197b9",
@@ -2617,7 +3525,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "1b7080a8c925",
@@ -2639,7 +3547,99 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "3f44625953b4",
+   "titulo": "Tesorería de Puebla cierra temprano este 31 de diciembre; checa horario",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0tyTFhCUDVCUHRuOHJWV0k2Q2UwNGQxd3BkOUltTDBwU2YyQ3R6ZW50YmZNbkdJcmhtenJGOWJYWlRUQUMwaVRiU1diR3A0b1FqcWdrY2FqYTNBRWtSckdCZENzZWNqdGJUTi1zTXc1MW9mVjhEazFsQW9FOEQ4QzJFek1zTGxYTTM3OTRWaGUtZ19YOTM2Q2stcXZvMFFNNUE5RExuZVpyZw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T17:27+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "e9a03aaba603",
+   "titulo": "Como ya es costumbre, el gobernador de Puebla, Alejandro Armenta, se lava las manos tras explosión en Palmarito Tochapan",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMnB0NzQ0eG5aWVdLOUc4YVFETWVJXzctamtNMWJyLTdJcnJMQVBRVTFjQXN2cGZqYTVaU2ppeE8zZjZKVXQ1VTA3Q28yTHpkUV9HMGVrQzdPY1l5M01yQlY3bUFXSC1OeFpLdktUZ1FQQUp0bmJJdWF1SDFyeS0wLVE5UnlRRlhGR0VxWnZQY0xpYWtjQVl1MThTakFINVRFdFVOYnVhc240UG9tQ210ZDZxMTJ4RFR0dkFlblAyWi1MM1BOQkZUUm5OdHQ4YVlMTkhWdi1mTWd2UnQwaEhoOA?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T17:21+00:00",
+   "medio": "Azteca Puebla",
+   "medio_url": "https://www.aztecapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-homicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "62bd3474746b",
+   "titulo": "¿Cuándo regresan a clases en Puebla? SEP confirma fecha de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2xNMFNkVlBUUzh6Y1NvRnBERGJxb0pRcjJuQ0ZTckdjZV9WazFmcFh5ZmVCRW8xeUNVNlBmTTRjOFlqQl9iU082MFhBZUU2Y3AzTEYyQUpkWG1VU3hoc1FvejQ5OGJNR0VxdDVPVkJ3SmNiYVJsTGJycjNjT29sMFk2OG56bmxDU1Y2V3I0R3FaR3NTSWYwRnBUV1hTTl9l?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T17:21+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "14a6c02157d9",
+   "titulo": "Localizan toma clandestina de gas LP durante operativo en San Martín Texmelucan",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWJVV2E5akVNbFRseFhzTGNmZWFCRlQ1TE94WDZlOG1qOXF5N3BiODFoMG5wcWhwMXREWFo1SmNpOWZ1RF9mYWF2TjJTTTRoQURWU3dhdk5IUDRNczJqN1l6bGNtSk1pbWhJMTNTMDJOaElndUxhaFItUmxzM1ZBXzgyRWhYaVZpSzNuYi10aF9MRWdNMkZxVWpGak1sTkxhUzZxMUFwb0lWM1dIb1daX0NqcUE0Qm4zYXFJU3ZHbw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T17:20+00:00",
+   "medio": "Reto Diario",
+   "medio_url": "https://retodiario.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-tehuacan",
+    "gn-texmelucan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra",
+    "Valle de Texmelucan"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d5cf6dcbfd53",
@@ -2661,7 +3661,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ba9c9a195743",
@@ -2688,7 +3688,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "70d1711078b8",
@@ -2712,7 +3712,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6fccb29a8d1d",
@@ -2734,11 +3734,11 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5441f53b8d63",
-   "titulo": "Crisis en el INE rumbo a las elecciones de 2027: Más de 19 mil cargos en disputa en medio del escándalo Taddei y protestas por sobrerrepresentación",
+   "titulo": "¡Tormenta perfecta rumbo a las urnas en 2027! INE organizará una elección de más de 19 mil cargos en medio del escándalo Taddei, protestas y acusaciones de fraude",
    "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPTFg0Mk8zcDJLMC1CZlJ1VThka1ZkREk2TEZnMllvaHEwRmZoYTJ3TGNlU0VmeGhDOFcyR2pVZXF3WnNvMGE4Q3Qzbi1nczhDd0JMVkp0aklnZVFTTl9tTV9OZ1hNdXQtN1pfRWY5d0dlTWt1eEtkRFhxM3FsUGpkeXN1MkcxTENlUXB5MFQ2REkxQVd3TUxtYS1RRzZ1WnpacXBTY1ZCYkZPRzlyZlA0dFV6WTN2VUxiVC1heGV4VHdIc1F6RUFHZTRkelluSlJZY0NjdjFWQ3FwdEtyYW96Q20zR082U1N2bkJxZmlZS0Z0YW1IajhoOWtnUnZpQlFNU2FEWFh2YkpwWEdEczd1ZjdqdUVoSmoxbmdSWVBrVHlTRkM3dW95WkkyMA?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T17:15+00:00",
@@ -2756,7 +3756,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6099ff63a813",
@@ -2778,7 +3778,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3db2f93306fa",
@@ -2793,7 +3793,7 @@
     "gn-homicidios",
     "gn-ataques",
     "gn-hallazgos",
-    "gn-desaparecidos"
+    "gn-custodia"
    ],
    "grupos": [
     "busqueda"
@@ -2803,7 +3803,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "c7112c421648",
+   "titulo": "CONFRONTACIÓN a la vista: EU AVANZA contra Andy López Beltrán y NARCOPOLÍTCOS",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSEhobFM5Y3NFWi1hX2tzZEV0WWd0TnBpZ3hmdGZiR1FNNGp6ejJ3VEd5UHNRa1ItVW5JdTZhNlB5cjdjcTZ4aVREUFR4dEpUZURRZmphWS10UjFOd0oxalA1T0lhb0h2THgyS3JuMkJEcGpyZnk5X3NzT0FfZjFFZ1ZwRjljNHZwbEZiUDlEeElnaUhwMjJ1cHBNQWl6UE1waWhBMlF5M0VCbkVBRjVzcl9KbEM2MjZV?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T17:12+00:00",
+   "medio": "TV Azteca",
+   "medio_url": "https://www.tvazteca.com",
+   "resumen": "",
+   "origen": [
+    "gn-desaparecidos"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4549ef618c8f",
@@ -2815,20 +3837,17 @@
    "medio_url": "https://retodiario.com",
    "resumen": "",
    "origen": [
-    "gn-homicidios",
-    "gn-hallazgos",
-    "gn-tehuacan"
+    "gn-homicidios"
    ],
    "grupos": [
     "busqueda"
    ],
    "regiones": [
-    "estatal",
-    "Tehuacán y Sierra Negra"
+    "estatal"
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "07b01a003553",
@@ -2853,7 +3872,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "55c9fee0f0ad",
@@ -2897,7 +3916,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3150451e9251",
@@ -2919,7 +3938,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b79aff8200d5",
@@ -2987,7 +4006,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ffe2cdffd8c5",
@@ -3012,7 +4031,51 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "7c0a661b7c6d",
+   "titulo": "Puebla, entre los 24 estados donde iniciará el Servicio Universal de Salud en enero de 2027",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaTlXanlmYUdSdS14NGJJRkw2VGFDWEVkZDVkdmxXS3M4emp4UUNoOFFKbnBTWEhOYThoTGtaZVB0aHJ5Rm9zTVVHTHBNNEpidi1CV1ZJWUszS1dfUEtuNmxIajFBQjljazQ2V1daRExLTGZfVGZjT0J2eEp0THRNQVdkN1UxN09EV0JUX2NqV3FnNXdKeEFha2RtdFgwTE9NcWpLd05FN3k5Qk5FM25HdXVUcGFxQmZGSUltcDA5enVfLXpSTnZqRjR4RHJLQms?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T16:53+00:00",
+   "medio": "Reto Diario",
+   "medio_url": "https://retodiario.com",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "315c5ab98ef1",
+   "titulo": "¿Por qué los mataron? El homicidio del tecladista de Camilo Séptimo y su familia que sacudió Atizapán",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNXzM3UU13eklwY3JoOXRCWkpNTWJZbm5DZkNudFdOTWtSaXNVb0NGaXloTGY1ZE1QcFJ4MWU4UnRjLU40a2djbkszZDVkNkw5VGVfSHNfVDMyN1hZX3R1Q29pekEzMTdHWDVpdEEzaGluWlVLWnZpUkdCNU1yd2s0ZERDUTRJdV9CT21GYkpDUFB1dWM0NjhBN0FBOGZQbG5EN3hiNW03RzNPZ0xQYjM0dEdKaFBzaHlNQzV4U3NNN191S21LOTNhNFNHenJEQkVMazc5Mg?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T16:51+00:00",
+   "medio": "TV Azteca",
+   "medio_url": "https://www.tvazteca.com",
+   "resumen": "",
+   "origen": [
+    "gn-homicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "acfc6e0023ad",
@@ -3035,7 +4098,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "711c3e6d3090",
@@ -3057,7 +4120,30 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "f4e9fb00622b",
+   "titulo": "Circo del Miedo regresa a Puebla este 1 de enero con un Freak Show",
+   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGFCdTc1VDczdkdLdjVuVXo1NzNvYlV2ZFJDVEp5TGlxcWZYVy1iamRzZVF4cWdvQjFUcmlZNGhUWWJab3UzX2txOWlnTlpMZlRiNWgwRkJIYWRZZWRDWWVLRy1lWTd3V1NtRGY3ZVI4YTJadGlzWGlqMUJtamxiTC15eFNXd2h1SkI4bUE1WEJYNGNocno1V2IzWmh0WExtcy16b2dud3JiVWU5NVE?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T16:48+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ee058b2a2779",
@@ -3079,7 +4165,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "174ea0045776",
@@ -3094,6 +4180,7 @@
     "gn-homicidios",
     "gn-ataques",
     "gn-hallazgos",
+    "gn-custodia",
     "gn-tehuacan",
     "m-e-consulta"
    ],
@@ -3107,7 +4194,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "498950da4d6d",
@@ -3132,7 +4219,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "c932776c789c",
@@ -3156,7 +4243,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "42d43aa0b641",
@@ -3178,7 +4265,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "87aa7fbe308f",
@@ -3200,7 +4287,53 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "7a8666b6d147",
+   "titulo": "Impulsa diputada Gabriela Chumacero reforma al Código Penal de Puebla para tipificar y agravar crímenes de odio",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSEJ2S2oxM0xIbG9mOFAwR3I5MzNKRzFFMjc1bjJzZlE3YzJ1UHIyajlYank4REM3ajFCUHR5UUszNVJQdkhYY0tsc2Z1YXpFWGpHT1A0Q2xSWFpGNEFkTXA0cTFkU2J2WnpfM1d6dDBhWWR1cF9DTkswdnR2UHJRZ1FHbV9rTWQ1N19VVDMxM0NtOTI1N2VCeGhKeEhNUWRvcXUtVzdQcW9SRlNHbDZCbjFLZlVGWWtIQVR2T1RYRHgzTmNsNmc4WmlWOXlhOE00M0VVU1R1YjFtbkk?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T16:23+00:00",
+   "medio": "Periódico Síntesis",
+   "medio_url": "https://sintesis.mx",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "b88293f3251e",
+   "titulo": "Trasladan a heridos a clínica de Tehuacán tras choque en la Cuacnopalan-Oaxaca",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWXVXa3lsS1BfWkdfbmF5cDl3VUhRV0I1MUJVN0dzTlMyNFFtOTdaTmNGMHYtNG5kZnR0OG52QnJmNnFGbnBZcENzU2huLV9HTUlZdmM5ZklQVktWai1IeFRCYXZ4WUJBUUVQc096T0NlYWowSXRPckpjby04dk81S1hfSFdjamUwWGR2UmQ0TDk0M2diQ0tOUXBIenpsVTdMMU0yOG9mSHNOMURHaDdaR1daU3F0UnM?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T16:18+00:00",
+   "medio": "e-consulta.com",
+   "medio_url": "https://www.e-consulta.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "de8cbe1f0db4",
@@ -3288,7 +4421,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "115b7b3de9f0",
@@ -3310,7 +4443,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4d52683b2dae",
@@ -3332,7 +4465,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "2f1c3937f4e0",
@@ -3354,7 +4487,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3a7860c019d9",
@@ -3378,7 +4511,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "372de3f7c534",
@@ -3400,7 +4533,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "bd34496d2bce",
@@ -3422,7 +4555,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b23cf8758c6d",
@@ -3444,7 +4577,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "98086c1a1197",
@@ -3466,7 +4599,31 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "1da589577433",
+   "titulo": "Informa Ayuntamiento de Puebla horarios en módulos de Tesorería por fin de año",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0gtcHZjZGdtR2VMNkNCVTdTM2FjLVBWWjVPVV9hR1Rkb0puS2syMDFsWS1xLVVMelFKcUFpT3RSeVBpZ3MzY2l3SXFiVUZkdHBCdGhkUjdMMkRfSlBIdlZELVFFT1dzTjBnaDdlOFl5N0NrYWNhUWZzZGZVUmFpZmtiVEQzajVDdWp4aWN1cWVjRWFSY2JEYUJaQVZyaHREencwQUhiSmJNUlF3aVFkcERaZWdZQmhjZi1KWkR3?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T15:45+00:00",
+   "medio": "Reto Diario",
+   "medio_url": "https://retodiario.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "69ebbddc6aa5",
@@ -3502,19 +4659,17 @@
    "medio_url": "https://retodiario.com",
    "resumen": "",
    "origen": [
-    "gn-hallazgos",
-    "gn-tehuacan"
+    "gn-hallazgos"
    ],
    "grupos": [
     "busqueda"
    ],
    "regiones": [
-    "estatal",
-    "Tehuacán y Sierra Negra"
+    "estatal"
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8facda6ad96f",
@@ -3560,7 +4715,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b7fc5f21e071",
@@ -3582,7 +4737,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "33f120047575",
@@ -3604,7 +4759,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3d4aa343e355",
@@ -3631,6 +4786,30 @@
    "ultima_vez": "2026-12-31T01:22+00:00"
   },
   {
+   "id": "2ce84eda984e",
+   "titulo": "Catedral de Puebla tendrá misas especiales para recibir 2027; consulta los horarios",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGMxa013TjdibVJKU3FQYnlVbTdEc1JxNDRCcDhMakZSbmRreXVxbXZNTVJTaWM5Mjc0dDdSSS1TNDdhV1hEbVJHc1ZhRldpUjkyRTAxLTJYMVdRUjRWTTFDUlJONVpuRkduSmlnOVlrUkR0VC1yUHQ3a2VzR1hSOFpFbmFaSkxjMmpZdmRsdk5IN20zRU5EeDVQNFRsU09PM2VhOTBjMEY1SGN1ZEtuU1pJY3hKU3NRU3hXVE8tLW5Ya0Nj?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T15:08+00:00",
+   "medio": "Reto Diario",
+   "medio_url": "https://retodiario.com",
+   "resumen": "",
+   "origen": [
+    "gn-hallazgos",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
    "id": "36cec4e1c687",
    "titulo": "Encuentran sin vida a Diógenes Vinicius, portero del Santos FC que estaba desaparecido: ¿qué ocurrió?",
    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT2N2RF9iMHVIT1B6TmNORUxQQ3c1TFJiMjJyYkJaNHNYOHdoY2JSbUc1cGJBZEs4Rzhqc2RrR1c4SmVpVWJ1SzNhQzZvM0QxQTVpTlhJLWNQcmw5TFVJdHl6bWw0aVFJY2xzdE5YWUw1SEc0UkdWbGlMQU9meVozXzNiN2hBTWJWVmpRVWR4NDBCUFZiXzAzNzRMMU1kS2lkLS10d1Z3d1U3Y1o4b1k0LXZYT0JRcGlBalZyeWlvd0ZjS0dQSll0c1NLd3Z0WFV5RWFzSW9xUFMwTkVVZEtsOWxn?oc=5",
@@ -3650,7 +4829,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "bb86eef20826",
@@ -3673,7 +4852,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "54482f879c98",
@@ -3695,7 +4874,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "580e6ba73a07",
@@ -3703,7 +4882,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOWZQY2NWc1lldWgzbjVWQjh2WUxKRWhhLXR6U1BWTWEwOVJIQzZxM09La09vQ2psN010LWIyOVVWa3pjUDZyTGpMOTBUUDE1dlJIOGNTZlZNamVNZlB1QXlCS1N1UG1vUmhKbHdyanJSM1VhLTcyZ2NJUzdfTGRoaW1fSEx4M3RU0gGIAUFVX3lxTE1BV1QtNDBRcmZIbENWcmNhMHBtWk5zWVpEMzYtblRRMk16M0J3S1VYVXdoRkNtVFdaX25LUHlGYkozZ1prcjFiaVZ1c0w2bFdsai14enFoMzNJQ0pJMDlLaFFwakRKVWVfbElLWnM4c2RPdGRWSllfeGE5U0dERkdXazRQdzFSUjU?oc=5",
    "enlaces_alternos": [],
    "fecha": "2026-12-30T15:02+00:00",
-   "medio": "MILENIO",
+   "medio": "Milenio",
    "medio_url": "https://www.milenio.com",
    "resumen": "",
    "origen": [
@@ -3717,7 +4896,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "9c7915263e9c",
@@ -3729,17 +4908,20 @@
    "medio_url": "https://retodiario.com",
    "resumen": "",
    "origen": [
-    "gn-desaparecidos"
+    "gn-hallazgos",
+    "gn-desaparecidos",
+    "gn-tehuacan"
    ],
    "grupos": [
     "busqueda"
    ],
    "regiones": [
-    "estatal"
+    "estatal",
+    "Tehuacán y Sierra Negra"
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7b1d683bd114",
@@ -3761,7 +4943,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d910f23333b2",
@@ -3783,7 +4965,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b5ec6392125d",
@@ -3805,7 +4987,29 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "1e589894a0f0",
+   "titulo": "Clausuran Bar en Puebla por No Contar con Salidas de Emergencia: Deberán Pagar una Multa",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU0pUcXhOdmtfQk4wU05BWUNRczd0dFZyRFRiOVZNTVNBbzVfRXBaWUE5Tm4wTHVsVlZoVzlFM0RxaHFUZFBjc0Q2cXF6R1pDYXJERmhNZ0dic2pNMEhqRzlBZmJuS0tqN2tvVnFyOW1ROE4yd1hXeUsxNnBROVFaU3lON2ZYRUYxWUk0LTRMSC1pXzM2ekJSYTVrTEhBalhxQXI1M2lzbFNDZEhZM2tlN0Z4YklCU2xhYTNwMDNGXzlfRE1BdWg0dFAwMGtoa2hhbU9sZFExYkR3c2c?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T14:41+00:00",
+   "medio": "N+",
+   "medio_url": "https://www.nmas.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "c933d32f80f7",
@@ -3827,7 +5031,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4340e7391e3d",
@@ -3849,7 +5053,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-30T23:06+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "9e6a7163a1ec",
@@ -3871,7 +5075,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a7150d1f9f3f",
@@ -3897,7 +5101,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "79258c1c4bb4",
@@ -3923,7 +5127,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "0b118a6c7214",
@@ -3945,7 +5149,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "73544b1840e0",
@@ -3968,7 +5172,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6cdceb224afc",
@@ -3990,7 +5194,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "1caf3ed927ba",
@@ -4012,7 +5216,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "529d7c0afd4a",
@@ -4040,7 +5244,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "45d1ed5f5f30",
@@ -4062,7 +5266,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5e1302c74aa3",
@@ -4106,7 +5310,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "e84e4ce15396",
@@ -4128,7 +5332,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5d188e582687",
@@ -4150,7 +5354,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a4bb7a981f97",
@@ -4172,7 +5376,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f36660a359d4",
@@ -4221,7 +5425,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "10d73c990430",
+   "titulo": "Sinaloa Registra 17 Homicidios en un Día y Asesinan a una Familia en Mazatlán | En Punto | VIDEO",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVNDbVllUXJ3S2JOTXRyZXZ2MU5KV0paNjNubmV5TTJKa3U1Z2FZYWZXYXNsNWlScVNUOGM2d0M4eVVaandYN20wUHByOVl6YUZrTWpWQnFfZ0lYNUJGQUlWbFlPczFrdW1oVXpMa1l1NExScHdpbFBjSlZTYmhhamkzaHhoSVJNWUlpdGNaVWVWTTBoaHZYN1Iza2JHUUFuSHB0aHBuSW85SnM3WUhQazBzTVVsXzgtTzd5aVdRMFcxSmI1bXlEcXdVWl9fM1JWX2F2bWlqbDF6cHc1MjRZ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T05:04+00:00",
+   "medio": "N+",
+   "medio_url": "https://www.nmas.com.mx",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "19442f71e44e",
@@ -4245,7 +5471,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d24d6f2a7819",
@@ -4267,7 +5493,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "69cceb0a4121",
@@ -4311,7 +5537,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4e9959848d6e",
@@ -4335,7 +5561,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "c2ac85f2ee63",
@@ -4357,7 +5583,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7075f86e2597",
@@ -4379,7 +5605,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "794b02a52784",
@@ -4401,29 +5627,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
-  },
-  {
-   "id": "ee67d3875c13",
-   "titulo": "Con trenes de pavimentación, gobierno estatal atiende rezago vial en Puebla",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGxmc1Noa0EwNDZTc1FIZjBFSHZicEJXZTVaZFRMNTlpYkNuOEl2NXQ4ZUVQOC04RkdLVFp4VGpyNHc0RWRwUUZORXM2dGtEM0s3RFBMdU5EX25sd1BObENsTjRleXIwSE9GYnU0UGE0aXFZcFRiNk55Yk80RHdwd2VoX0dvWWtZcmpYQXFuMnNIQnlDc01wN2VKdjlWQ1dHMllseHIwY1UzalNr0gGyAUFVX3lxTE02UzllME85OG1sVFpDZGJNbXl1cDBTdFVnaDFINTU4NF9IRll6bUpzTll4cGUzUTlFUW9EMnFEUV9uYVBJZkRQVzRWdGRuYnU2ZjNXOXhUamJXZGJ3d1doYS14MVpMVF9MeFNNTGl0cU9sTzBCeWJuVFIwRXZ6UWk0bEMxNF9ZNzl6Y2p2WE1OUko5VXA3bVE0UHZ2REJiSWptVi1zQkpGRXhWSGhKb2tTbUE?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-30T03:13+00:00",
-   "medio": "Imagen Radio",
-   "medio_url": "https://www.imagenradio.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-tehuacan"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "Tehuacán y Sierra Negra"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6dd369a14794",
@@ -4445,7 +5649,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b5056e92f125",
@@ -4489,7 +5693,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "c55375680e77",
@@ -4535,7 +5739,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8e93ed949fdc",
@@ -4690,7 +5894,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "af06e3bbce71",
@@ -4712,7 +5916,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f96572fd8f4c",
@@ -4734,7 +5938,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a69d74157dd4",
@@ -4756,7 +5960,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "837bfa9e6572",
@@ -4802,7 +6006,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "151f8c69ddcf",
+   "titulo": "¡Agua de Puebla no cumple y los vecinos revientan contra la concesionaria! Bloquean la Diagonal Defensores de la República ante desabasto del vital líquido",
+   "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQeFdZSHc1MFFGQTc5d2ZiTHVIajlqWnd0cXZCRk9ZZDF2QkxuRVhid2IxRXlhVzV1c1RXWW1TSnFKSmRYaEwxdGlVWUJ4SGNBR0daX3dYdVg0OHBWYTZqLTh6SC1oSUN5dGVCYzVkVkZVY0dGekc2OUJ5b193U1FfMmo3WjlkYkppS1FlVDlIbnZpcEhOVTNpV0o2OWxFV01qM1YzalFER0J4REUtWDhYeFo3N1FYMEVKZV9QNVlqeW0xbzZHR2lzX0xiaHhqSXhyZWlSejRLOHoxeWQxNnRJUmp4aFRyTGVwVVRnMkpTdzhucFROT05scXlweWxMaVhhdm1vQTlSX2RMMGNWdmV0VE9wS2RCMnpkTGJNYW1EVQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T01:18+00:00",
+   "medio": "Azteca Puebla",
+   "medio_url": "https://www.aztecapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-homicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "2914a184b023",
@@ -4936,7 +6162,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "eb5796ee46cc",
@@ -4958,7 +6184,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-30T23:06+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "81645fb7f79e",
+   "titulo": "Camión cargado con abarrotes volcó en el Periférico Ecológico",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHhNc21ON0d4VjlFbk5BWXRSTS04WVY0SURrRmZXNmJpaHlLYXluYXpCOEsxdDJfRXRhR1dLaGp5VjBVSXIxalM2M05Hcm5jWG0zMlRJOXBrMFRoQm0zdUR3UVkwSzNKMnp0SmFDR3pTS3ZFUWVCenYxeWJMQU9LWlNEdVpKWUZMWE51Q0dXQVhUZ3hlSXVjOQ?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T00:44+00:00",
+   "medio": "Periódico Síntesis",
+   "medio_url": "https://sintesis.mx",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4fa3247dae6e",
@@ -4980,7 +6228,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "0f45325bac34",
@@ -5047,7 +6295,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d1a21a9fd7c1",
@@ -5093,7 +6341,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "75c165c3ceb6",
@@ -5115,7 +6363,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "987e4b7cbe23",
@@ -5137,7 +6385,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b98919301727",
@@ -5159,7 +6407,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5aeec4510f54",
@@ -5184,6 +6432,28 @@
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
    "ultima_vez": "2026-12-30T03:03+00:00"
+  },
+  {
+   "id": "491cc6814f65",
+   "titulo": "Bety Sánchez cierra fuerte el año con planeación, seguridad y mejoramiento de imagen urbana",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRlFjajMxY2ZZc3JpeU1CZ1NFTkRpT0pOMkdTSFNSR1RhMldtMm42VlFzdnp2R1JaODk2SmJOcWlvU3Z5SmxRZWFpdjNYWktDS0ozMElKR3RpRUVNTjd0cS1lZlJDeG56T3hUSHZtSnYxSzhSSVdqaWd1dV9TT0Q5ZlZOcTFoN0NXWnFGejZDYWlGWi12Sm00RklWLVp0QU5oMEtyS1NfM1QzUUdoQ3d4NEs2SE5zM3dBMkV0Q1F6VHJ1UUJQNm9BZV9Wekx0dw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-30T00:13+00:00",
+   "medio": "Primera Plana Puebla",
+   "medio_url": "https://primeraplanapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d53a7ee50370",
@@ -5233,7 +6503,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8b2786f971bd",
@@ -5255,7 +6525,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "16482603d27a",
@@ -5277,7 +6547,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "39562ec3b522",
@@ -5299,7 +6569,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "42857927d690",
@@ -5368,6 +6638,32 @@
    "ultima_vez": "2026-12-30T12:21+00:00"
   },
   {
+   "id": "1d74e24cde75",
+   "titulo": "Con trenes de pavimentación, Gobierno Estatal atiende rezago vial en Puebla",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORG1rVXNNRzg4bGlsRlBhand4ZkFaWXRTcmh1elY2Z1VTNXA0UEhuTnpvYTNvRWktV2g3UEdIQWRhYXVjN2JhNExJSkpjbDNwdjhPb1ctSllxRlJ1ZTFtVDluTkhUd1k1ZGlKUGpRdi1IMGY2VXhKMjB6RzJYQXRqZkFnb2ttSHFSTjVUcnRXTEdGX1VteTNIcVllcjR5OHE5SFd4aFM5VkZPTzNxVFdab3BkbXkxZw?oc=5",
+   "enlaces_alternos": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGxmc1Noa0EwNDZTc1FIZjBFSHZicEJXZTVaZFRMNTlpYkNuOEl2NXQ4ZUVQOC04RkdLVFp4VGpyNHc0RWRwUUZORXM2dGtEM0s3RFBMdU5EX25sd1BObENsTjRleXIwSE9GYnU0UGE0aXFZcFRiNk55Yk80RHdwd2VoX0dvWWtZcmpYQXFuMnNIQnlDc01wN2VKdjlWQ1dHMllseHIwY1UzalNr0gGyAUFVX3lxTE02UzllME85OG1sVFpDZGJNbXl1cDBTdFVnaDFINTU4NF9IRll6bUpzTll4cGUzUTlFUW9EMnFEUV9uYVBJZkRQVzRWdGRuYnU2ZjNXOXhUamJXZGJ3d1doYS14MVpMVF9MeFNNTGl0cU9sTzBCeWJuVFIwRXZ6UWk0bEMxNF9ZNzl6Y2p2WE1OUko5VXA3bVE0UHZ2REJiSWptVi1zQkpGRXhWSGhKb2tTbUE?oc=5"
+   ],
+   "fecha": "2026-12-30T00:00+00:00",
+   "medio": "Primera Plana Puebla",
+   "medio_url": "https://primeraplanapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios",
+    "gn-tehuacan"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal",
+    "Tehuacán y Sierra Negra"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
    "id": "d46503f32d96",
    "titulo": "Condenan a joven de 24 años por feminicidio de su pareja en Xicotepec",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTTUtWUxxTjJlZ1ZDU2VHMG1zYWlUczY3dTJSTUpLaUdWem0wODZBTWgycjJ5TV9xczZrTkUtamtESlJBTS02OS1MU0hrRldLOU42SXRfa0FyalphYjFVUE8tdE11WHhNT0lWNHFLa0hrM2xIZlFfNDNkNDkxR2RsVU9sZklkZjRIaEQxVnJBT2xXRURTQ09aeE5hVS15cl95Zk1WdTh5eGNNQ0NlWGxvYzk3QUNYd29uVEZnQWhB?oc=5",
@@ -5387,7 +6683,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "be7f8bbbb7c3",
@@ -5431,7 +6727,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "114c920f2eab",
@@ -5541,7 +6837,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "abfecab7046c",
@@ -5653,7 +6949,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8aec0dfaa630",
@@ -5677,7 +6973,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "276852b0eff9",
@@ -5721,7 +7017,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "32d52101308a",
@@ -5743,7 +7039,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "dd548d473381",
@@ -5809,7 +7105,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8c959b25e3ed",
@@ -5831,7 +7127,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "85e091283aa6",
@@ -5875,7 +7171,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3d68143f4bde",
@@ -5919,7 +7215,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "760c5337e9ad",
@@ -6029,7 +7325,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ef6c5fe04692",
@@ -6055,6 +7351,28 @@
    "ultima_vez": "2026-12-30T23:06+00:00"
   },
   {
+   "id": "e5f984d6a05e",
+   "titulo": "Ojo con la extorsión; Atlixco refuerza prevención para no ser víctima de este delito",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2hWWi1yLUcyazhDZW1JZzlscmRvek1ZQ3dTZlVDODJsUjlfU184NUlPNk5vU09wVkxQaUlJN2E5UUxtUlFWa2dPM3BiYXp0NUczRUxiMW92M0JPUU9ocjBEcnNmZnl6Q3BLWXFGaGlHRFA4b2pYaGh2U3ppUm5XMGx1VjJDLWhRSDJiN2o4OFdKWTZNenJGSnlVaTdnTG5Ld21lYWFFeXRONTFrNktFQlpJWFRscXA3c3RrUlNuQ0R1aVY5?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-29T22:22+00:00",
+   "medio": "Primera Plana Puebla",
+   "medio_url": "https://primeraplanapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
    "id": "605e0b7922c8",
    "titulo": "Puebla prepara más de 70 eventos para que armes tus planes en 2027",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQnd0ZERpX0Y2enVQTHZJdGJ3WTh3aG9hVzBVdWZkZXVxRlZ4aVZlbkM4Skp4cGlwWGlEYUVsendENmtWb1d4X2tLWGZad1ZCaVd1bVl1Q1NJU0h4cjhHU0ZHYmZ2Vk5VRzRzMmo2LUg3QXpBUm1ldVdBZDZaRGVJMG9MSkF2RXlJTm1kVjZGQjNMaFFRMTRyZ3ZpZFdoRXM?oc=5",
@@ -6074,7 +7392,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "16f755b604c7",
@@ -6096,7 +7414,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8973fd999162",
@@ -6141,6 +7459,28 @@
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
    "ultima_vez": "2026-12-31T01:22+00:00"
+  },
+  {
+   "id": "b42b9c54aa89",
+   "titulo": "Gradúa UCIPS a 47 nuevos policías para fortalecer el Sistema Penitenciario en Puebla",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZHZwS016Vkhra1lkRUZWSTRYNnNnU1VrYWdmRmp6M2dKTkdSTXNtMmRJcmJRbzV2NzJCTGFKT185TkNmTlRUVTZjTTl0eHoxdFN6enZBODJ0RVBXTG5kQXFUWHRBN29VdlhpSWRlUEdRajZ6blNvRDlTRC1oRktGTExaWThiSnlLOXR1bjhYcU42N2w4Wi1UeVNZQ2IwejVBU0JmTkZtRk5Hc2ZyQ0hYWV9KeVBHZFdxYzNfWVdYeGx5T2s?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-29T22:13+00:00",
+   "medio": "Primera Plana Puebla",
+   "medio_url": "https://primeraplanapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "df76c8026f62",
@@ -6298,7 +7638,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "da09cabb0836",
@@ -6320,7 +7660,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "285348df3e2b",
@@ -6364,7 +7704,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "556845043297",
@@ -6386,7 +7726,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "a4fdaca7d165",
+   "titulo": "FGE localiza a mujer reportada como secuestrada en Teziutlán pero descarta delito",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXJIcG8wUGxpV1Q1ZERReFdfU2k0cXg2U0RrSHRveGI1SUpBNTdSTUFJN3p5endYc19qUWZHekFSNVRfY2V5RDJIa1BuVmpTOFdhZUFjYm81YS1LazZDSzZadnpfX3hqME5qajdzTlJYeWJtaDhPV0Q3VjdteDFMOER5bW5rUVdLdG1sNkFKX0hPWmVCWGRfOE5odjNqRU5wb1JJekQxdk5nWmg0MFd6S21Md0UzYWtmTlhJd2RYc1JLQWFjUWhIM19pQzhBZw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-29T21:43+00:00",
+   "medio": "El Popular, periodismo con causa",
+   "medio_url": "https://elpopular.mx",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f2943055a9e8",
@@ -6408,7 +7770,7 @@
    ],
    "via_google_news": false,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "0bd0df5bae4d",
@@ -6432,7 +7794,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "12764b877871",
@@ -6456,7 +7818,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6a0a6c66b226",
@@ -6478,7 +7840,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "61886f8534ac",
@@ -6500,7 +7862,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "1c5d855255bb",
@@ -6524,7 +7886,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "2a3bd938001f",
@@ -6553,7 +7915,7 @@
    "titulo": "Impone tribunal 45 años de prisión por feminicidio acreditado de la FGE en Chiautla",
    "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oVmpBMFA5eFJXemtHTmI2MXdxUHZCMWlHUGJXSnlpUndZbjVQV3FGVHhFNUVmNlFwYlFR?oc=5",
    "enlaces_alternos": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbWZCT2JIUWJfSUdiai12ZWhzYXFtUGN2LUhFRzB0clBWX0txWEF1SlJlWkswSWRmWFFFbWhSc2xFVVhtVkx5N21CQ3lXT1hnbDB2N0tmeHBSOUkxdzJqbU5OS09Qcks1Rm1HY0FTdHkyOUdZY3dfMUlVZU1fQlFWWVhLWEJmTzNfaTlRMnNTd0E4R0VMOFQ5RnByWFpSUzRvd3hMY0Z3eWw2UQ?oc=5"
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTNTSnp0b01DR3l2dldiQWRPdGhSYmdLdFVMMF9fdUU5YWxoTzlENzQwUVhIa3NZUUxoa29SV0dzc1g5MGdYRkt2bXROZDM0blhRNWxkNGUzcnoycnZvNlpzODlIYnpkMXFZZWMtOW1wSzR3YTZvQ2FwUFZWaHpxQ3dFdm53Zm5JMmM0NW1ZN1NHRS1tNEZleUpYVUd6ZXcxMmdCV0dTVUlrTnllNDNiOHVHZFlvMjkybEZHRThsNHdGSElTZ1E?oc=5"
    ],
    "fecha": "2026-12-29T21:27+00:00",
    "medio": "Howl.Link",
@@ -6561,7 +7923,8 @@
    "resumen": "",
    "origen": [
     "gn-hallazgos",
-    "gn-custodia"
+    "gn-custodia",
+    "gn-feminicidios"
    ],
    "grupos": [
     "busqueda"
@@ -6571,7 +7934,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7989738d148a",
@@ -6593,7 +7956,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "852b784d67f4",
@@ -6726,7 +8089,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "92edae7aa930",
@@ -6792,7 +8155,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8f27ee74d718",
@@ -6859,7 +8222,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "04808f175643",
@@ -6881,7 +8244,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d4c0d426b0b6",
@@ -6903,7 +8266,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "e67481e2ce4d",
@@ -6915,17 +8278,17 @@
    "medio_url": "https://retodiario.com",
    "resumen": "",
    "origen": [
-    "gn-tehuacan"
+    "gn-ataques"
    ],
    "grupos": [
     "busqueda"
    ],
    "regiones": [
-    "Tehuacán y Sierra Negra"
+    "estatal"
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-30T03:03+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "fcef2548bd07",
@@ -6984,7 +8347,6 @@
    "resumen": "",
    "origen": [
     "gn-homicidios",
-    "gn-custodia",
     "gn-feminicidios",
     "m-angulo7"
    ],
@@ -6997,7 +8359,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "968ca62dcf41",
@@ -7020,6 +8382,28 @@
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
    "ultima_vez": "2026-12-29T21:37+00:00"
+  },
+  {
+   "id": "5e585ae4c983",
+   "titulo": "Hallan a mujer sin vida dentro de una zanja en San Luis Potosí; investigan posible feminicidio",
+   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjlVX1pucDhWTVo2Ql9QSmd0OHJSZHZQeVJHak5IX0hvSV9pbmNjQmdKTkdNRnZqTGlLM2RuWXI0T0dFOGpYNlZ2ZkpScjNvUEpBNnR0RjZZbkIwVE1ISmtGSDhPaUpmaDZnU0pONWhCRVY0a05VSGFUc3lpazc3bGJ2bGhxX05vQXlvU1lTb1g0THhaby0xWUtId19zTXJB0gGgAUFVX3lxTE1ES0VKOGdxNi1rUWo5Zk9SUmthUlYya21XVHlLU1lHY3k2cUhOaW1QekRMMHAyVGpxUWtySXV1bmEzUktSaGV1YVM2TXk0djRsY0J4N0RpLUhRaU1mMHpKX0ZrQzFvdTRxMTVScW5nZkNTZktwbkRLWVMyRTlVY3IzMjVUSFc1MGJ2eGxkTC1XZkxIR2syQXF6NkZhbUMtZ0w?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-29T20:30+00:00",
+   "medio": "Telediario",
+   "medio_url": "https://www.telediario.mx",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "50c2480c4157",
@@ -7063,7 +8447,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4145559d1267",
@@ -7085,7 +8469,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3f4a956772f3",
@@ -7156,7 +8540,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ea6e310694cc",
@@ -7200,7 +8584,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ea2ab0d965ad",
@@ -7225,7 +8609,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "1e6516251fe9",
+   "titulo": "Suspenderá San Pedro Cholula servicio de recolección de basura el 1 de enero",
+   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNlNhbzhhczloTmVBdXRvY0F4VjU2Vi16RmxqSl9NNzA2UVdKMW1pWEc2UE5zWHZscVd0dHZQX3Z1dnRFZmc1cVpsa0FtQm1XWXZwM2ZIX1A1ZjNKMENXOUhHWWpucmtUV2FEeVYtX1VOb3hnaU1pcW84U1ZLWkJjRnRBZGlEbS1JazZRLWFPTEJLR1p0UFBsMW9aZC1XdEZEQ0dWRVZsZExCNENwYTl4aG5Vd3V5b1ZESHQ4?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-29T20:07+00:00",
+   "medio": "Primera Plana Puebla",
+   "medio_url": "https://primeraplanapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "1a0d12309bf3",
@@ -7247,7 +8653,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-29T21:37+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "61621da74de0",
@@ -7315,7 +8721,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f4d2fff81ecb",
@@ -7337,7 +8743,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6768145fa85d",
@@ -7382,7 +8788,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "bb7c609370be",
@@ -7475,7 +8881,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a5df2677dcda",
@@ -7498,7 +8904,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "26d77480a2ac",
@@ -7542,7 +8948,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f05f0d6d642d",
@@ -7564,7 +8970,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "9635f9bab62d",
@@ -7652,7 +9058,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "e7b33aa1ec66",
@@ -7674,7 +9080,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "6faa75903139",
@@ -7744,7 +9150,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "03f4cc0bd051",
@@ -7768,7 +9174,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-28T19:29+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b2a0490d7488",
@@ -7791,7 +9197,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "36b640d9747e",
@@ -7858,7 +9264,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "bb0be01e2137",
@@ -7924,7 +9330,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "69f9d6fd1fcb",
@@ -7946,7 +9352,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d897c350c600",
@@ -7990,7 +9396,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "c59201f258de",
@@ -8002,8 +9408,7 @@
    "medio_url": "https://www.tvazteca.com",
    "resumen": "",
    "origen": [
-    "gn-feminicidios",
-    "gn-desaparecidos"
+    "gn-feminicidios"
    ],
    "grupos": [
     "busqueda"
@@ -8013,7 +9418,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f1c18ec2ad8b",
@@ -8084,7 +9489,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "eb44ac15d766",
@@ -8106,7 +9511,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "41bddadc9b3e",
@@ -8150,7 +9555,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "2464075c0b4d",
@@ -8222,7 +9627,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "30cfafedf26b",
@@ -8268,7 +9673,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5b9efd58c66c",
@@ -8358,7 +9763,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "7cccf8dd0db6",
+   "titulo": "Propone diputada Susana Riestra iniciativa para expedir la Ley de Espacios Culturales Independientes en Puebla",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYVBhNFNUcC1FUVl4ekpXM0tJNU9FbW9QY210c2NvZ1R4UWtQaHpwcE9aZzZCVVd0SnZ2YUZCMnJibEFDZTNrTUVhWXdWZzJMcGh1ai1oMWJFVUFlSHpWazh2a2pScXIzb0Qtd2VhZG5LS0plLW5yQjJxNE1xSVlfclZCM2RhQWZycjVjMkJ3cFhYQzJHRklkR2lmb05WeUpxd1BYVVJkYWNCdlBuUjlOWUNmdzQ2SE9mX3F5VUdQVDJIaVYxTEoycXRsTllsdFd4VXZQR0JmcmZXdw?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-29T17:52+00:00",
+   "medio": "Periódico Síntesis",
+   "medio_url": "https://sintesis.mx",
+   "resumen": "",
+   "origen": [
+    "gn-custodia"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "919111df79ec",
@@ -8426,7 +9853,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "7044dd30d914",
@@ -8450,7 +9877,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8cbeab93a79f",
@@ -8518,7 +9945,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d9ca88762842",
@@ -8563,7 +9990,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "0b6f9649b8a0",
@@ -8585,7 +10012,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a4c90a89272e",
@@ -8651,7 +10078,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "453ca0a11ca5",
@@ -8719,7 +10146,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "aa06a1bbfc09",
@@ -8787,7 +10214,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4c78272ad7b1",
@@ -8857,7 +10284,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f8787f4e2ecd",
@@ -8901,7 +10328,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "e730cd0fa084",
@@ -8972,7 +10399,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f53a8eb49b86",
@@ -8997,7 +10424,29 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
+  },
+  {
+   "id": "c4894af02b14",
+   "titulo": "Impulsa la diputada Ana Laura Gómez iniciativa para fortalecer la educación ambiental y promover la economía circular en las escuelas",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMFFIVHFuOVB5UWZCSWhUTkhSVGoycTRaTm5NS2FlRmZuX2lyOTZvaG9fMEMzRjlPZlpoMWpCcjE2Y3pFbkhORlRhazQtdzlIMlBVWHlCSHRaS2d0dU5Pb1lFYVdTQWhlQUxaOVlDNWtfWjhZaHRlU2tMUjZ0SUpQTzBQNDgzd1VXdzVxYVkzUnFTRnM3VFlPOXN5YjJ0bG9TSWZMODJEYnNFS1YyX1p3Q3hmUEpTUExZLTIybDU5OXlaMmxHeXZlTDdSbXRZcGJRbW85RXg1OGNUUWU5dXQtMzRqc3FIekRuc0RpYS03VEV1UUVxdVA2eU5LZnpxbTVSVlN5SDU1ancwY2s?oc=5",
+   "enlaces_alternos": [],
+   "fecha": "2026-12-29T16:58+00:00",
+   "medio": "Primera Plana Puebla",
+   "medio_url": "https://primeraplanapuebla.com",
+   "resumen": "",
+   "origen": [
+    "gn-feminicidios"
+   ],
+   "grupos": [
+    "busqueda"
+   ],
+   "regiones": [
+    "estatal"
+   ],
+   "via_google_news": true,
+   "primera_vez": "2026-12-31T09:54+00:00",
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3575c889e3f0",
@@ -9063,7 +10512,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "df1b794ca6db",
@@ -9175,7 +10624,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8dd60cd91c7b",
@@ -9241,7 +10690,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "25355b68e0cc",
@@ -9253,7 +10702,6 @@
    "medio_url": "https://retodiario.com",
    "resumen": "",
    "origen": [
-    "gn-ataques",
     "gn-agentes",
     "gn-desaparecidos"
    ],
@@ -9265,7 +10713,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "d05353b9efef",
@@ -9288,7 +10736,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "85e0e9c8e76c",
@@ -9334,7 +10782,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T03:03+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "e3adf0e8f827",
@@ -9356,7 +10804,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T21:37+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "52a6eb67ebd1",
@@ -9403,7 +10851,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "0db6600fdba4",
@@ -9495,7 +10943,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T23:06+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "43049df7f37f",
@@ -9517,7 +10965,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "793262a58907",
@@ -9530,7 +10978,7 @@
    "resumen": "",
    "origen": [
     "gn-homicidios",
-    "gn-desaparecidos"
+    "gn-ataques"
    ],
    "grupos": [
     "busqueda"
@@ -9540,7 +10988,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "413acc6f07dc",
@@ -9591,7 +11039,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a5334c942cb1",
@@ -9636,7 +11084,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "9a2f789cb33f",
@@ -9660,7 +11108,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a3568bb5c419",
@@ -9673,8 +11121,7 @@
    "resumen": "",
    "origen": [
     "gn-homicidios",
-    "gn-ataques",
-    "gn-hallazgos"
+    "gn-ataques"
    ],
    "grupos": [
     "busqueda"
@@ -9684,7 +11131,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3550ba942199",
@@ -9708,7 +11155,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "a4503093154a",
@@ -9730,7 +11177,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-30T23:06+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "3845379e9489",
@@ -9756,7 +11203,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f059dddaa431",
@@ -9822,7 +11269,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "0de85dad3665",
@@ -9856,7 +11303,6 @@
    "medio_url": "https://retodiario.com",
    "resumen": "",
    "origen": [
-    "gn-ataques",
     "gn-desaparecidos"
    ],
    "grupos": [
@@ -9867,7 +11313,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8dbad6930878",
@@ -9890,7 +11336,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "1d205337735f",
@@ -9956,7 +11402,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-31T01:22+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "05c099527418",
@@ -10024,7 +11470,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "503b103c434f",
@@ -10159,7 +11605,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5f3ee0381c46",
@@ -10228,7 +11674,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5fa969b3a494",
@@ -10253,7 +11699,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "ef9d0ba3d649",
@@ -10343,7 +11789,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5612f891728b",
@@ -10453,7 +11899,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4e8939127f6a",
@@ -10499,7 +11945,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "11420aa212bc",
@@ -10521,7 +11967,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "525ac2016d6e",
@@ -10699,7 +12145,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "e0dcb478c2c2",
@@ -10974,7 +12420,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T13:10+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "66491e74fe05",
@@ -11894,7 +13340,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T13:10+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "b286e674b2dc",
@@ -13091,7 +14537,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T03:16+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4ead07167d73",
@@ -13290,7 +14736,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T19:54+00:00",
-   "ultima_vez": "2026-12-30T23:06+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "2174da560d93",
@@ -13423,7 +14869,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T03:16+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "034e2589dd60",
@@ -14968,7 +16414,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-29T03:16+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "f5a966a4a937",
@@ -16101,7 +17547,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-30T12:21+00:00",
-   "ultima_vez": "2026-12-30T12:21+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "5315fe787494",
@@ -16821,7 +18267,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-28T19:29+00:00",
-   "ultima_vez": "2026-12-29T21:37+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "8d513e8304ff",
@@ -22083,7 +23529,7 @@
    "titulo": "Buscan identificar a mujer localizada sin vida en Xicotepec",
    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdE1MTnJtbzlHcWxITG15UHQ5VGpTNTZ4bGNheXlodVdQU2N5ak5oZkZVZ3R0d25acGNld3Z5YlA2bUNVWXF5QWlITkZZNUltRGphMHR0Z2c3TDVNSVRTVmxfTEg2TENLb0k4bFJzV29tZnhwSlAxdjZjbnNWNW1ad1ZYNjdxSjF3aTBqZWpDTzRRdw?oc=5",
    "enlaces_alternos": [],
-   "fecha": "2026-12-27T04:21+00:00",
+   "fecha": "2026-12-27T04:16+00:00",
    "medio": "Revista Única",
    "medio_url": "https://revistaunica.com.mx",
    "resumen": "",
@@ -22098,7 +23544,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-27T06:39+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "9d26f89aea78",
@@ -22585,7 +24031,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-27T06:39+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "230721483d37",
@@ -30428,7 +31874,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-27T06:39+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "1970025aeb7e",
@@ -32603,7 +34049,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-24T17:29+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "4df258d3802c",
@@ -33765,7 +35211,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-24T17:29+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "637de3a9f2a3",
@@ -44040,7 +45486,7 @@
    ],
    "via_google_news": true,
    "primera_vez": "2026-12-22T21:43+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
+   "ultima_vez": "2026-12-31T09:54+00:00"
   },
   {
    "id": "933591a88bb9",
@@ -54129,971 +55575,6 @@
    "via_google_news": true,
    "primera_vez": "2026-12-21T16:19+00:00",
    "ultima_vez": "2026-12-22T16:13+00:00"
-  },
-  {
-   "id": "a2c808cd2565",
-   "titulo": "Se quita la vida hombre en restaurante de Parque Puebla; indagan si es el presunto feminicida de San Diego Manzanilla",
-   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWdONmVCaGgxMUVSSVJVT1prX29Qb0Z4bkFpaElsRVZMRjUwa1FBR0VPVDVSeHkyazBLMEl2cFRDUzJXZDBmZ1dndXN4ZFBmelp5aEJkRjYwSTh4MGx2V3BjTGZObkdGT0wyeDRPUXc0cHA1QnpRMjBRZGZ3RE5iYUtZWFJTZmNDSXpxNnJ0ZzR4Y2tHZG1YcF9wNzZJSkZHZU93cw?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T09:27+00:00",
-   "medio": "MAGMA Noticias",
-   "medio_url": "https://mgmnoticias.mx",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-20T23:54+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "5aeb5251f8e2",
-   "titulo": "\"Ustedes ponen el pastel y nosotros los desaparecidos\": el festejo navideño de Pedro Plaza que indignó a colectivos buscadores de Puebla",
-   "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZWZNck1ndWdaVlJCUl9iamFuMnRjTVlTbWFvcWZDb0stbjNCTjE5SzRERWZwaWxkM09ZZUJ5R0NHaUJvVGk1RU82eE94bzFZWDF2VlpjeDNTWmZqNUxYQ0dfa1hyVnE2WkhlM01RRnduYndEeXlHbXlBWDM2MW0wOEdFNlZzZG1uelF1OGY3X2ZNOWI4aklRdTdYSnYyZy0wYlJ2bEFiUTBrNi1qclNhbE1Ka0lEM29OejdKUEVKSVlZT2szQ2k4M1g1dzY5MlM0WDFGZjRhaHN0YjNuNm8xLVJnOUc2dkc1VF9HT1g4XzlobGRRVlNiTEMtbWhYUHc4X1lRa0IxQdIBogJBVV95cUxPdWcxVFFGeTVuSXBKbldza0FZS0NFaENzNzlkbElGbmVqMDRmRU52Q0ZVRDZsdHU0Y2NPUmhkZ1E2R3U3dzJLZl9JZHhUZlZYa0VLM2J6X1dzclRxSU5fdGpQalRlTGtMSUJEM25RTWZGajJDdW5RZkpzZWtvblRCX2E3SWxsTlJHNXpYWENlbVRZNFhyZm9jRjFRTFZQa1VoSVZSNGxIMjVEZ2RFTkdjd3VhdzZTdHpvVjMxaEVSM3VTNUNTMUtacUUwOTFwb0J0ODNwRzFZVDBiUi1vc2RKYWRMUFNFQlN5anM1WktxX0M0RzZhdlkwOEVDV0tLZnFSUHM0WFA0RkhCR0xmZTNmU3NMOWRxd0pwdnNVOHk0SmdSZw?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T09:15+00:00",
-   "medio": "Infobae",
-   "medio_url": "https://www.infobae.com",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "59f068aef6cd",
-   "titulo": "Llevan a Puebla, EZLN y madres buscadoras, “Marcha del Abrazo”",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRTAzbEF3anhBYmNsekp6WGZCTnIzcHNlaGZjN1JEbGV5d25SLVpuRmJoSTc0RU9FU3l1T0p4VGdvQnk4NV8tM254MXJHYVRvclM1dFRiLUMzN2pEME45LWktQTVqRmwwOV8wdVVXUEJtR1ZiTlMxQ3FDeXJVTXY1SzJfWHE1VzZVeDJSNmZjVTE2WXoydzVqRVJZTDlrT25UeE1IR254bEgwdw?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T08:10+00:00",
-   "medio": "El Independiente",
-   "medio_url": "https://elindependiente.mx",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "a409c3d36a98",
-   "titulo": "Hombre Muere Horas Después del Feminicidio de su Esposa en la Ciudad de Puebla",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTXFiQVdyTXgwY0ZvZlZKMTVJZDM0NmdLazUwOENfRlE2Q3NoengyLTIxVGpYblVhZW1obmMySUg3RkM0TzZBZjEwNEY4OUFONDJUS1g0YTlXaE5lbHNHd0hjcjdieDJYRXNnbExSeW9qV0EzSXY0VWJRa3RhZ2c3QVZqRUF6RFZIaXZHWFNJWHRlY0p5N3hJRDdnLTdyWTVJYjU5VzVpeElaNDlSSjc0LUctZGpzX0JHQTlKS3B1djVXbDhwU3VLVFhKdl9fUQ?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T08:00+00:00",
-   "medio": "N+",
-   "medio_url": "https://www.nmas.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-agentes"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T23:18+00:00",
-   "ultima_vez": "2026-12-31T01:22+00:00"
-  },
-  {
-   "id": "8b8824596086",
-   "titulo": "Identifican a sobrino de coordinador de Morena en Tlapa entre los asesinados en Ahuehuetitla",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGZ6cnBnUzYzcC1mckJCN1psUTNIb0h6bmhfenB1YjhmVGc2QzRtVElkRGU2Z0poeTFBSDdGdjhSenNnNTJzTWxIV25YSzFNMHBSUG1KdExLVER0a2dKMVZVcjBxOVN2SnRBaGlqbkpkS3N5dzVSUko5TFJkdEhkZGJ0eVNJSk5QSDV2b0l1bVVEdGZnUTBDQzdKS1lsVWctWVNEZ1RIZzZ2NWpPSVJUUUM5UjhfNnZrWl9FZ2NQVjVWZ2Z4Um5zNg?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T08:00+00:00",
-   "medio": "e-consulta",
-   "medio_url": "https://www.e-consulta.com/",
-   "resumen": "",
-   "origen": [
-    "m-e-consulta"
-   ],
-   "grupos": [
-    "medio_local"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-23T19:21+00:00"
-  },
-  {
-   "id": "f582d25cdc7d",
-   "titulo": "Feminicida de Magdalena se quita la vida en restaurante del centro comercial Parque Puebla",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLWMyelE5M2FYZ1M2cERZcjlFOEZ1MTlOc1hjczdhLVFPTmtOX18zTnkwbnViMlJFRW8tUElSczA2b18yYnZHOXRTYUxsTnByU1IxZGNocmowOUF5TzJSNGNYczZsa0dLYUZ3dVBfbzFPazdydFVsd2xGRWI3WllvNjlKeGVwdkJwX0pTTmN4YmVsV21rY3pmOFNhc2VVQ24zSG9OUDN1M2h2VUJIRkp1SU11ZHFaVEliU21NN05mZTFabEhrMmFzSG1EVmI1dw?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T06:05+00:00",
-   "medio": "Urbano Puebla",
-   "medio_url": "https://www.urbanopuebla.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-homicidios",
-    "gn-hallazgos",
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "5b53c11926ce",
-   "titulo": "Hombre se suicida en un restaurante de Parque Puebla; previamente habría asesinado a su esposa",
-   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDZnSTg4bEY2T0FpTGQxM1ZCVWU2SWYyRlVOc3hSZnJ5UHZkVmplald6WFBpRVlvcXVmNzNhbk8wTTdUQjlMVWdkZUx0R2ZEdDhLS1ZkX2pBYUl6ZktjT0RtQmx3NjFtbHA4SEhZY2poaFMwX0hJWUpubUNIUlJvdFEyQkFPSGVYNXlkbXlYOUJSSDltU0Q1T3R0YVlZQzVsYTVGQU1OU3ZzZjdZZ1JRWkE4ZVFJeXMz?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T06:03+00:00",
-   "medio": "La Jornada de Oriente",
-   "medio_url": "https://www.lajornadadeoriente.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-homicidios",
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "26abb8738d3b",
-   "titulo": "Hombre se suicida en un restaurante de Parque Puebla; previamente habría asesinado a su esposa",
-   "enlace": "https://www.lajornadadeoriente.com.mx/puebla/joel-reyes-gonzalez-se-quita-la-vida-parque-puebla-san-diego-manzanilla/",
-   "enlaces_alternos": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDZnSTg4bEY2T0FpTGQxM1ZCVWU2SWYyRlVOc3hSZnJ5UHZkVmplald6WFBpRVlvcXVmNzNhbk8wTTdUQjlMVWdkZUx0R2ZEdDhLS1ZkX2pBYUl6ZktjT0RtQmx3NjFtbHA4SEhZY2poaFMwX0hJWUpubUNIUlJvdFEyQkFPSGVYNXlkbXlYOUJSSDltU0Q1T3R0YVlZQzVsYTVGQU1OU3ZzZjdZZ1JRWkE4ZVFJeXMz?oc=5"
-   ],
-   "fecha": "2026-12-21T06:03+00:00",
-   "medio": "La Jornada de Oriente",
-   "medio_url": "https://www.lajornadadeoriente.com.mx/",
-   "resumen": "Un hombre identificado como Joel Reyes González, de 61 años, se quitó la vida la noche de este sábado en un restaurante del centro comercial Parque Puebla, tras presuntamente haber asesinado a su pareja sentimental en una casa de la colonia San Diego Manzanilla, en el noreste de la ciudad. El hecho ocurrió después de […] La entrada Hombre se suicida en un restaurante de Parque Puebla; previamente habría asesinado a…",
-   "origen": [
-    "m-jornadaoriente",
-    "gn-homicidios"
-   ],
-   "grupos": [
-    "medio_local",
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": false,
-   "primera_vez": "2026-12-20T23:54+00:00",
-   "ultima_vez": "2026-12-21T23:18+00:00"
-  },
-  {
-   "id": "bd22b9bae0de",
-   "titulo": "Vinculan a proceso a los hermanos de la presunta feminicida de María Fernanda López",
-   "enlace": "https://www.lajornadadeoriente.com.mx/puebla/vinculan-a-proceso-a-los-hermanos-de-la-presunta-feminicida-de-maria-fernanda-lopez/",
-   "enlaces_alternos": [
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeW9ZNGJCejY5MGZxVHZ2ZzVYYkt6d3czcW1MaTRHRUtVVHh4QVh3c2hlUFl0WmsxSEk0Z0FCXzZTc3hibWhFSDI1cnF5LUxMelR3enpZYmQxakNUREhqOEMtaXJ4UVdjbmxpQUZvZVQ0NXVsQ0xfY2FDWER1cEkzbEsyckQzb0g4bU1xcVI2ai1PVy1MZ3VmaTFfRV9LakdNQmRVdzVEQXRGMy1kS3BxOHIyeEU1QWNpblNQYnE5cHBXOGJ2VEV5Ng?oc=5"
-   ],
-   "fecha": "2026-12-21T06:02+00:00",
-   "medio": "La Jornada de Oriente",
-   "medio_url": "https://www.lajornadadeoriente.com.mx/",
-   "resumen": "Alfredo Valentín N. y Carmen María N., hermanos de Angelina Spezzia, presunta feminicida de María Fernanda López Mijangos, fueron vinculados a un proceso penal por el delito de encubrimiento, por lo que permanecerán en prisión preventiva. Previamente, familiares de la víctima se manifestaron la mañana de este domingo en la Casa de Justicia de Cholula […] La entrada Vinculan a proceso a los hermanos de la presunta…",
-   "origen": [
-    "m-jornadaoriente",
-    "gn-homicidios"
-   ],
-   "grupos": [
-    "medio_local",
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": false,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-21T23:18+00:00"
-  },
-  {
-   "id": "9b2373df1b01",
-   "titulo": "Vinculan a proceso a los hermanos de la presunta feminicida de María Fernanda López",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeW9ZNGJCejY5MGZxVHZ2ZzVYYkt6d3czcW1MaTRHRUtVVHh4QVh3c2hlUFl0WmsxSEk0Z0FCXzZTc3hibWhFSDI1cnF5LUxMelR3enpZYmQxakNUREhqOEMtaXJ4UVdjbmxpQUZvZVQ0NXVsQ0xfY2FDWER1cEkzbEsyckQzb0g4bU1xcVI2ai1PVy1MZ3VmaTFfRV9LakdNQmRVdzVEQXRGMy1kS3BxOHIyeEU1QWNpblNQYnE5cHBXOGJ2VEV5Ng?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T06:02+00:00",
-   "medio": "La Jornada de Oriente",
-   "medio_url": "https://www.lajornadadeoriente.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "b819ed3407b5",
-   "titulo": "Incendio en restaurante Hudson obliga a evacuar Plaza Solesta en Puebla",
-   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc21TSDM2WklNZ3dwcmZ3WVNEcEVNcnZBYTRPQ3JBVG5jREJ5dzNmZi1iV0lGazdhRllNeEpkQ1VvLTZrTFIxUkdRb0pXa2VDNld1YVpoeE15Tk1zcUZWVm9BRkZtS0pldlZaY2E3T05zYkJxX2VMbloxQk5lREtWaEVzWDAxSENKZDlUNkZ1NXRwcTZxSEhmTFFISFNreEU?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T05:45+00:00",
-   "medio": "Cinco Radio",
-   "medio_url": "https://cincoradio.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "07620d13b521",
-   "titulo": "Amozoc, Puebla, preserva tradición navideña con 350 talleres de artesanos",
-   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYlZBcGxyNFZILV9RaG8tV1lRLU9IY09zSjBOSWpHREZlZWxLTk1waWptNUZGenk3c2FzS1o1MmdITmpCZGUtNFBLSHlBZW5iRDRMMkMxMThSQjF4VGZQeDM3alRFSlVPYmp3b3pOamQyeWJxbWZqc0lLR1YxQ2VUSkprSmw1N2owTURpaVExR3lMZzNmOVlpRWFqdHRRenc4WVJEZjBhYU0zUlN2M3FUNThZNmhUblhvRVI5MmZQMEtjU1lVcktNcA?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T05:17+00:00",
-   "medio": "Univision",
-   "medio_url": "https://www.univision.com",
-   "resumen": "",
-   "origen": [
-    "gn-custodia"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-22T07:06+00:00"
-  },
-  {
-   "id": "d9d3f8a21737",
-   "titulo": "Suman seis hombres asesinados hallados en camioneta en la Mixteca poblana - El Sol de Puebla",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTlQyeVlmOUIzUFpQSGdTUmVwbm9xM1JnZ1dyZWxJYzZrN0dDR0ltTmd6T2lVRUJMdWxGcDl2dWhHTlZHVVhXRFVyNy1xeVBTalFXTHIzRHAwM1FhdU90VmNoTGw1VFVFWEVObmhJbkczRDg0NUJobzR5MkZzUk1rb1RUaEJDNTZrSFBabHJ0UFgwdkxmYWhWYUVFS0RBb2hUeWhJU3RLOXBlNzluai12UVgyTHE0OWxxWGJ4T05B?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T05:16+00:00",
-   "medio": "El Sol de México",
-   "medio_url": "https://oem.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-homicidios",
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "b2422e12f81c",
-   "titulo": "Alfredo Valentín N. y Carmen María N., hermanos de Angelina se quedan en prisión; son vinculados a proceso",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcjVSZncxM1REZ3RZWGdGV1Z3QklfMmUydjFGaUJUcWppYmdDUW5kQ3FSWWdGYTFBWkpPV184anU3bGNISkw1aF9lSTdzZ1E5NXRsU253aXI0blNBSnJUWjc0Q051NUNQUWcyektQdUR4d0NvMTZUQ3FNLXlIaG0zUjBUZXBJb2xuR0Y2ZFJ3c0wwdW1VMjdMeHNZNTJjUllMcWF3MjN0a0YtMWozR3lGX0FXei1KdG82Ml81VmdVc1AteHhKdU4zSXh5SEMtTWNkSXgzRk9pVDdNYjJaZmc?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T05:15+00:00",
-   "medio": "Urbano Puebla",
-   "medio_url": "https://www.urbanopuebla.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-21T06:24+00:00"
-  },
-  {
-   "id": "cc955a5ba555",
-   "titulo": "Localizan a cinco hombres sin vida dentro de una camioneta abandonada en Puebla",
-   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWpHUndaZ2JfN3d1b0xmOS1mckIwYTM0MzNSQU9nRU44aHluQXBNamw5Mkd0TEJTZl85bVVyLVpTOC1udmhtSWxHVDlrelJRZ2UzOVF4UXh4YUgtQTdKcFBxUGtoRFlkTjJJUTlYTHhSUVIyZ2V0VW1KbEJqVFp6U2V4WHVRNHU3SXJhQ3NneGxKQVQ1a2FXXzBWOUFXTkpLQ2N5VTFLMkt2WFlNTGFCNUROZEJRX2pMdXF4YQ?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T05:01+00:00",
-   "medio": "RED Michoacán",
-   "medio_url": "https://www.redmichoacan.com",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "6e09baf91944",
-   "titulo": "Cargador del mercado de Huejotzingo fue atacado a balazos",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVJ2R3lDQk1Gbl9zNTRJbWgyWFpiMElvNl9ybm9lV3pQQ1E3b1dWaEhtMzU0YmJHWFVTQi1qaG1RY0xlOHk1Q0NXczN0Z2xkNEkyejFVNU5RekFzUGFZT3NNOWJRMUNSek40Z3FmdVB1T255QjdibFhnUktKZncwLVVuOUZ6NUFzLXoyZllSQU1xSUppVlVXaXlKRFhYZG1lcmRCWHhpQlJRS1ZIRWc?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T04:49+00:00",
-   "medio": "Diario Puntual",
-   "medio_url": "https://diariopuntual.com",
-   "resumen": "",
-   "origen": [
-    "gn-texmelucan"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "Valle de Texmelucan"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "f8c3871888a5",
-   "titulo": "Localizan sin vida a 2 hermanos en Tepoztlán, Morelos; suman 12 muertes en sólo 5 días",
-   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcnFSWVFyS1BZU0VyWnJ5Y1RIZnMyNWRvOGUtSjJIQjZtejZwUGZMN0RvSF9nRXNLTDg5SXB2X01ObG5DT2hJV3YzZ1FKa3Vqd0VQRTVSUDdEaWh4cnd0ZDdLbWdYN01fLXczUXQyd2JjOU1nSGM1WHFiNjZ4ZlJjdjBNN3hOVF9YVVE3SzdXdUU5YnE3OHZBMHdwUjdaX3Q3YmpkWS0yZW9uYTNYUTBsY0JXQnVEMDRkWHpwLVk4Vjk5bWl5aVp6Y091NDRpNTYtOERhZjNuSTVybVRTMEHSAeMBQVVfeXFMT1BFejZ2ZEpGbkZ5VVBfYUl0d253eXZSc0VoNWpfOEpCaGl4MHVkRVdmdFdmQW9GRGRLRXBGNWN5MnpoVlIwN21QcmlhS2hSaUxXWlVFNzhzV1I4aGgxNUVhTzJtQ3NHeTVDZWhkNHhvOXBvY1pWcTdDMUZWcVp0UkZvMWhxTFR2OGRSd1hWV3FQRnlpVjNHRzJwMG1iOC01V21fa1RzTXdmeHpuc1RVVVJWbnhTbHdqem44OUFwMFNqbTFNZXhqbU91UXJMZHRxOVNrbE1zWXp6b1h2NmU2b09kMzQ?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T04:44+00:00",
-   "medio": "Radio Fórmula",
-   "medio_url": "https://www.radioformula.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-22T21:43+00:00"
-  },
-  {
-   "id": "ce6d3cb1697f",
-   "titulo": "Descubren cuerpo putrefacto en cerro de Texmelucan",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTM3ekUxS1hucjdkSkFwdHBOMUNMRW1JNERiQmxyd3BfY3V6OEhpUlBEZFlkVmQ4dFdrQXdKZ3VkaTFjTnFHeWR4T2syLW1BQmFFVmlRRWc2TmxHSkRROEotd3ZHb2owTFdtN1daYl9FMXRDcGVsRHZySkhSX2pUVFpVUWlUUmd1SG5qOVQ5ZUZETHZSLTVWMzVnLWFfSmZ3dmJsYVlraw?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T04:30+00:00",
-   "medio": "Diario Puntual",
-   "medio_url": "https://diariopuntual.com",
-   "resumen": "",
-   "origen": [
-    "gn-texmelucan"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "Valle de Texmelucan"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "e05951b3d6dd",
-   "titulo": "Vinculan a proceso a dos hermanos por alterar escena del feminicidio de María Fernanda en Lomas de Angelópolis",
-   "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNFNlbVN0UTZqeHVacEpGQm5ESmRkRnNocl8zelY5cDJuOTJaUDFCSHRyb1ZRa2d4UUJjdE5DNlRWOVVuR2RWM016UGI1b1JpQWxSUERvbTlXell3WGJ2WW5nQ0h3NGN3MHoyWEF2ZkhONTE5Z0NpeUU1amtwZHgzNXNlVkxSU1dVWERDRnlfU2RqNXV6a0NfdVdjcTVReGVjQWZlTXZyVU5oeUNmaEp1dXI4aWh4OUI4Unk2OVo0Rl9BdUhPeU9WMHF5THVObFEyM1I0dHVqLWVQN0Q0dzE1M2ZlOHhoNGlkSkVUeDc4dlFVS1M2c2c?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T04:27+00:00",
-   "medio": "El Sol de México",
-   "medio_url": "https://oem.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "648a6c3c54dc",
-   "titulo": "Vinculan a proceso a hermanos por encubrimiento en feminicidio de María Fernanda en Lomas de Angelópolis",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbTFKQ1pOZjllSnJqWVBpbkJSQjM0WEJwV2IxWkVZRUI4VTZSeHlXUzV4RjE1RGIxS1k1Q056aWpvc2ZPX01DSkE4Rmo5VU5hb05LakdocVE3TkVSUkZlSkVyeVU1TWVGS3JJYlB0RUkxNlJLdHAxMjFVd2o2OEJpeGJHTmRWNDNHMnFyQklFYzJIWDFWVWRYaGlrS2VUTy1Xby00X2YtVXN3bi04cFN4cXZFNzc?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T04:11+00:00",
-   "medio": "Quinceminutos.MX",
-   "medio_url": "https://www.quinceminutos.mx",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "bbb79ab4152e",
-   "titulo": "EZLN llevará fichas de búsqueda de desaparecidos de Puebla a sus comunidades en Chiapas",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWEJfWFlhazVuOGI4Wk5FRHM3TEhGX3FKQXhPQXNLcGl1R09pUFNjNGsxRDhwb21ScDZZT1ZSU24xN1FYZjF1NmRBMDV4SUlpRXFMT3lvOHFQMEhrTktLNUFNWWt4SzhaWXlDOEYybGwxS0VOemRVUFlmUDM0NzBNZzlSUW1faW1ManlMMFJTMXY1QjRDdU91MnJMdjFDSGlZYWdUNTJMS2RGZVp2TEd3dWZFY2FRNElYN2dNb0w3QWJFb09JVUxtajRPMlFQald3?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T04:08+00:00",
-   "medio": "El Sol de México",
-   "medio_url": "https://oem.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "c318fbf33d0c",
-   "titulo": "Localizan sin vida a Oswaldo Rafael en Guadalajara; tenía más de una semana desaparecido",
-   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQW0tdWx6dW8wNUpmdkNaeG5CSlJJd3Q3TzRqcEpocHpGenVYeTEtQzNUUUhGTDFRcFoybXU4c2lLN3RsUnNZMGpOSnFzUUNJYkVHekxEY0tlNlN2cDdPMlduNUVmNEozTVU3RjNPU05jd24xRjR3TFhTTXlYdjgyMmUtN21nQTRvZ3fSAYoBQVVfeXFMTjZPd2hVNXBHNjkxUWFwRU9yTVNMWndwcDZzakhpOTJYMF81M0wxSmtWZHdEWXBzZWZKNWdDLXpPenlqUTdKZko3OU82dHhYZUViWXpDT3VLNWZjNWJzWEt4T2x6WVlrcjZBTnFQYmpHYlRULUFoOTdtbU9vMVpLWUhrdkxBUThjR0d3?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T03:53+00:00",
-   "medio": "MILENIO",
-   "medio_url": "https://www.milenio.com",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "82b5002131f0",
-   "titulo": "Nealtican niega acuerdo para entregar agua de sus pozos a Puebla capital",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ29hRkFMUnkyRUEyMkZrdTFLMnZWWGMwNFkyaTU4TVJUVDRxdlh3UXczT0VHZklpcGFZMVBTaDZsdjJDcFgtei1JT092eHFTY0htQWhjaTVtTXNENllDMnlOUk9aZXJ5RUhkZ1hkd1g0MGhNcVg2Z1pMMEFmcjNtVWFSclY3ellRMXlXUjNiUUFkTTZUeHhsWmM2OXp3SkhRbkNBUWVnaGdLS2FuQTJPTXFYWHBGSEV0cHc?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T03:47+00:00",
-   "medio": "Reto Diario",
-   "medio_url": "https://retodiario.com",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-22T19:14+00:00"
-  },
-  {
-   "id": "84df79227ca5",
-   "titulo": "Vinculan a proceso a hermanos de Angelina por feminicidio de María Fernanda; seguirán en prisión",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0hFeGVTTmQ4bk5LcmE5SUFqbTQ0VzNpUXZpMGhCaXpYODhad2hsd0JsbTIwQTJGa0Z0cWtaQVlXMUU4bDl3SVp2UkR0bDJGS2tKTWJxcGotbjcwSDBUZTNXcEMzb3RUenNUQzRaZUxXd3lrZzBvWkx5dkRuTk1lbXpyZ1Q5VVFPV3ppQzBKS0Vkam0wZ0tZdDV5Nk5aYUVJWnplbHQxVVlXUFRSeEFpdkg5Vl94bDR0c1E?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T03:42+00:00",
-   "medio": "PUEBLAROJA.MX",
-   "medio_url": "https://pueblaroja.mx",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-23T02:59+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "af59859f0f23",
-   "titulo": "Puebla: hallan 5 cuerpos dentro de una camioneta",
-   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN2RhRUVOX2YtRW15VjRlSlRwRkpQSlhLX0dYTFV5dVUydUwtcFhqWnFwQ01BakNDc2ZMazBUWV9zWmZydEZuREN4MlpJa1JVUHowZUtwMEVoa0VXSGx5ZTF1T04yR0FES2k3eV9ONzVTS0N0ZXRPQXk2cVd1alNMeFpUcW92SXNLamJHRW9RNUNTT3lHaWc?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T03:30+00:00",
-   "medio": "Quadratín Michoacán",
-   "medio_url": "https://yucatan.quadratin.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "32ec0d063762",
-   "titulo": "Sheinbaum entrega 228 viviendas del programa Vivienda para el Bienestar en Los Cabos",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGl5TE1NSTlNUURQTVJ6ZnplbFAtbFlSaFBmbkZTT2ZUeHhXMmNSUUR2VGhLMEVQNmNBbWlDN2w1VDk0ZTh2MzVqdm1kOHk4Y3lXSEprMWNIWE1Ob21PQzJLdmpfWkNNUW9oSlhpclRnRERabjBNQmpHa0JWUlRWTU1HRzdMOURZZ3dGMF9NZUd4OXk3ZjJtSTNOQVBaaHpKOGRUaFhtUkl6eFNuOUQ2OFd5N0R0UjJkZm5OanFNcmdyZldFYnpz?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T03:24+00:00",
-   "medio": "Reto Diario",
-   "medio_url": "https://retodiario.com",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-21T23:18+00:00"
-  },
-  {
-   "id": "67120488749d",
-   "titulo": "Zapatistas difundirán fichas de personas desaparecidas en Puebla en comunidades de Chiapas",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObUJ4Ulczbl9mc0daOG5YU1dSUk1wdEo4UDMwYXlSbDdjeDl4NnRvLW9zU1pYV1JxYWtrM05OZ1dLcXR5dEJJZWRNcXBHYXMzYTR0SmQyQjBTZG5tMnF1bnBmQUpxOFhiRTN5V3hyWGF0cnNXd0NMWlBqRzk5OUhkT2NyMzlTWW1PZVl1TWFFR1NpakkwZWljWEVQX1V3TEc1eDhNcV9fNW9YeWtKbDA1SFdlNk9JNzJJYWtMcXE0NHNCcUZnLVhKMVJ3aXlsTTdVdXR4ajhhTFdValFh?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T03:23+00:00",
-   "medio": "La Jornada",
-   "medio_url": "https://www.jornada.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T16:13+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "96d5bb3b0234",
-   "titulo": "Tras una semana desaparecido, localizan cadáver en descomposición de Alejandro Salgado en Texmelucan",
-   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWVppLU1Bd18tbm1sanpjQXVmTlE0SkprNG5XMjhudEZqXy1xUC1jMkRILXdsaHBwOGJxZmRfQjVrcEh1ZExvYjYzNkllZTdDVG51eTVnSVpET2FQa29TY2xLREtlSXlEbjZxa0k5elJHMkNISThGRUYzVEthYXA1MTZGVU5FUElOR3J6VF84LVRJQUs1MkdqX1VqTEdtakhVY0NyVlkza25SSkhROXlSOGJCUjhrdWRlRnBUSkZXY0pnMWpxcFk3aGhLT0ctQlRSNjRJQjU5ZXFJMFhPRHV0ag?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T03:13+00:00",
-   "medio": "Diario Cambio",
-   "medio_url": "https://www.diariocambio.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos",
-    "gn-tehuacan",
-    "gn-texmelucan"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal",
-    "Tehuacán y Sierra Negra",
-    "Valle de Texmelucan"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-23T02:59+00:00"
-  },
-  {
-   "id": "cbe2410998f9",
-   "titulo": "Condenan a 48 y 28 años de cárcel a pareja por asesinar a un niño de dos años en Palmar de Bravo",
-   "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SS3NSalIxODU2MTdyUG5ra0lFYkU5blBta0owM0hFT1oyc0RqQmU4bWhBVGd6OVZoOTBn?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T03:01+00:00",
-   "medio": "Howl.link",
-   "medio_url": "https://t.co",
-   "resumen": "",
-   "origen": [
-    "gn-homicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-22T07:06+00:00"
-  },
-  {
-   "id": "93ddcf56417b",
-   "titulo": "Hallan 5 cuerpos dentro de camioneta en Puebla",
-   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR2JoOEhjdlZKZlNUc0tEMVF5X1NsNXBQM3RkTm9MYmpUUm5jYVUzTHhXSHV4R1dsTHNUWFRTNkVkcUlxUndqTDU3MFU5YllDaWJRVVV4anR1N3RSck9FWW8yTDZjeGQ3RnNEQ2JZNEdWRTBMQ0h6cVk0NWQzcEhiU3ZIanBERjBEbURrRFliZ2dISHo5?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T02:57+00:00",
-   "medio": "Quadratin Jalisco",
-   "medio_url": "https://jalisco.quadratin.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-21T06:24+00:00"
-  },
-  {
-   "id": "416d95f4c520",
-   "titulo": "Asesinan a comandante de Tlaquepaque; continúa operativo para localizar a los responsables",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRnd0RkhIeHVBcTVZcjVKc0NfMDVubVlQTm1FRVJWSzEtMU04em1sSUQ0TTFJNk5QX1ZvWnJkNnY1YkFIdnhWeDNKQmRTY2NFTVdKckJVNHBkbG9sYWFZSHVERDFpRExTVTBIYlBfQXFxMEEzMDNFVjZKNkVSbWlXTU9ad19kME9TUDNnZ0xEUlRNeE1hbkg0b1h1RzVRajB3cXBXakNYU1V4LVNha0syWUNsS2E0SFp5ekx0T0NSZzBiVXRmcVA5Y3F6TEtteU05WHNfdVI2b2s0dGEw?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T02:47+00:00",
-   "medio": "Meganoticias.mx",
-   "medio_url": "https://www.meganoticias.mx",
-   "resumen": "",
-   "origen": [
-    "gn-homicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-22T07:06+00:00"
-  },
-  {
-   "id": "00f9dc289e35",
-   "titulo": "Vinculan a proceso a hermanos de Angelina por encubrir el feminicidio de María Fernanda",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOGpNa0RuOXh1Y1duYUo4SUNSYXJPbzlxT2RueFl4TUN6dTFLRmRzZXJ5cDlub3hSNk5lNWwxV0dPOWpMTmZZRWVLbjZraUoyNzQ5bDVQQXUtdEFOSGpyU1BSbXRTSUJZOGJMTXVhNlJuWEV2bDBUMkZBaWR5eUFTUjJ3VDA2R1dmeDNEYkNBOE56X281NXZac2thMjZYcC1QS0FEZER1MjgwV2ZQN1p0YXN4eEdKcnJ4S1pKM1lJQXFWZ18xVUxGMzJ0OA?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T02:42+00:00",
-   "medio": "Ambas Manos",
-   "medio_url": "https://www.ambasmanos.mx",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-22T21:43+00:00"
-  },
-  {
-   "id": "685d83b7e302",
-   "titulo": "Hallan sin vida a Olin Hernando Vargas, estudiante de la UNAM desaparecido en el Ajusco desde 2024",
-   "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWnhFTFg0cVhsQk5KNFFNaFAyT1AyT1ZPcEZzLVBoa0tsajduSE9ERmRQbFVVb2RnMktPNEkteXg0aGE4SWxZdVBYUjZ3bXNPeXllZ09uZ0pnMGE4M2tDWFltS1k5QXVqbnpRMVZFRDQtNzBsdTZqYWtXakhHWlk1SzNzR1UzOVVxV1FHc09kemVxLVd1U0l0bXNpOUk4V1ZGa2drSnpWUQ?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T02:40+00:00",
-   "medio": "MAGMA Noticias",
-   "medio_url": "https://mgmnoticias.mx",
-   "resumen": "",
-   "origen": [
-    "gn-desaparecidos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-20T18:54+00:00",
-   "ultima_vez": "2026-12-22T16:13+00:00"
-  },
-  {
-   "id": "ba2c7b84bc34",
-   "titulo": "Tortura y disparos, detrás del asesinato de seis hombres hallados en la Mixteca poblana",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOTlFOFQ3N19tTWNuZXJZNW1ZTlNuODBTWmxtVk1SMkF6UDI1TE9UX3U4N3MyUWhJM25pLUVVSldBXzQxWkczVFRlVHRPVUlDOUVneGs3ODlSQld4bGZmRVdGWUlwMEtKSXp3LVN6cTBQTmI0T3h6WjJLZkoxVDBxVmpuNXpjRDBJNG9HbURaVWdyT0U3dmFwaFJmdEJlU0I3S21OMWxMbXBoRjM0dW5IcWk0bGVHVmdEQktZZTA5bFlBV3E4bDNYRHZod3pjclk?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T02:29+00:00",
-   "medio": "El Sol de México",
-   "medio_url": "https://oem.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T19:14+00:00",
-   "ultima_vez": "2026-12-22T21:43+00:00"
-  },
-  {
-   "id": "61a8d94a2996",
-   "titulo": "Motociclista muere al chocar contra señalética en la Tehuacán-Huajuapan",
-   "enlace": "https://oronoticiaspuebla.com/motociclista-muere-al-chocar-contra-senaletica-en-la-tehuacan-huajuapan/",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T02:24+00:00",
-   "medio": "Oronoticias",
-   "medio_url": "https://oronoticias.com.mx/",
-   "resumen": "Un motociclista perdió la vida después de salir del camino y chocar contra una señalética en la carretera estatal Tehuacán-Huajuapan de León, en el tramo que conecta Zapotitlán Salinas con Santiago Acatepec. El conductor perdió el control de la unidad, salió de la cinta asfáltica e impactó contra una estructura de señalización a un costado […] The post Motociclista muere al chocar contra señalética en la…",
-   "origen": [
-    "m-oronoticias"
-   ],
-   "grupos": [
-    "medio_regional"
-   ],
-   "regiones": [
-    "Valle de Texmelucan y región"
-   ],
-   "via_google_news": false,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-21T16:19+00:00"
-  },
-  {
-   "id": "d7be8c3e6067",
-   "titulo": "Matan a 13 personas en Puebla en una semana",
-   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGtzLVVINllpNG4xYVRmdkxJb2U3SE9oX1NxQ2dmZjhJS3NPU0xJZVRNNWJ3SGhvNHp2cWFjNmoydzB6WnZfb1VIa0hsWEVQVWt2V2dFdzlLcFhJVzlDVktSRDV0QUJrVVVsTWkxYTlkVVdQZkh5bEhNdDBnamRIU2FjY05XWDU2TnFiSA?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T02:03+00:00",
-   "medio": "Quadratín Puebla",
-   "medio_url": "https://puebla.quadratin.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-homicidios",
-    "gn-ataques"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-22T07:06+00:00"
-  },
-  {
-   "id": "44f197139ab2",
-   "titulo": "FGE nvestiga doble tragedia; feminicidio en San Diego Manzanilla y suicidio en Bar Costeñito",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTS1aUjNGa0lWZjF3QjZBSTVCaXItWVczMDhvRkdJZ0xObjlvZkdVUjBHRTJQVjZYeXlnUE1TaW15M1dnT0V2LXU0WUtxQmduNk5ZX0Q5ZzFBOEtQbzcxVHNCNEJ1Y2JGZjZ4ZHFZZE4yNkoteXhUN1ZxNmJyUVFCMFdra3J5aWlEaW43NEoxR1lfV3JzSGNkcGVfRjFKaG9ydHBPdmxVczc4SUEwVTJ3LTdmV3BZdENBUGVMYTZ6OEFtazdiVGc?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T01:57+00:00",
-   "medio": "Acento 21",
-   "medio_url": "https://acento21.com",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-22T21:43+00:00"
-  },
-  {
-   "id": "da352a6ac419",
-   "titulo": "Camioneta Abandonada en Carretera de Puebla Ocultaba Cinco Cuerpos en Su Interior",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZHVlWXRHNkRTRmI3elJMUUJRSmZHU1A2M1h3ZkFqWkc2VXJDbDdJM0N4NklrSmRQcUN2U2FBTXdoa2pPVVVTTVlCOXNwNnBOTlE3ckdsMWY0X3BQaE12RDQtbU4wV19ua0cwOFljZzllODVkR2lWNTV6VVhVUUNsQTBjQjV0N3FDd21wcVVpQnJuOTFFM0dObTFHc2tYd1BvZWxOVmlaYnBtYmVo?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T01:56+00:00",
-   "medio": "Diario CAMBIO22",
-   "medio_url": "https://diariocambio22.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-22T07:06+00:00",
-   "ultima_vez": "2026-12-22T21:43+00:00"
-  },
-  {
-   "id": "07b1996e5efc",
-   "titulo": "Hallan muerto en Costeñito a esposo señalado como presunto feminicida de San Diego Manzanilla",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOb3BCYmtDdHRjS1d1blVfdGRmRXVKX2YyQzZrZWg5QmR5T1BLQzUwQkQ2eFdacVhNWlJnNnNHYk5nWnFpNnFUMlM4U0cxczBENEJaNlNBV05vWll5TzNnNFV2TkxTUW1lN0hrVGhPckFJOXpSYmdLbm9LVmR4QjVmaml1T3dHQ0hCQ0dCS1lBY0NyUzB3bWtXNkluYVRUbVVNVTdiTWU1eWJhVUhIMHZpMzVmc1RjSFUxdGh3VU0yMnBVV1ZpTWhDczZwbDlqSmppbG5ScU5oZmpCc2JtN2hoSWVyaw?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T01:46+00:00",
-   "medio": "Ángulo 7",
-   "medio_url": "https://www.angulo7.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos",
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-22T21:43+00:00"
-  },
-  {
-   "id": "f904080ee0c4",
-   "titulo": "Cecofam en Puebla abrirá en vacaciones; solo cerrará 25 de diciembre, 1 y 6 de enero",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDVMcmh5Y182Vmd4bUFVM1Q2WW5WWGprZDlpSWh6czhlSG85UFUxVGpNZkdKV0pCdXRGRDVWOUh6MjJDX2lSLVRnSnF1Q2RqWVE3czduMVJQSV9iUDE0WkpnLW5WamdnRVd3a2U5eWljX1BFMGZwSHZlZjV1M0xwWGw2SFprWnBRNkxYMVV2Njd1TG4tWjhhTHZOQndPaUdfS2o2b1NMWF9mLURDdkxWRlg0QdIBuwFBVV95cUxPcGFjWFFLZ0VhRVpZMUgyWU5UVkw3MmpWTnpwUmlJa01jWUx4enlOZTNodHltaWlYTTcyOVBTSUVpZjV5WkxMOTNCWWxKWlVGQ2E1Mk83cmFmT0hJTTBnTnRTYk5fSGNOS1l5YU1SWkRVTXExcDBVcWpCb0FfdnF4c0NLTURsR2ZaVm1mdXIzQVYwRDR0ZDlYaHhiSFRKd2l5VW5wSngxVS1tOE0tVTRQRVBtUC00aGI1cko0?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T01:39+00:00",
-   "medio": "Diario sin Secretos",
-   "medio_url": "https://diariosinsecretos.com",
-   "resumen": "",
-   "origen": [
-    "gn-feminicidios"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-22T07:06+00:00"
-  },
-  {
-   "id": "c9feed2ebece",
-   "titulo": "Choque entre camioneta y tractor agrícola deja un muerto en Santa María Coatepec",
-   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGxweDh4ekhabUhyZFRLVEZWUWhWLWZaWHZQM19MQ1I5V0xLOEtrVnp5U0dGaHJxWFoxSDFIcmRVMGVxQS1ZUngyYnloOVZUODJrYmpqM0QzT3FGNkNlWWtNbjJiM0xPVFpjMTFtbWFjMlg4Y2J3Wk9NRlBKdzh1V3ZrQTlmX2xuSWd4X1daNEtEWEF4MmNfUUhmd3VOaGJiRVd2LXVUZDRZRW8?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T01:26+00:00",
-   "medio": "Cinco Radio",
-   "medio_url": "https://cincoradio.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-22T21:43+00:00"
-  },
-  {
-   "id": "a12dc1187539",
-   "titulo": "Puebla inaugura Paseo de las y los Campeones para honrar a 22 deportistas",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVlULVVmaktjQjBOc0VpRjVhRkt5NEpQQ2NNOW5STXlDdXBERklDVi1LM3BtT2twWGRuYXlfbW1pNE83WmFpOWMydE9mbVdiSUlJOXpNZEFQTHg5YlJ5VjVWTDUwelJaSkZjalU2MnhSbnhSbEFXQkthU3FodG0wenhrV1JMZlpJZm8wTTliZkdtc2pMQUFfT2gwai1YMnNRMVE?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T01:26+00:00",
-   "medio": "Cinco Radio",
-   "medio_url": "https://cincoradio.com.mx",
-   "resumen": "",
-   "origen": [
-    "gn-hallazgos"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T16:19+00:00",
-   "ultima_vez": "2026-12-22T16:13+00:00"
-  },
-  {
-   "id": "d51331323639",
-   "titulo": "VIDEO FUERTE: Sujeto dispara contra su vecino tras discutir por una llave de agua",
-   "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnlndFVyemZBbFI5cnp5bnBrNkpEQ3hOZUZQMzh0aHdUazYtcFYzOUVIZERyNTk3aWd0Z3ppY0xBUEZNeUFYN2lpeGttODNhQmVrcF9sd2ZvMDB3RHZWMXdpN25pa2F0NUpvTUh2eWUzOVlYUHFNLWJMTFhDcjRTRHlMS1VIcjhlN21DRnlxUTlzUDhYLS1CVEFfOVdTU05fUlE?oc=5",
-   "enlaces_alternos": [],
-   "fecha": "2026-12-21T01:25+00:00",
-   "medio": "Azteca Puebla",
-   "medio_url": "https://www.aztecapuebla.com",
-   "resumen": "",
-   "origen": [
-    "gn-homicidios",
-    "gn-custodia"
-   ],
-   "grupos": [
-    "busqueda"
-   ],
-   "regiones": [
-    "estatal"
-   ],
-   "via_google_news": true,
-   "primera_vez": "2026-12-21T06:24+00:00",
-   "ultima_vez": "2026-12-21T21:03+00:00"
   }
  ]
 }
